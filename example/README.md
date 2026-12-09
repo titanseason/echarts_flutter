@@ -1,6 +1,6 @@
-# echarts-flutter example gallery
+# echarts_flutter example gallery
 
-A Flutter web / desktop / mobile gallery for `echarts-flutter`.
+A Flutter web / desktop / mobile gallery for `echarts_flutter`.
 
 The home page mirrors the official Apache ECharts example catalog (365 entries,
 same order and thumbnails) and shows the current support level for each entry:
@@ -30,7 +30,7 @@ that renders the same option with `echarts@6.1.0`. If the iframe fails or times
 out, it falls back to the committed light/dark screenshot.
 
 This live view is only a gallery comparison feature. It is **not** the package
-rendering path; `echarts-flutter` itself is Dart/Flutter-only.
+rendering path; `echarts_flutter` itself is Dart/Flutter-only.
 
 ## Assets
 

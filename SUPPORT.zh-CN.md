@@ -2,7 +2,7 @@
 
 > English: [SUPPORT.md](SUPPORT.md)
 
-`echarts-flutter` 实现 Apache ECharts option 语言的一个实用子集。本文说明
+`echarts_flutter` 实现 Apache ECharts option 语言的一个实用子集。本文说明
 “支持”的含义、当前覆盖数字和已知缺口。
 
 ## 支持级别

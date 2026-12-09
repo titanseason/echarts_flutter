@@ -1,4 +1,4 @@
-# echarts-flutter
+# echarts_flutter
 
 > English: [README.md](README.md)
 
@@ -44,19 +44,24 @@
 
 - Flutter 3.22.x（CI 固定 3.22.3）
 - Dart `>=3.4.0 <4.0.0`
-- 包版本 `0.1.0`，还没有发布到 pub.dev，请用 path 或 git 依赖
+- 包已发布到 [pub.dev](https://pub.dev/packages/echarts_flutter)，包名 `echarts_flutter`，当前版本 `0.1.0`
 
 ### 添加依赖
-
-本仓库和你的 App 同级时：
 
 ```yaml
 # <your_app>/pubspec.yaml
 dependencies:
   flutter:
     sdk: flutter
+  echarts_flutter: ^0.1.0
+```
+
+也可以用 path 或 git 依赖。本仓库和你的 App 同级时：
+
+```yaml
+dependencies:
   echarts_flutter:
-    path: ../echarts-flutter
+    path: ../echarts_flutter
 ```
 
 也可以直接依赖 git：
@@ -65,7 +70,7 @@ dependencies:
 dependencies:
   echarts_flutter:
     git:
-      url: https://github.com/titanseason/echarts-flutter.git
+      url: https://github.com/titanseason/echarts_flutter.git
       ref: main
 ```
 
@@ -128,7 +133,7 @@ flutter pub get
 flutter run -d macos    # 或 flutter run -d <设备 id>
 ```
 
-示例是一个图表画廊：首页可以浏览官方示例目录，右上角还能进入本地用例、交互示例和系列示例，并切换浅色 / 暗色。更多说明见 [`example/README.md`](example/README.md)。
+示例是一个图表画廊：首页可以浏览官方示例目录，右上角还能进入本地用例、交互示例和系列示例，并切换浅色 / 暗色。也可以直接打开线上画廊：https://titanseason.github.io/echarts_flutter/（GitHub Pages 托管的 ECharts 画廊）。更多说明见 [`example/README.md`](example/README.md)。
 
 ## option 字符串也能用
 

@@ -1,4 +1,4 @@
-# echarts-flutter
+# echarts_flutter
 
 A Dart-native Flutter renderer for a practical subset of Apache ECharts options.
 No WebView. No JavaScript runtime. Charts are drawn directly on the Flutter
@@ -16,6 +16,9 @@ canvas.
 
 *The same option rendered by Flutter (left) and Apache ECharts (right), in light
 and dark themes.*
+
+Live gallery: the [ECharts gallery](https://titanseason.github.io/echarts_flutter/)
+is hosted on GitHub Pages.
 
 ## Highlights
 
@@ -52,16 +55,14 @@ Requirements:
 - Flutter 3.22.x (CI uses 3.22.3)
 - Dart `>=3.4.0 <4.0.0`
 
-The package is not published on pub.dev yet. Use a path or Git dependency.
+The package is published on [pub.dev](https://pub.dev/packages/echarts_flutter)
+as `echarts_flutter` (current version 0.1.0).
 
 ```yaml
 dependencies:
   flutter:
     sdk: flutter
-  echarts_flutter:
-    git:
-      url: https://github.com/titanseason/echarts-flutter.git
-      ref: main
+  echarts_flutter: ^0.1.0
 ```
 
 Minimal chart:
@@ -218,7 +219,7 @@ flutter run -d chrome     # or macos / a connected device
 
 The example app is a gallery of official ECharts examples and local comparison
 cases. Run it locally with the command above, or open the hosted gallery at
-https://titanseason.github.io/echarts-flutter/.
+https://titanseason.github.io/echarts_flutter/.
 
 ## Development
 

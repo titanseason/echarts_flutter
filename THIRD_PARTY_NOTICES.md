@@ -1,6 +1,6 @@
 # Third-party notices
 
-`echarts-flutter` is licensed under the Apache License 2.0. It includes or
+`echarts_flutter` is licensed under the Apache License 2.0. It includes or
 derives from the following third-party materials.
 
 ## Apache ECharts

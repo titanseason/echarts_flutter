@@ -2,7 +2,7 @@
 
 > 中文: [SUPPORT.zh-CN.md](SUPPORT.zh-CN.md)
 
-`echarts-flutter` implements a practical subset of the Apache ECharts option
+`echarts_flutter` implements a practical subset of the Apache ECharts option
 language. This page defines what "supported" means, gives the current coverage
 numbers and lists the known gaps.
 
