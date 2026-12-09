@@ -290,7 +290,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "bar-breaks-simple",
@@ -312,7 +312,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "bar-brush",
@@ -424,7 +424,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "bar-label-rotation",
@@ -468,7 +468,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "示例声明了 500000 个数据点（dataCount），超过静态扫描上限（100000），未执行"
+      "reason": "The example declares 500000 data points (dataCount), exceeding the static scan limit (100000); not executed"
     },
     {
       "id": "bar-multi-drilldown",
@@ -678,7 +678,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "bar-race-country",
@@ -700,7 +700,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "bar-rich-text",
@@ -1204,7 +1204,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "boxplot-light-velocity2",
@@ -1226,7 +1226,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "boxplot-multi",
@@ -1248,7 +1248,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "bubble-gradient",
@@ -1290,7 +1290,7 @@
       "optionHash": "fnv1a32:3761331b",
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "bump-chart",
@@ -1559,7 +1559,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "candlestick-large",
@@ -1581,7 +1581,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "示例声明了 200000 个数据点（dataCount），超过静态扫描上限（100000），未执行"
+      "reason": "The example declares 200000 data points (dataCount), exceeding the static scan limit (100000); not executed"
     },
     {
       "id": "candlestick-sh",
@@ -1797,7 +1797,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "confidence-band",
@@ -1819,7 +1819,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "custom-bar-trend",
@@ -1979,7 +1979,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "custom-gauge",
@@ -2001,7 +2001,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "custom-hexbin",
@@ -2046,7 +2046,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "custom-polar-heatmap",
@@ -2159,7 +2159,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "custom-wind",
@@ -2181,7 +2181,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "cycle-plot",
@@ -2234,7 +2234,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "data-transform-filter",
@@ -2256,7 +2256,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "data-transform-multiple-pie",
@@ -2279,7 +2279,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "data-transform-sort-bar",
@@ -2302,7 +2302,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "dataset-default",
@@ -2370,7 +2370,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "dataset-link",
@@ -2394,7 +2394,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "dataset-series-layout-by",
@@ -2485,7 +2485,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "dynamic-data2",
@@ -2507,7 +2507,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "flame-graph",
@@ -2529,7 +2529,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "flowGL-noise",
@@ -2685,7 +2685,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-car",
@@ -2738,7 +2738,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-grade",
@@ -2793,7 +2793,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-progress",
@@ -2839,7 +2839,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-simple",
@@ -2914,7 +2914,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-temperature",
@@ -2936,7 +2936,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "geo-beef-cuts",
@@ -3070,7 +3070,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "geo-svg-lines",
@@ -3334,7 +3334,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-circular-layout",
@@ -3356,7 +3356,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-force",
@@ -3378,7 +3378,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-force-dynamic",
@@ -3400,7 +3400,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "graph-force2",
@@ -3422,7 +3422,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "series 数据没有非零数值（疑似空数据/全零）"
+      "reason": "series data has no non-zero values (suspected empty or all-zero data)"
     },
     {
       "id": "graph-grid",
@@ -3466,7 +3466,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-life-expectancy",
@@ -3488,7 +3488,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-npm",
@@ -3510,7 +3510,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-simple",
@@ -3554,7 +3554,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graphgl-gpu-layout",
@@ -3642,7 +3642,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "graphic-stroke-animation",
@@ -3664,7 +3664,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "graphic-wave-animation",
@@ -3686,7 +3686,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "grid-multiple",
@@ -3845,7 +3845,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "非有限数值（NaN/Infinity） @ series[0].data[391][1]"
+      "reason": "Non-finite number (NaN/Infinity) @ series[0].data[391][1]"
     },
     {
       "id": "intraday-breaks-2",
@@ -3919,7 +3919,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "line-draggable",
@@ -3942,7 +3942,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "line-easing",
@@ -3986,7 +3986,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "line-function",
@@ -4056,7 +4056,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "line-in-cartesian-coordinate-system",
@@ -4239,7 +4239,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "line-sections",
@@ -4952,7 +4952,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "matrix-periodic-table",
@@ -4974,7 +4974,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "matrix-pie",
@@ -5167,7 +5167,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "主内容依赖 timeline，当前目录不支持"
+      "reason": "Main content depends on timeline; the current catalog does not support it"
     },
     {
       "id": "mix-zoom-on-value",
@@ -5189,7 +5189,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "multiple-x-axis",
@@ -5290,7 +5290,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "parallel-simple",
@@ -5356,7 +5356,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "pictorialBar-body-fill",
@@ -5431,7 +5431,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "pictorialBar-hill",
@@ -5458,7 +5458,7 @@
       "optionHash": "fnv1a32:7d1162c6",
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].data[0].animationDelay"
+      "reason": "Stripped data/geometry functions: series[0].data[0].animationDelay"
     },
     {
       "id": "pictorialBar-spirit",
@@ -5480,7 +5480,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "pictorialBar-vehicle",
@@ -5787,7 +5787,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "pie-pattern",
@@ -5809,7 +5809,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "pie-rich-text",
@@ -6097,7 +6097,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "sankey-itemstyle",
@@ -6141,7 +6141,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "sankey-nodeAlign-left",
@@ -6163,7 +6163,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "sankey-nodeAlign-right",
@@ -6185,7 +6185,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "sankey-simple",
@@ -6251,7 +6251,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "scatter-anscombe-quartet",
@@ -6322,7 +6322,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-clustering-process",
@@ -6344,7 +6344,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-effect",
@@ -6388,7 +6388,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-jitter",
@@ -6447,7 +6447,7 @@
       "optionHash": "fnv1a32:3acdb5b5",
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-label-align-top",
@@ -6478,7 +6478,7 @@
       "optionHash": "fnv1a32:65477ae8",
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-large",
@@ -6500,7 +6500,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "数据量过大（1000000 点），超过静态扫描上限（100000），已中止"
+      "reason": "Data volume too large (1000000 points); exceeds the static scan limit (100000); aborted"
     },
     {
       "id": "scatter-life-expectancy-timeline",
@@ -6522,7 +6522,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-linear-regression",
@@ -6544,7 +6544,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-logarithmic-regression",
@@ -6566,7 +6566,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-matrix",
@@ -6616,7 +6616,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-nutrients",
@@ -6638,7 +6638,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-nutrients-matrix",
@@ -6660,7 +6660,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-painter-choice",
@@ -6682,7 +6682,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-polar-punchCard",
@@ -6717,7 +6717,7 @@
       "optionHash": "fnv1a32:1fd387cb",
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-polynomial-regression",
@@ -6739,7 +6739,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-punchCard",
@@ -6774,7 +6774,7 @@
       "optionHash": "fnv1a32:5e09ae31",
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-simple",
@@ -6869,7 +6869,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-symbol-morph",
@@ -6891,7 +6891,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "scatter-weight",
@@ -7529,7 +7529,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "tree-legend",
@@ -7573,7 +7573,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "tree-orient-right-left",
@@ -7595,7 +7595,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "tree-polyline",
@@ -7639,7 +7639,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "tree-vertical",
@@ -7661,7 +7661,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-disk",
@@ -7683,7 +7683,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-drill-down",
@@ -7705,7 +7705,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-obama",
@@ -7727,7 +7727,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-show-parent",
@@ -7749,7 +7749,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-simple",
@@ -7793,7 +7793,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-visual",
@@ -7815,7 +7815,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "watermark",
@@ -7837,7 +7837,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "使用 geo / registerMap，排除地图片段"
+      "reason": "Uses geo / registerMap; map examples are excluded"
     },
     {
       "id": "wind-barb",
@@ -7860,7 +7860,7 @@
       "optionHash": null,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     }
   ],
   "catalog": [
@@ -7962,7 +7962,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "line-gradient",
@@ -8002,7 +8002,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "grid-multiple",
@@ -8022,7 +8022,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "multiple-x-axis",
@@ -8062,7 +8062,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "line-function",
@@ -8082,7 +8082,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "line-markline",
@@ -8152,7 +8152,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "line-y-category",
@@ -8172,7 +8172,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "line-pen",
@@ -8222,7 +8222,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "intraday-breaks-1",
@@ -8232,7 +8232,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "非有限数值（NaN/Infinity） @ series[0].data[391][1]"
+      "reason": "Non-finite number (NaN/Infinity) @ series[0].data[391][1]"
     },
     {
       "id": "intraday-breaks-2",
@@ -8252,7 +8252,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "matrix-sparkline",
@@ -8372,7 +8372,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "bar-gradient",
@@ -8502,7 +8502,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "multiple-y-axis",
@@ -8542,7 +8542,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "示例声明了 500000 个数据点（dataCount），超过静态扫描上限（100000），未执行"
+      "reason": "The example declares 500000 data points (dataCount), exceeding the static scan limit (100000); not executed"
     },
     {
       "id": "bar-race",
@@ -8552,7 +8552,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "bar-multi-drilldown",
@@ -8572,7 +8572,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "bar-rich-text",
@@ -8592,7 +8592,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "mix-timeline-finance",
@@ -8602,7 +8602,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "主内容依赖 timeline，当前目录不支持"
+      "reason": "Main content depends on timeline; the current catalog does not support it"
     },
     {
       "id": "watermark",
@@ -8612,7 +8612,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用 geo / registerMap，排除地图片段"
+      "reason": "Uses geo / registerMap; map examples are excluded"
     },
     {
       "id": "bar-polar-real-estate",
@@ -8662,7 +8662,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "data-transform-sort-bar",
@@ -8672,7 +8672,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "dataset-encode0",
@@ -8722,7 +8722,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "pie-simple",
@@ -8792,7 +8792,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "pie-roseType",
@@ -8872,7 +8872,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "dataset-default",
@@ -8912,7 +8912,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "scatter-simple",
@@ -8942,7 +8942,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-clustering-process",
@@ -8952,7 +8952,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-exponential-regression",
@@ -8962,7 +8962,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-effect",
@@ -8982,7 +8982,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-polynomial-regression",
@@ -8992,7 +8992,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "scatter-jitter",
@@ -9012,7 +9012,7 @@
       "converted": true,
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-single-axis",
@@ -9042,7 +9042,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "scatter-label-align-right",
@@ -9052,7 +9052,7 @@
       "converted": true,
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-label-align-top",
@@ -9062,7 +9062,7 @@
       "converted": true,
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-symbol-morph",
@@ -9072,7 +9072,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "scatter-large",
@@ -9082,7 +9082,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "数据量过大（1000000 点），超过静态扫描上限（100000），已中止"
+      "reason": "Data volume too large (1000000 points); exceeds the static scan limit (100000); aborted"
     },
     {
       "id": "scatter-nebula",
@@ -9092,7 +9092,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-stream-visual",
@@ -9102,7 +9102,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "bubble-gradient",
@@ -9112,7 +9112,7 @@
       "converted": true,
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-aqi-color",
@@ -9132,7 +9132,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-nutrients-matrix",
@@ -9142,7 +9142,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-polar-punchCard",
@@ -9152,7 +9152,7 @@
       "converted": true,
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].symbolSize"
+      "reason": "Stripped data/geometry functions: series[0].symbolSize"
     },
     {
       "id": "scatter-life-expectancy-timeline",
@@ -9162,7 +9162,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-painter-choice",
@@ -9172,7 +9172,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-logarithmic-regression",
@@ -9182,7 +9182,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "geo-choropleth-scatter",
@@ -9392,7 +9392,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "candlestick-sh",
@@ -9412,7 +9412,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "示例声明了 200000 个数据点（dataCount），超过静态扫描上限（100000），未执行"
+      "reason": "The example declares 200000 data points (dataCount), exceeding the static scan limit (100000); not executed"
     },
     {
       "id": "candlestick-touch",
@@ -9432,7 +9432,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "非有限数值（NaN/Infinity） @ series[0].data[391][1]"
+      "reason": "Non-finite number (NaN/Infinity) @ series[0].data[391][1]"
     },
     {
       "id": "intraday-breaks-2",
@@ -9452,7 +9452,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "candlestick-sh-2015",
@@ -9532,7 +9532,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "boxplot-light-velocity",
@@ -9542,7 +9542,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "boxplot-light-velocity2",
@@ -9552,7 +9552,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "boxplot-multi",
@@ -9562,7 +9562,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "heatmap-cartesian",
@@ -9622,7 +9622,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "series 数据没有非零数值（疑似空数据/全零）"
+      "reason": "series data has no non-zero values (suspected empty or all-zero data)"
     },
     {
       "id": "graph-grid",
@@ -9652,7 +9652,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-label-overlap",
@@ -9662,7 +9662,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph",
@@ -9672,7 +9672,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-circular-layout",
@@ -9682,7 +9682,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-force-dynamic",
@@ -9692,7 +9692,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "graph-life-expectancy",
@@ -9702,7 +9702,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-webkit-dep",
@@ -9712,7 +9712,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "graph-npm",
@@ -9722,7 +9722,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "geo-graph",
@@ -9762,7 +9762,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "tree-legend",
@@ -9782,7 +9782,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "tree-orient-right-left",
@@ -9792,7 +9792,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "tree-polyline",
@@ -9812,7 +9812,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "tree-vertical",
@@ -9822,7 +9822,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-sunburst-transition",
@@ -9832,7 +9832,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-disk",
@@ -9842,7 +9842,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-drill-down",
@@ -9852,7 +9852,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-obama",
@@ -9862,7 +9862,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-show-parent",
@@ -9872,7 +9872,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "treemap-simple",
@@ -9892,7 +9892,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "sunburst-simple",
@@ -9992,7 +9992,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "scatter-matrix",
@@ -10042,7 +10042,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "sankey-energy",
@@ -10052,7 +10052,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "sankey-nodeAlign-left",
@@ -10062,7 +10062,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "sankey-nodeAlign-right",
@@ -10072,7 +10072,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "funnel",
@@ -10162,7 +10162,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-grade",
@@ -10182,7 +10182,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-temperature",
@@ -10192,7 +10192,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-ring",
@@ -10202,7 +10202,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-barometer",
@@ -10212,7 +10212,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-clock",
@@ -10222,7 +10222,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "gauge-car",
@@ -10242,7 +10242,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "pictorialBar-body-fill",
@@ -10272,7 +10272,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "pictorialBar-hill",
@@ -10282,7 +10282,7 @@
       "converted": true,
       "buildable": true,
       "verified": false,
-      "reason": "剥离了数据/几何相关函数：series[0].data[0].animationDelay"
+      "reason": "Stripped data/geometry functions: series[0].data[0].animationDelay"
     },
     {
       "id": "pictorialBar-spirit",
@@ -10292,7 +10292,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "pictorialBar-vehicle",
@@ -10532,7 +10532,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "matrix-periodic-table",
@@ -10542,7 +10542,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "matrix-mbti",
@@ -10602,7 +10602,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖 ecStat / d3 / 外部库，静态扫描不执行"
+      "reason": "Depends on ecStat / d3 / external libraries; static scan does not execute"
     },
     {
       "id": "custom-profit",
@@ -10682,7 +10682,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "custom-polar-heatmap",
@@ -10702,7 +10702,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "wind-barb",
@@ -10712,7 +10712,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "custom-hexbin",
@@ -10742,7 +10742,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "custom-gauge",
@@ -10752,7 +10752,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "geo-svg-custom-effect",
@@ -10762,7 +10762,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "pie-parliament-transition",
@@ -10772,7 +10772,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "circle-packing-with-d3",
@@ -10782,7 +10782,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "custom-spiral-race",
@@ -10792,7 +10792,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "data-transform-sort-bar",
@@ -10802,7 +10802,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "dataset-encode0",
@@ -10822,7 +10822,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "含有 dataset.transform，静态 JSON 不含变换结果"
+      "reason": "Contains dataset.transform; the static JSON does not contain transform results"
     },
     {
       "id": "dataset-default",
@@ -10842,7 +10842,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "dataset-link",
@@ -10852,7 +10852,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "dataset-series-layout-by",
@@ -10912,7 +10912,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "wind-barb",
@@ -10922,7 +10922,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行"
+      "reason": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed"
     },
     {
       "id": "line-tooltip-touch",
@@ -10942,7 +10942,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "graphic-loading",
@@ -10952,7 +10952,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "graphic-wave-animation",
@@ -10962,7 +10962,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "line-graphic",
@@ -10972,7 +10972,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "graphic 是示例主内容，当前目录不支持"
+      "reason": "graphic is the main content of this example; the current catalog does not support it"
     },
     {
       "id": "line-draggable",
@@ -10982,7 +10982,7 @@
       "converted": false,
       "buildable": false,
       "verified": false,
-      "reason": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本"
+      "reason": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample"
     },
     {
       "id": "pie-rich-text",

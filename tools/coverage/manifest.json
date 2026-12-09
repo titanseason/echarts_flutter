@@ -246,7 +246,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -265,7 +265,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -360,7 +360,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "library",
-      "error": "依赖 ecStat / d3 / 外部库，静态扫描不执行",
+      "error": "Depends on ecStat / d3 / external libraries; static scan does not execute",
       "optionHash": null
     },
     {
@@ -398,7 +398,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "示例声明了 500000 个数据点（dataCount），超过静态扫描上限（100000），未执行",
+      "error": "The example declares 500000 data points (dataCount), exceeding the static scan limit (100000); not executed",
       "optionHash": null
     },
     {
@@ -579,7 +579,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -598,7 +598,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1036,7 +1036,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "含有 dataset.transform，静态 JSON 不含变换结果",
+      "error": "Contains dataset.transform; the static JSON does not contain transform results",
       "optionHash": null
     },
     {
@@ -1055,7 +1055,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "含有 dataset.transform，静态 JSON 不含变换结果",
+      "error": "Contains dataset.transform; the static JSON does not contain transform results",
       "optionHash": null
     },
     {
@@ -1074,7 +1074,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "含有 dataset.transform，静态 JSON 不含变换结果",
+      "error": "Contains dataset.transform; the static JSON does not contain transform results",
       "optionHash": null
     },
     {
@@ -1110,7 +1110,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].symbolSize",
+      "error": "Stripped data/geometry functions: series[0].symbolSize",
       "optionHash": "fnv1a32:3761331b"
     },
     {
@@ -1158,7 +1158,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[2].symbolSize",
+      "error": "Stripped data/geometry functions: series[2].symbolSize",
       "optionHash": "fnv1a32:7b5ec2f8"
     },
     {
@@ -1337,7 +1337,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1356,7 +1356,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "示例声明了 200000 个数据点（dataCount），超过静态扫描上限（100000），未执行",
+      "error": "The example declares 200000 data points (dataCount), exceeding the static scan limit (100000); not executed",
       "optionHash": null
     },
     {
@@ -1545,7 +1545,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1564,7 +1564,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1588,7 +1588,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].renderItem",
+      "error": "Stripped data/geometry functions: series[0].renderItem",
       "optionHash": "fnv1a32:79d72f32"
     },
     {
@@ -1613,7 +1613,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].renderItem",
+      "error": "Stripped data/geometry functions: series[0].renderItem",
       "optionHash": "fnv1a32:468b5526"
     },
     {
@@ -1637,7 +1637,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].renderItem",
+      "error": "Stripped data/geometry functions: series[0].renderItem",
       "optionHash": "fnv1a32:91ecb2cd"
     },
     {
@@ -1661,7 +1661,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[1].renderItem",
+      "error": "Stripped data/geometry functions: series[1].renderItem",
       "optionHash": "fnv1a32:24fcbe1f"
     },
     {
@@ -1686,7 +1686,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[1].renderItem",
+      "error": "Stripped data/geometry functions: series[1].renderItem",
       "optionHash": "fnv1a32:cebd14b6"
     },
     {
@@ -1706,7 +1706,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1725,7 +1725,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -1764,7 +1764,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1788,7 +1788,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].renderItem",
+      "error": "Stripped data/geometry functions: series[0].renderItem",
       "optionHash": "fnv1a32:c74a397d"
     },
     {
@@ -1820,7 +1820,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].renderItem",
+      "error": "Stripped data/geometry functions: series[0].renderItem",
       "optionHash": "fnv1a32:518db079"
     },
     {
@@ -1844,7 +1844,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].renderItem",
+      "error": "Stripped data/geometry functions: series[0].renderItem",
       "optionHash": "fnv1a32:8eaa2dd2"
     },
     {
@@ -1863,7 +1863,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -1882,7 +1882,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1910,7 +1910,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].renderItem",
+      "error": "Stripped data/geometry functions: series[0].renderItem",
       "optionHash": "fnv1a32:ac50bebe"
     },
     {
@@ -1929,7 +1929,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1948,7 +1948,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -1968,7 +1968,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "含有 dataset.transform，静态 JSON 不含变换结果",
+      "error": "Contains dataset.transform; the static JSON does not contain transform results",
       "optionHash": null
     },
     {
@@ -1988,7 +1988,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "含有 dataset.transform，静态 JSON 不含变换结果",
+      "error": "Contains dataset.transform; the static JSON does not contain transform results",
       "optionHash": null
     },
     {
@@ -2047,7 +2047,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -2068,7 +2068,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2147,7 +2147,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2166,7 +2166,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2185,7 +2185,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -2318,7 +2318,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2365,7 +2365,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2412,7 +2412,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2450,7 +2450,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2512,7 +2512,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2531,7 +2531,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2647,7 +2647,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -2875,7 +2875,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -2894,7 +2894,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -2913,7 +2913,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -2932,7 +2932,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -2951,7 +2951,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "series 数据没有非零数值（疑似空数据/全零）",
+      "error": "series data has no non-zero values (suspected empty or all-zero data)",
       "optionHash": null
     },
     {
@@ -2989,7 +2989,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -3008,7 +3008,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -3027,7 +3027,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -3065,7 +3065,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -3141,7 +3141,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "graphic 是示例主内容，当前目录不支持",
+      "error": "graphic is the main content of this example; the current catalog does not support it",
       "optionHash": null
     },
     {
@@ -3160,7 +3160,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "graphic 是示例主内容，当前目录不支持",
+      "error": "graphic is the main content of this example; the current catalog does not support it",
       "optionHash": null
     },
     {
@@ -3179,7 +3179,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "graphic 是示例主内容，当前目录不支持",
+      "error": "graphic is the main content of this example; the current catalog does not support it",
       "optionHash": null
     },
     {
@@ -3313,7 +3313,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "parse",
-      "error": "非有限数值（NaN/Infinity） @ series[0].data[391][1]",
+      "error": "Non-finite number (NaN/Infinity) @ series[0].data[391][1]",
       "optionHash": null
     },
     {
@@ -3376,7 +3376,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -3396,7 +3396,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -3434,7 +3434,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -3492,7 +3492,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "graphic 是示例主内容，当前目录不支持",
+      "error": "graphic is the main content of this example; the current catalog does not support it",
       "optionHash": null
     },
     {
@@ -3649,7 +3649,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -4107,7 +4107,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series.renderItem",
+      "error": "Stripped data/geometry functions: series.renderItem",
       "optionHash": "fnv1a32:9e89c903"
     },
     {
@@ -4270,7 +4270,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -4289,7 +4289,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -4456,7 +4456,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "主内容依赖 timeline，当前目录不支持",
+      "error": "Main content depends on timeline; the current catalog does not support it",
       "optionHash": null
     },
     {
@@ -4475,7 +4475,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -4560,7 +4560,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -4617,7 +4617,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -4683,7 +4683,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -4707,7 +4707,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].data[0].animationDelay",
+      "error": "Stripped data/geometry functions: series[0].data[0].animationDelay",
       "optionHash": "fnv1a32:7d1162c6"
     },
     {
@@ -4726,7 +4726,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -4978,7 +4978,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -4997,7 +4997,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5231,7 +5231,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5269,7 +5269,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5288,7 +5288,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5307,7 +5307,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5364,7 +5364,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -5426,7 +5426,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "library",
-      "error": "依赖 ecStat / d3 / 外部库，静态扫描不执行",
+      "error": "Depends on ecStat / d3 / external libraries; static scan does not execute",
       "optionHash": null
     },
     {
@@ -5445,7 +5445,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "library",
-      "error": "依赖 ecStat / d3 / 外部库，静态扫描不执行",
+      "error": "Depends on ecStat / d3 / external libraries; static scan does not execute",
       "optionHash": null
     },
     {
@@ -5483,7 +5483,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "library",
-      "error": "依赖 ecStat / d3 / 外部库，静态扫描不执行",
+      "error": "Depends on ecStat / d3 / external libraries; static scan does not execute",
       "optionHash": null
     },
     {
@@ -5534,7 +5534,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].symbolSize",
+      "error": "Stripped data/geometry functions: series[0].symbolSize",
       "optionHash": "fnv1a32:3acdb5b5"
     },
     {
@@ -5562,7 +5562,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].symbolSize",
+      "error": "Stripped data/geometry functions: series[0].symbolSize",
       "optionHash": "fnv1a32:65477ae8"
     },
     {
@@ -5581,7 +5581,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "数据量过大（1000000 点），超过静态扫描上限（100000），已中止",
+      "error": "Data volume too large (1000000 points); exceeds the static scan limit (100000); aborted",
       "optionHash": null
     },
     {
@@ -5600,7 +5600,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5619,7 +5619,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "library",
-      "error": "依赖 ecStat / d3 / 外部库，静态扫描不执行",
+      "error": "Depends on ecStat / d3 / external libraries; static scan does not execute",
       "optionHash": null
     },
     {
@@ -5638,7 +5638,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "library",
-      "error": "依赖 ecStat / d3 / 外部库，静态扫描不执行",
+      "error": "Depends on ecStat / d3 / external libraries; static scan does not execute",
       "optionHash": null
     },
     {
@@ -5677,7 +5677,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5696,7 +5696,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5715,7 +5715,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5734,7 +5734,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5766,7 +5766,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].symbolSize",
+      "error": "Stripped data/geometry functions: series[0].symbolSize",
       "optionHash": "fnv1a32:1fd387cb"
     },
     {
@@ -5785,7 +5785,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "library",
-      "error": "依赖 ecStat / d3 / 外部库，静态扫描不执行",
+      "error": "Depends on ecStat / d3 / external libraries; static scan does not execute",
       "optionHash": null
     },
     {
@@ -5817,7 +5817,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].symbolSize",
+      "error": "Stripped data/geometry functions: series[0].symbolSize",
       "optionHash": "fnv1a32:5e09ae31"
     },
     {
@@ -5884,7 +5884,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].symbolSize",
+      "error": "Stripped data/geometry functions: series[0].symbolSize",
       "optionHash": "fnv1a32:de7647ca"
     },
     {
@@ -5903,7 +5903,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -5922,7 +5922,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "dynamic",
-      "error": "使用定时器（setTimeout/setInterval/rAF），首帧 option 不可作为验证样本",
+      "error": "Uses timers (setTimeout/setInterval/rAF); the first-frame option cannot be used as a validation sample",
       "optionHash": null
     },
     {
@@ -6160,7 +6160,7 @@
       ],
       "converted": true,
       "blocked": "function",
-      "error": "剥离了数据/几何相关函数：series[0].sort",
+      "error": "Stripped data/geometry functions: series[0].sort",
       "optionHash": "fnv1a32:400d636b"
     },
     {
@@ -6469,7 +6469,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6507,7 +6507,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6526,7 +6526,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6564,7 +6564,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6583,7 +6583,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6602,7 +6602,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6621,7 +6621,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6640,7 +6640,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6659,7 +6659,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6697,7 +6697,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6716,7 +6716,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     },
     {
@@ -6735,7 +6735,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "content",
-      "error": "使用 geo / registerMap，排除地图片段",
+      "error": "Uses geo / registerMap; map examples are excluded",
       "optionHash": null
     },
     {
@@ -6755,7 +6755,7 @@
       "stripped": [],
       "converted": false,
       "blocked": "data",
-      "error": "依赖远程数据（$.get/$.getJSON/$.when/XHR/fetch），未执行",
+      "error": "Depends on remote data ($.get/$.getJSON/$.when/XHR/fetch); not executed",
       "optionHash": null
     }
   ]
