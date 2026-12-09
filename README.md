@@ -56,13 +56,13 @@ Requirements:
 - Dart `>=3.4.0 <4.0.0`
 
 The package is published on [pub.dev](https://pub.dev/packages/echarts_flutter)
-as `echarts_flutter` (current version 0.1.0).
+as `echarts_flutter` (current version 0.1.1).
 
 ```yaml
 dependencies:
   flutter:
     sdk: flutter
-  echarts_flutter: ^0.1.0
+  echarts_flutter: ^0.1.1
 ```
 
 Minimal chart:
