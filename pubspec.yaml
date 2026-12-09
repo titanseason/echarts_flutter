@@ -1,7 +1,6 @@
 name: echarts_flutter
 description: Dart-native ECharts option subset renderer for Flutter.
 version: 0.1.0
-publish_to: none
 homepage: https://github.com/titanseason/echarts-flutter
 repository: https://github.com/titanseason/echarts-flutter
 issue_tracker: https://github.com/titanseason/echarts-flutter/issues
