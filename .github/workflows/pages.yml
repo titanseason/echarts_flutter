@@ -1,7 +1,8 @@
 name: Deploy gallery
 
 on:
-  # Enable the push trigger after the repository is public and Pages is enabled.
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

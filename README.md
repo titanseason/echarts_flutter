@@ -217,8 +217,8 @@ flutter run -d chrome     # or macos / a connected device
 ```
 
 The example app is a gallery of official ECharts examples and local comparison
-cases. Run it locally with the command above; a hosted gallery is not available
-yet.
+cases. Run it locally with the command above, or open the hosted gallery at
+https://titanseason.github.io/echarts-flutter/.
 
 ## Development
 
