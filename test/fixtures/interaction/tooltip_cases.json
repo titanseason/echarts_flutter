@@ -1,0 +1,356 @@
+{
+  "source": "echarts@6.1.0",
+  "generatedBy": "tools/gen_interaction_fixtures.mjs",
+  "method": "SSR chart + echarts/lib/component/tooltip/seriesFormatTooltip.js defaultSeriesFormatTooltip; pie percent from getDataParams().percent. expected = Dart renderer projection (documented deviations in SUPPORT.md §6).",
+  "cases": [
+    {
+      "id": "tooltip-bar-item",
+      "kind": "item",
+      "note": "Bar item: header = series name, row = category + value.",
+      "option": {
+        "tooltip": {
+          "trigger": "item"
+        },
+        "xAxis": {
+          "type": "category",
+          "data": [
+            "Mon",
+            "Tue",
+            "Wed"
+          ]
+        },
+        "yAxis": {
+          "type": "value"
+        },
+        "series": [
+          {
+            "type": "bar",
+            "name": "Sales",
+            "data": [
+              10,
+              20,
+              30
+            ]
+          }
+        ]
+      },
+      "seriesIndex": 0,
+      "dataIndex": 1,
+      "type": "bar",
+      "echarts": {
+        "fragment": {
+          "header": "Sales",
+          "noHeader": false,
+          "sortParam": 20,
+          "blocks": [
+            {
+              "markerType": "item",
+              "markerColor": "#5470c6",
+              "name": "Tue",
+              "noName": false,
+              "value": 20,
+              "valueType": "float",
+              "dataIndex": 1,
+              "type": "nameValue"
+            }
+          ],
+          "type": "section"
+        },
+        "percent": null
+      },
+      "expected": {
+        "title": "Sales",
+        "rows": [
+          {
+            "name": "Tue",
+            "value": "20"
+          }
+        ],
+        "percent": null
+      }
+    },
+    {
+      "id": "tooltip-pie-item",
+      "kind": "item",
+      "note": "Pie item: ECharts default markup carries the raw value; percent comes from getDataParams().percent. The Dart renderer appends it as (45.00%), matching the common `{b}: {c} ({d}%)` formatter shape.",
+      "option": {
+        "tooltip": {
+          "trigger": "item"
+        },
+        "series": [
+          {
+            "type": "pie",
+            "name": "Source",
+            "data": [
+              {
+                "value": 45,
+                "name": "A"
+              },
+              {
+                "value": 30,
+                "name": "B"
+              },
+              {
+                "value": 25,
+                "name": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "seriesIndex": 0,
+      "dataIndex": 0,
+      "type": "pie",
+      "echarts": {
+        "fragment": {
+          "header": "Source",
+          "noHeader": false,
+          "sortParam": 45,
+          "blocks": [
+            {
+              "markerType": "item",
+              "markerColor": "#5470c6",
+              "name": "A",
+              "noName": false,
+              "value": 45,
+              "valueType": "float",
+              "dataIndex": 0,
+              "type": "nameValue"
+            }
+          ],
+          "type": "section"
+        },
+        "percent": 45
+      },
+      "expected": {
+        "title": "Source",
+        "rows": [
+          {
+            "name": "A",
+            "value": "45 (45.00%)"
+          }
+        ],
+        "percent": 45
+      }
+    },
+    {
+      "id": "tooltip-candlestick-item",
+      "kind": "item",
+      "note": "Candlestick: ECharts emits the category as an extra first block and uses dimension names open / close / lowest / highest. The Dart renderer puts the category in the title and capitalizes the four labels.",
+      "option": {
+        "tooltip": {
+          "trigger": "item"
+        },
+        "xAxis": {
+          "type": "category",
+          "data": [
+            "1/3",
+            "1/4"
+          ]
+        },
+        "yAxis": {
+          "type": "value"
+        },
+        "series": [
+          {
+            "type": "candlestick",
+            "name": "Price",
+            "data": [
+              [
+                23.5,
+                25.1,
+                22.8,
+                25.6
+              ],
+              [
+                25.1,
+                24.4,
+                23.9,
+                25.8
+              ]
+            ]
+          }
+        ]
+      },
+      "seriesIndex": 0,
+      "dataIndex": 0,
+      "type": "candlestick",
+      "echarts": {
+        "fragment": {
+          "header": "Price",
+          "noHeader": false,
+          "blocks": [
+            {
+              "markerType": "item",
+              "markerColor": "#eb5454",
+              "name": "1/3",
+              "noName": false,
+              "value": [],
+              "valueType": [],
+              "dataIndex": 0,
+              "type": "nameValue"
+            },
+            {
+              "markerType": "subItem",
+              "markerColor": "#eb5454",
+              "name": "open",
+              "value": 23.5,
+              "valueType": "float",
+              "type": "nameValue"
+            },
+            {
+              "markerType": "subItem",
+              "markerColor": "#eb5454",
+              "name": "close",
+              "value": 25.1,
+              "valueType": "float",
+              "type": "nameValue"
+            },
+            {
+              "markerType": "subItem",
+              "markerColor": "#eb5454",
+              "name": "lowest",
+              "value": 22.8,
+              "valueType": "float",
+              "type": "nameValue"
+            },
+            {
+              "markerType": "subItem",
+              "markerColor": "#eb5454",
+              "name": "highest",
+              "value": 25.6,
+              "valueType": "float",
+              "type": "nameValue"
+            }
+          ],
+          "type": "section"
+        },
+        "percent": null
+      },
+      "expected": {
+        "title": "Price",
+        "rows": [
+          {
+            "echartsName": "open",
+            "name": "Open",
+            "value": "23.5"
+          },
+          {
+            "echartsName": "close",
+            "name": "Close",
+            "value": "25.1"
+          },
+          {
+            "echartsName": "lowest",
+            "name": "Low",
+            "value": "22.8"
+          },
+          {
+            "echartsName": "highest",
+            "name": "High",
+            "value": "25.6"
+          }
+        ],
+        "percent": null
+      }
+    },
+    {
+      "id": "tooltip-axis-multi-series",
+      "kind": "axis",
+      "note": "Axis trigger: one defaultSeriesFormatTooltip per series with multipleSeries=true. Row order follows series declaration order.",
+      "option": {
+        "tooltip": {
+          "trigger": "axis"
+        },
+        "xAxis": {
+          "type": "category",
+          "data": [
+            "Mon",
+            "Tue",
+            "Wed"
+          ]
+        },
+        "yAxis": {
+          "type": "value"
+        },
+        "series": [
+          {
+            "type": "bar",
+            "name": "Sales",
+            "data": [
+              10,
+              20,
+              30
+            ]
+          },
+          {
+            "type": "line",
+            "name": "Trend",
+            "data": [
+              5,
+              15,
+              25
+            ]
+          }
+        ]
+      },
+      "seriesIndex": null,
+      "dataIndex": 1,
+      "type": "axis",
+      "echarts": {
+        "fragments": [
+          {
+            "header": "Sales",
+            "noHeader": true,
+            "sortParam": 20,
+            "blocks": [
+              {
+                "markerType": "item",
+                "markerColor": "#5470c6",
+                "name": "Sales",
+                "noName": false,
+                "value": 20,
+                "valueType": "float",
+                "dataIndex": 1,
+                "type": "nameValue"
+              }
+            ],
+            "type": "section"
+          },
+          {
+            "header": "Trend",
+            "noHeader": true,
+            "sortParam": 15,
+            "blocks": [
+              {
+                "markerType": "item",
+                "markerColor": "#91cc75",
+                "name": "Trend",
+                "noName": false,
+                "value": 15,
+                "valueType": "float",
+                "dataIndex": 1,
+                "type": "nameValue"
+              }
+            ],
+            "type": "section"
+          }
+        ]
+      },
+      "expected": {
+        "title": "Tue",
+        "rows": [
+          {
+            "name": "Sales",
+            "value": "20"
+          },
+          {
+            "name": "Trend",
+            "value": "15"
+          }
+        ],
+        "percent": null
+      }
+    }
+  ]
+}

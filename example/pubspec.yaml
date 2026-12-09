@@ -1,0 +1,32 @@
+name: echarts_flutter_example
+description: "Example gallery for echarts_flutter line-chart test cases."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  echarts_flutter:
+    path: ../
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/options/
+    - assets/echarts/
+    - assets/official/examples.json
+    - assets/official/thumbs/
+    - assets/official/options/

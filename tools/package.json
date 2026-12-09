@@ -1,0 +1,13 @@
+{
+  "name": "echarts-flutter-tools",
+  "private": true,
+  "type": "module",
+  "description": "Dev-only generators for echarts_flutter test fixtures. Never a dependency of the Flutter package.",
+  "scripts": {
+    "fixtures": "node gen_tick_fixtures.mjs",
+    "screenshots": "node gen_echarts_screenshots.mjs"
+  },
+  "devDependencies": {
+    "echarts": "6.1.0"
+  }
+}

@@ -1,0 +1,4 @@
+tags:
+  golden:
+    # Visual regression baselines: CI runs regular unit tests with --exclude-tags golden,
+    # then compares goldens separately via tools/check_goldens.sh to avoid duplicate runs.

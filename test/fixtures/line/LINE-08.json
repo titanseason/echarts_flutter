@@ -1,0 +1,55 @@
+{
+  "title": {
+    "text": "Breakpoints"
+  },
+  "legend": {
+    "data": [
+      "dash",
+      "null"
+    ]
+  },
+  "xAxis": {
+    "type": "category",
+    "boundaryGap": false,
+    "data": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ]
+  },
+  "yAxis": {
+    "type": "value"
+  },
+  "series": [
+    {
+      "name": "dash",
+      "type": "line",
+      "data": [
+        120,
+        132,
+        "-",
+        134,
+        "-",
+        230,
+        210
+      ]
+    },
+    {
+      "name": "null",
+      "type": "line",
+      "data": [
+        90,
+        null,
+        101,
+        null,
+        90,
+        130,
+        110
+      ]
+    }
+  ]
+}

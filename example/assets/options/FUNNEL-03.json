@@ -1,0 +1,37 @@
+{
+  "series": [
+    {
+      "name": "左对齐",
+      "type": "funnel",
+      "left": 50,
+      "right": 90,
+      "top": 24,
+      "bottom": 20,
+      "funnelAlign": "left",
+      "gap": 2,
+      "minSize": "20%",
+      "maxSize": "90%",
+      "label": {
+        "formatter": "{b}"
+      },
+      "data": [
+        {
+          "value": 80,
+          "name": "A"
+        },
+        {
+          "value": 60,
+          "name": "B"
+        },
+        {
+          "value": 40,
+          "name": "C"
+        },
+        {
+          "value": 20,
+          "name": "D"
+        }
+      ]
+    }
+  ]
+}

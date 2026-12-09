@@ -1,0 +1,202 @@
+name: CI
+
+# CI runs on ubuntu-24.04 (pinned, not ubuntu-latest).
+# - Golden baselines are split by OS (see test/flutter_test_config.dart): macOS uses
+#   goldens/, Linux uses goldens/linux/; Linux baselines are generated on CI by the
+#   update-linux-goldens job.
+# - No desktop app is launched, no Android runs, no live windows are captured; all
+#   checks run in the headless flutter_test environment and dart2js builds.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      update-linux-goldens:
+        description: 'Regenerate Linux golden baselines instead of running checks (uploads goldens/linux/ as artifacts)'
+        type: boolean
+        default: false
+      build-sp1-apk:
+        description: 'Build the SP1 probe profile APK instead of running checks (uploads app-profile.apk as artifact)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Regenerate the Linux golden baselines (goldens/linux/)
+  # on ubuntu-24.04 + Flutter 3.22.3 and upload them as artifacts.
+  # Runs only when dispatched with update-linux-goldens=true; the normal
+  # verify job is skipped in that case.
+  # Trigger: gh workflow run CI -f update-linux-goldens=true
+  # then download the two artifacts into goldens/linux/ and commit them.
+  update-linux-goldens:
+    name: regenerate Linux goldens (Flutter 3.22.3)
+    if: ${{ inputs.update-linux-goldens }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.22.3
+          channel: stable
+          cache: true
+
+      - name: Regenerate Linux golden baselines
+        # test/flutter_test_config.dart routes Linux goldens to
+        # goldens/linux/, so --update-goldens writes into the separate
+        # folder and never touches the macOS baselines.
+        run: flutter test --update-goldens test/golden
+
+      - name: Upload Linux goldens
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-goldens
+          path: test/golden/goldens/linux
+          if-no-files-found: error
+
+      - name: Upload Linux goldens (interaction)
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-goldens-interaction
+          path: test/golden/interaction/goldens/linux
+          if-no-files-found: error
+
+  # Build the SP1 probe profile APK for software-rendered Android runs.
+  # The GitHub Linux runner has no KVM so the emulator cannot boot;
+  # the SP1 perf scenario runs on an Android box instead via a prebuilt APK
+  # (see example/lib/sp1_perf_probe_page.dart): the APK is built here
+  # with Flutter 3.22.3 + --dart-define=SP1_PROBE=true, downloaded,
+  # uploaded to the box and installed via adb, and SP1_PERF is read
+  # from the probe page on screen (screencap; logcat is unusable on
+  # the box). Runs only when dispatched with build-sp1-apk=true.
+  # Trigger: gh workflow run CI -f build-sp1-apk=true
+  build-sp1-apk:
+    name: build SP1 probe APK (Flutter 3.22.3)
+    if: ${{ inputs.build-sp1-apk && !inputs.update-linux-goldens }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.22.3
+          channel: stable
+          cache: true
+
+      - name: Set up Java 17
+        # Gradle needs a JDK; pin 17 (the Flutter 3.22 era JDK).
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Build SP1 probe profile APK
+        run: (cd example && flutter build apk --profile --dart-define=SP1_PROBE=true)
+
+      - name: Upload SP1 probe APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: sp1-probe-apk
+          path: example/build/app/outputs/flutter-apk/app-profile.apk
+          if-no-files-found: error
+
+  verify:
+    name: test / goldens / perf / web
+    if: ${{ !inputs.update-linux-goldens && !inputs.build-sp1-apk }}
+    # ubuntu-24.04 pinned (not ubuntu-latest).
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Disk space
+        run: df -h; free -h
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.22.3
+          channel: stable
+          cache: true
+
+      - name: Set up Node
+        # Node 24 LTS: scanner output is normalized, and this avoids the
+        # Node 20 deprecation shim on GitHub-hosted runners.
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Restore official option scan cache
+        # Key covers official source bytes + scanner source. Cache entries are
+        # additionally keyed per file by source+scanner hash inside the scanner,
+        # so a restore from an older key can only produce safe partial hits.
+        uses: actions/cache@v6
+        with:
+          path: tools/coverage/cache
+          key: coverage-scan-${{ runner.os }}-${{ hashFiles('tools/scan_official_coverage.mjs', 'example/assets/official/examples.json', 'example/assets/official/options/*.js') }}
+          restore-keys: |
+            coverage-scan-${{ runner.os }}-
+
+      - name: Flutter version
+        run: flutter --version
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Install example dependencies
+        run: (cd example && flutter pub get)
+
+      - name: Scanner cache key tests
+        run: node --test tools/scan_official_coverage_test.mjs
+
+      - name: Coverage pipeline consistency
+        run: tools/check_coverage.sh
+
+      - name: Coverage offline scan drift
+        run: tools/check_coverage.sh --scan
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Unit and widget tests (golden excluded)
+        run: flutter test --exclude-tags golden
+
+      - name: Golden regression (no update)
+        run: tools/check_goldens.sh
+
+      - name: Example tests
+        working-directory: example
+        run: flutter test
+
+      - name: Performance baseline
+        run: tools/perf_baseline.sh
+
+      - name: Build web gallery
+        if: always()
+        run: tools/build_gallery.sh
+
+      - name: Upload web gallery
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: web-gallery
+          path: example/build/web
+          if-no-files-found: error
+          retention-days: 7

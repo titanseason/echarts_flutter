@@ -1,0 +1,2318 @@
+{
+  "width": 800,
+  "height": 520,
+  "cases": {
+    "BAR-01": {
+      "optionHash": "fnv1a32:95cca8a9",
+      "light": {
+        "file": "BAR-01.png",
+        "bytes": 8275,
+        "pngHash": "fnv1a32:8ec7ed00",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "BAR-01_dark.png",
+        "bytes": 8293,
+        "pngHash": "fnv1a32:6a225f74",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "BAR-02": {
+      "optionHash": "fnv1a32:03d67c68",
+      "light": {
+        "file": "BAR-02.png",
+        "bytes": 8596,
+        "pngHash": "fnv1a32:b5d30b62",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "BAR-02_dark.png",
+        "bytes": 8698,
+        "pngHash": "fnv1a32:c62ed1ed",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "BAR-03": {
+      "optionHash": "fnv1a32:76101ab1",
+      "light": {
+        "file": "BAR-03.png",
+        "bytes": 8516,
+        "pngHash": "fnv1a32:84506000",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "BAR-03_dark.png",
+        "bytes": 8607,
+        "pngHash": "fnv1a32:19bc18c9",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "BOXPLOT-01": {
+      "optionHash": "fnv1a32:e8b37dbd",
+      "light": {
+        "file": "BOXPLOT-01.png",
+        "bytes": 13193,
+        "pngHash": "fnv1a32:36fdef86",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "BOXPLOT-01_dark.png",
+        "bytes": 13331,
+        "pngHash": "fnv1a32:6392a620",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "BOXPLOT-02": {
+      "optionHash": "fnv1a32:d5bd63d7",
+      "light": {
+        "file": "BOXPLOT-02.png",
+        "bytes": 12524,
+        "pngHash": "fnv1a32:6289bb7e",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "BOXPLOT-02_dark.png",
+        "bytes": 12588,
+        "pngHash": "fnv1a32:e46001b7",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "CALENDAR-01": {
+      "optionHash": "fnv1a32:30af4f6f",
+      "light": {
+        "file": "CALENDAR-01.png",
+        "bytes": 4893,
+        "pngHash": "fnv1a32:314aa604",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "CALENDAR-01_dark.png",
+        "bytes": 4871,
+        "pngHash": "fnv1a32:1986972c",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "CANDLE-01": {
+      "optionHash": "fnv1a32:dd74ef0d",
+      "light": {
+        "file": "CANDLE-01.png",
+        "bytes": 10063,
+        "pngHash": "fnv1a32:02d0a45d",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "CANDLE-01_dark.png",
+        "bytes": 10172,
+        "pngHash": "fnv1a32:f4ffa699",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "CANDLE-02": {
+      "optionHash": "fnv1a32:5ef4f468",
+      "light": {
+        "file": "CANDLE-02.png",
+        "bytes": 7975,
+        "pngHash": "fnv1a32:c745d11b",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "CANDLE-02_dark.png",
+        "bytes": 8032,
+        "pngHash": "fnv1a32:53a06b82",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "CANDLE-03": {
+      "optionHash": "fnv1a32:f9ed5b02",
+      "light": {
+        "file": "CANDLE-03.png",
+        "bytes": 7457,
+        "pngHash": "fnv1a32:5ee41dd3",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "CANDLE-03_dark.png",
+        "bytes": 7451,
+        "pngHash": "fnv1a32:49fcd7da",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "CHORD-01": {
+      "optionHash": "fnv1a32:6ea501ee",
+      "light": {
+        "file": "CHORD-01.png",
+        "bytes": 27637,
+        "pngHash": "fnv1a32:66fa042e",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "CHORD-01_dark.png",
+        "bytes": 28972,
+        "pngHash": "fnv1a32:1309a11d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "CHORD-02": {
+      "optionHash": "fnv1a32:819d5231",
+      "light": {
+        "file": "CHORD-02.png",
+        "bytes": 28050,
+        "pngHash": "fnv1a32:2dd65451",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "CHORD-02_dark.png",
+        "bytes": 30315,
+        "pngHash": "fnv1a32:b09d5f9d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "DATASET-01": {
+      "optionHash": "fnv1a32:c1bf8191",
+      "light": {
+        "file": "DATASET-01.png",
+        "bytes": 12853,
+        "pngHash": "fnv1a32:0a737b2e",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "DATASET-01_dark.png",
+        "bytes": 12901,
+        "pngHash": "fnv1a32:786d3b75",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "DATASET-02": {
+      "optionHash": "fnv1a32:e8ca2ddc",
+      "light": {
+        "file": "DATASET-02.png",
+        "bytes": 12853,
+        "pngHash": "fnv1a32:0a737b2e",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "DATASET-02_dark.png",
+        "bytes": 12901,
+        "pngHash": "fnv1a32:786d3b75",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "DATASET-03": {
+      "optionHash": "fnv1a32:0e104ee2",
+      "light": {
+        "file": "DATASET-03.png",
+        "bytes": 37299,
+        "pngHash": "fnv1a32:ab7703b5",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "DATASET-03_dark.png",
+        "bytes": 43719,
+        "pngHash": "fnv1a32:e12d1a29",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-area-pieces": {
+      "optionHash": "fnv1a32:e3ee4a08",
+      "light": {
+        "file": "EX-area-pieces.png",
+        "bytes": 23575,
+        "pngHash": "fnv1a32:eb8915f8",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-area-pieces_dark.png",
+        "bytes": 23148,
+        "pngHash": "fnv1a32:48bb60a2",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-area-rainfall": {
+      "optionHash": "fnv1a32:95e06a2d",
+      "light": {
+        "file": "EX-area-rainfall.png",
+        "bytes": 51159,
+        "pngHash": "fnv1a32:285be6ca",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-area-rainfall_dark.png",
+        "bytes": 50708,
+        "pngHash": "fnv1a32:b54d5ca2",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-area-simple": {
+      "optionHash": "fnv1a32:15524a16",
+      "light": {
+        "file": "EX-area-simple.png",
+        "bytes": 37375,
+        "pngHash": "fnv1a32:d4239a89",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-area-simple_dark.png",
+        "bytes": 41103,
+        "pngHash": "fnv1a32:0c791da0",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-area-stack": {
+      "optionHash": "fnv1a32:38d464fb",
+      "light": {
+        "file": "EX-area-stack.png",
+        "bytes": 39593,
+        "pngHash": "fnv1a32:47b84694",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-area-stack_dark.png",
+        "bytes": 36999,
+        "pngHash": "fnv1a32:ed313cb8",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-animation-delay": {
+      "optionHash": "fnv1a32:09e73eb1",
+      "light": {
+        "file": "EX-bar-animation-delay.png",
+        "bytes": 20983,
+        "pngHash": "fnv1a32:1502dffb",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-animation-delay_dark.png",
+        "bytes": 21325,
+        "pngHash": "fnv1a32:e452441c",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-background": {
+      "optionHash": "fnv1a32:34b7d4c8",
+      "light": {
+        "file": "EX-bar-background.png",
+        "bytes": 8680,
+        "pngHash": "fnv1a32:e178b7d0",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-background_dark.png",
+        "bytes": 8684,
+        "pngHash": "fnv1a32:9163abe1",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-brush": {
+      "optionHash": "fnv1a32:8ed910a9",
+      "light": {
+        "file": "EX-bar-brush.png",
+        "bytes": 15267,
+        "pngHash": "fnv1a32:ff1a0a15",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-brush_dark.png",
+        "bytes": 15528,
+        "pngHash": "fnv1a32:0db16c99",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-data-color": {
+      "optionHash": "fnv1a32:e34a3bc2",
+      "light": {
+        "file": "EX-bar-data-color.png",
+        "bytes": 8266,
+        "pngHash": "fnv1a32:bc2880e8",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-data-color_dark.png",
+        "bytes": 8295,
+        "pngHash": "fnv1a32:993d1f19",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-drilldown": {
+      "optionHash": "fnv1a32:855f656d",
+      "light": {
+        "file": "EX-bar-drilldown.png",
+        "bytes": 5851,
+        "pngHash": "fnv1a32:09e1d9ef",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-drilldown_dark.png",
+        "bytes": 5860,
+        "pngHash": "fnv1a32:c3cb2af0",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-gradient": {
+      "optionHash": "fnv1a32:299b9b34",
+      "light": {
+        "file": "EX-bar-gradient.png",
+        "bytes": 43325,
+        "pngHash": "fnv1a32:f8a5b341",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-gradient_dark.png",
+        "bytes": 43452,
+        "pngHash": "fnv1a32:cf6ea664",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-label-rotation": {
+      "optionHash": "fnv1a32:1441a05d",
+      "light": {
+        "file": "EX-bar-label-rotation.png",
+        "bytes": 38961,
+        "pngHash": "fnv1a32:7d8713d1",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-label-rotation_dark.png",
+        "bytes": 40455,
+        "pngHash": "fnv1a32:8b988abd",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-multi-drilldown": {
+      "optionHash": "fnv1a32:a3854e25",
+      "light": {
+        "file": "EX-bar-multi-drilldown.png",
+        "bytes": 6384,
+        "pngHash": "fnv1a32:de69bf08",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-multi-drilldown_dark.png",
+        "bytes": 6442,
+        "pngHash": "fnv1a32:b7b6d266",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-negative": {
+      "optionHash": "fnv1a32:f7e40856",
+      "light": {
+        "file": "EX-bar-negative.png",
+        "bytes": 23426,
+        "pngHash": "fnv1a32:4a000185",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-negative_dark.png",
+        "bytes": 24382,
+        "pngHash": "fnv1a32:ed499801",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-negative2": {
+      "optionHash": "fnv1a32:cf9d3d73",
+      "light": {
+        "file": "EX-bar-negative2.png",
+        "bytes": 16119,
+        "pngHash": "fnv1a32:36192976",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-negative2_dark.png",
+        "bytes": 15961,
+        "pngHash": "fnv1a32:863a1d6e",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-polar-real-estate": {
+      "optionHash": "fnv1a32:890e842d",
+      "light": {
+        "file": "EX-bar-polar-real-estate.png",
+        "bytes": 68095,
+        "pngHash": "fnv1a32:57ec372f",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-polar-real-estate_dark.png",
+        "bytes": 67398,
+        "pngHash": "fnv1a32:45052f38",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-rich-text": {
+      "optionHash": "fnv1a32:81067bb3",
+      "light": {
+        "file": "EX-bar-rich-text.png",
+        "bytes": 32422,
+        "pngHash": "fnv1a32:5a131efc",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-rich-text_dark.png",
+        "bytes": 32067,
+        "pngHash": "fnv1a32:ee6149fb",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-stack-borderRadius": {
+      "optionHash": "fnv1a32:d7e43a66",
+      "light": {
+        "file": "EX-bar-stack-borderRadius.png",
+        "bytes": 13483,
+        "pngHash": "fnv1a32:39de9331",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-stack-borderRadius_dark.png",
+        "bytes": 13609,
+        "pngHash": "fnv1a32:4089f635",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-stack-normalization": {
+      "optionHash": "fnv1a32:8be095ae",
+      "light": {
+        "file": "EX-bar-stack-normalization.png",
+        "bytes": 86111,
+        "pngHash": "fnv1a32:1f9f27af",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-stack-normalization_dark.png",
+        "bytes": 92260,
+        "pngHash": "fnv1a32:9261b93e",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-stack-normalization-and-variation": {
+      "optionHash": "fnv1a32:142b7308",
+      "light": {
+        "file": "EX-bar-stack-normalization-and-variation.png",
+        "bytes": 93742,
+        "pngHash": "fnv1a32:f5f75c9e",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-stack-normalization-and-variation_dark.png",
+        "bytes": 96565,
+        "pngHash": "fnv1a32:48897742",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-tick-align": {
+      "optionHash": "fnv1a32:925718a3",
+      "light": {
+        "file": "EX-bar-tick-align.png",
+        "bytes": 8760,
+        "pngHash": "fnv1a32:71edabb9",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-tick-align_dark.png",
+        "bytes": 8769,
+        "pngHash": "fnv1a32:c7d6a43d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-waterfall": {
+      "optionHash": "fnv1a32:8892d700",
+      "light": {
+        "file": "EX-bar-waterfall.png",
+        "bytes": 21315,
+        "pngHash": "fnv1a32:132400e6",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-waterfall_dark.png",
+        "bytes": 20538,
+        "pngHash": "fnv1a32:6d088ac1",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-waterfall2": {
+      "optionHash": "fnv1a32:b8c24a74",
+      "light": {
+        "file": "EX-bar-waterfall2.png",
+        "bytes": 23620,
+        "pngHash": "fnv1a32:a18e2e78",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-waterfall2_dark.png",
+        "bytes": 24942,
+        "pngHash": "fnv1a32:c3e35bc0",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar-y-category-stack": {
+      "optionHash": "fnv1a32:18236d26",
+      "light": {
+        "file": "EX-bar-y-category-stack.png",
+        "bytes": 33033,
+        "pngHash": "fnv1a32:5dc2292f",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar-y-category-stack_dark.png",
+        "bytes": 33742,
+        "pngHash": "fnv1a32:fed15158",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bar1": {
+      "optionHash": "fnv1a32:5de1c124",
+      "light": {
+        "file": "EX-bar1.png",
+        "bytes": 26905,
+        "pngHash": "fnv1a32:3fadebad",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bar1_dark.png",
+        "bytes": 27437,
+        "pngHash": "fnv1a32:eefdcd12",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-bump-chart": {
+      "optionHash": "fnv1a32:8e728f00",
+      "light": {
+        "file": "EX-bump-chart.png",
+        "bytes": 157017,
+        "pngHash": "fnv1a32:fa77bdf5",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-bump-chart_dark.png",
+        "bytes": 148592,
+        "pngHash": "fnv1a32:26ab824b",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-calendar-heatmap": {
+      "optionHash": "fnv1a32:e4b385f2",
+      "light": {
+        "file": "EX-calendar-heatmap.png",
+        "bytes": 22782,
+        "pngHash": "fnv1a32:d9c62e25",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-calendar-heatmap_dark.png",
+        "bytes": 23897,
+        "pngHash": "fnv1a32:5effcbdc",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-calendar-simple": {
+      "optionHash": "fnv1a32:4fa8f367",
+      "light": {
+        "file": "EX-calendar-simple.png",
+        "bytes": 14730,
+        "pngHash": "fnv1a32:b3cfcce9",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-calendar-simple_dark.png",
+        "bytes": 15160,
+        "pngHash": "fnv1a32:95f23f5a",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-candlestick-sh": {
+      "optionHash": "fnv1a32:2dcfb15e",
+      "light": {
+        "file": "EX-candlestick-sh.png",
+        "bytes": 83176,
+        "pngHash": "fnv1a32:7c4f4979",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-candlestick-sh_dark.png",
+        "bytes": 72446,
+        "pngHash": "fnv1a32:2d606467",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-candlestick-sh-2015": {
+      "optionHash": "fnv1a32:b8c1b5f3",
+      "light": {
+        "file": "EX-candlestick-sh-2015.png",
+        "bytes": 43949,
+        "pngHash": "fnv1a32:7d2efd47",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-candlestick-sh-2015_dark.png",
+        "bytes": 44105,
+        "pngHash": "fnv1a32:8525b724",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-chord-lineStyle-color": {
+      "optionHash": "fnv1a32:0ee1bc30",
+      "light": {
+        "file": "EX-chord-lineStyle-color.png",
+        "bytes": 56727,
+        "pngHash": "fnv1a32:e8802020",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-chord-lineStyle-color_dark.png",
+        "bytes": 58787,
+        "pngHash": "fnv1a32:d12ae9db",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-chord-style": {
+      "optionHash": "fnv1a32:1fa9d83e",
+      "light": {
+        "file": "EX-chord-style.png",
+        "bytes": 110663,
+        "pngHash": "fnv1a32:d1ce194d",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-chord-style_dark.png",
+        "bytes": 123436,
+        "pngHash": "fnv1a32:e7c2b04d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-dataset-encode0": {
+      "optionHash": "fnv1a32:bfcc4424",
+      "light": {
+        "file": "EX-dataset-encode0.png",
+        "bytes": 22755,
+        "pngHash": "fnv1a32:1968eaa4",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-dataset-encode0_dark.png",
+        "bytes": 22727,
+        "pngHash": "fnv1a32:da29ba5a",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-funnel-customize": {
+      "optionHash": "fnv1a32:6a77edf1",
+      "light": {
+        "file": "EX-funnel-customize.png",
+        "bytes": 36036,
+        "pngHash": "fnv1a32:c11b6f38",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-funnel-customize_dark.png",
+        "bytes": 39795,
+        "pngHash": "fnv1a32:6b727143",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-funnel-mutiple": {
+      "optionHash": "fnv1a32:8297b3ae",
+      "light": {
+        "file": "EX-funnel-mutiple.png",
+        "bytes": 35872,
+        "pngHash": "fnv1a32:619d5a3d",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-funnel-mutiple_dark.png",
+        "bytes": 37564,
+        "pngHash": "fnv1a32:d925eb9b",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-gauge": {
+      "optionHash": "fnv1a32:11de46c7",
+      "light": {
+        "file": "EX-gauge.png",
+        "bytes": 22158,
+        "pngHash": "fnv1a32:a591ff64",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-gauge_dark.png",
+        "bytes": 17204,
+        "pngHash": "fnv1a32:c3cda059",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-gauge-car": {
+      "optionHash": "fnv1a32:4c968371",
+      "light": {
+        "file": "EX-gauge-car.png",
+        "bytes": 61257,
+        "pngHash": "fnv1a32:464d2bff",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-gauge-car_dark.png",
+        "bytes": 61270,
+        "pngHash": "fnv1a32:e610f1dc",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-gauge-grade": {
+      "optionHash": "fnv1a32:4d06f711",
+      "light": {
+        "file": "EX-gauge-grade.png",
+        "bytes": 31004,
+        "pngHash": "fnv1a32:7f4b73b0",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-gauge-grade_dark.png",
+        "bytes": 33729,
+        "pngHash": "fnv1a32:1a54d0ab",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-gauge-progress": {
+      "optionHash": "fnv1a32:635b2efc",
+      "light": {
+        "file": "EX-gauge-progress.png",
+        "bytes": 25327,
+        "pngHash": "fnv1a32:4cd90e93",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-gauge-progress_dark.png",
+        "bytes": 24993,
+        "pngHash": "fnv1a32:df006d2a",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-heatmap-large": {
+      "optionHash": "fnv1a32:4e4334ed",
+      "light": {
+        "file": "EX-heatmap-large.png",
+        "bytes": 163727,
+        "pngHash": "fnv1a32:91dd0ea5",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-heatmap-large_dark.png",
+        "bytes": 175686,
+        "pngHash": "fnv1a32:4c81ed60",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-heatmap-large-piecewise": {
+      "optionHash": "fnv1a32:3a442545",
+      "light": {
+        "file": "EX-heatmap-large-piecewise.png",
+        "bytes": 146096,
+        "pngHash": "fnv1a32:17f0fc21",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-heatmap-large-piecewise_dark.png",
+        "bytes": 157888,
+        "pngHash": "fnv1a32:58b9b32f",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-intraday-breaks-2": {
+      "optionHash": "fnv1a32:4e222a90",
+      "light": {
+        "file": "EX-intraday-breaks-2.png",
+        "bytes": 40198,
+        "pngHash": "fnv1a32:2b2d172e",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-intraday-breaks-2_dark.png",
+        "bytes": 41714,
+        "pngHash": "fnv1a32:e11be119",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-line-function": {
+      "optionHash": "fnv1a32:20f3eed6",
+      "light": {
+        "file": "EX-line-function.png",
+        "bytes": 27940,
+        "pngHash": "fnv1a32:2a79a1a3",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-line-function_dark.png",
+        "bytes": 27262,
+        "pngHash": "fnv1a32:9a99120a",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-line-pen": {
+      "optionHash": "fnv1a32:582a7be8",
+      "light": {
+        "file": "EX-line-pen.png",
+        "bytes": 22679,
+        "pngHash": "fnv1a32:35578217",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-line-pen_dark.png",
+        "bytes": 21649,
+        "pngHash": "fnv1a32:9c03509b",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-line-tooltip-touch": {
+      "optionHash": "fnv1a32:2464a3d8",
+      "light": {
+        "file": "EX-line-tooltip-touch.png",
+        "bytes": 29421,
+        "pngHash": "fnv1a32:f8a69517",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-line-tooltip-touch_dark.png",
+        "bytes": 30028,
+        "pngHash": "fnv1a32:ddb42890",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-matrix-correlation-scatter": {
+      "optionHash": "fnv1a32:b4c501f4",
+      "light": {
+        "file": "EX-matrix-correlation-scatter.png",
+        "bytes": 41512,
+        "pngHash": "fnv1a32:350ff3a2",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-matrix-correlation-scatter_dark.png",
+        "bytes": 45792,
+        "pngHash": "fnv1a32:f38c5b78",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-matrix-covariance": {
+      "optionHash": "fnv1a32:973c90b4",
+      "light": {
+        "file": "EX-matrix-covariance.png",
+        "bytes": 7878,
+        "pngHash": "fnv1a32:aa4070a2",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-matrix-covariance_dark.png",
+        "bytes": 7992,
+        "pngHash": "fnv1a32:07b81ec1",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-matrix-mbti": {
+      "optionHash": "fnv1a32:2218d359",
+      "light": {
+        "file": "EX-matrix-mbti.png",
+        "bytes": 38381,
+        "pngHash": "fnv1a32:f6cd0c45",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-matrix-mbti_dark.png",
+        "bytes": 38281,
+        "pngHash": "fnv1a32:21fa2df9",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pictorialBar-body-fill": {
+      "optionHash": "fnv1a32:335a9158",
+      "light": {
+        "file": "EX-pictorialBar-body-fill.png",
+        "bytes": 31090,
+        "pngHash": "fnv1a32:e2cf78b2",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pictorialBar-body-fill_dark.png",
+        "bytes": 35510,
+        "pngHash": "fnv1a32:82852ccf",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pictorialBar-vehicle": {
+      "optionHash": "fnv1a32:c6a645fb",
+      "light": {
+        "file": "EX-pictorialBar-vehicle.png",
+        "bytes": 54446,
+        "pngHash": "fnv1a32:41e74046",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pictorialBar-vehicle_dark.png",
+        "bytes": 58103,
+        "pngHash": "fnv1a32:b2df03da",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-alignTo": {
+      "optionHash": "fnv1a32:e5403932",
+      "light": {
+        "file": "EX-pie-alignTo.png",
+        "bytes": 29913,
+        "pngHash": "fnv1a32:dce7edd6",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-alignTo_dark.png",
+        "bytes": 34143,
+        "pngHash": "fnv1a32:efdc078b",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-borderRadius": {
+      "optionHash": "fnv1a32:a35338ec",
+      "light": {
+        "file": "EX-pie-borderRadius.png",
+        "bytes": 21582,
+        "pngHash": "fnv1a32:46f502f7",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-borderRadius_dark.png",
+        "bytes": 32200,
+        "pngHash": "fnv1a32:0e337b06",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-custom": {
+      "optionHash": "fnv1a32:44a37d97",
+      "light": {
+        "file": "EX-pie-custom.png",
+        "bytes": 40489,
+        "pngHash": "fnv1a32:e78d37a5",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-custom_dark.png",
+        "bytes": 40489,
+        "pngHash": "fnv1a32:e78d37a5",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-half-donut": {
+      "optionHash": "fnv1a32:c9ae54e5",
+      "light": {
+        "file": "EX-pie-half-donut.png",
+        "bytes": 20635,
+        "pngHash": "fnv1a32:9e709e79",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-half-donut_dark.png",
+        "bytes": 22584,
+        "pngHash": "fnv1a32:c5aa0590",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-labelLine-adjust": {
+      "optionHash": "fnv1a32:99a1209e",
+      "light": {
+        "file": "EX-pie-labelLine-adjust.png",
+        "bytes": 59791,
+        "pngHash": "fnv1a32:967999f3",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-labelLine-adjust_dark.png",
+        "bytes": 70719,
+        "pngHash": "fnv1a32:fc6b71ec",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-legend": {
+      "optionHash": "fnv1a32:6658f39f",
+      "light": {
+        "file": "EX-pie-legend.png",
+        "bytes": 141457,
+        "pngHash": "fnv1a32:c1b4dbf3",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-legend_dark.png",
+        "bytes": 154768,
+        "pngHash": "fnv1a32:f7ac349d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-nest": {
+      "optionHash": "fnv1a32:fcfc9edb",
+      "light": {
+        "file": "EX-pie-nest.png",
+        "bytes": 68099,
+        "pngHash": "fnv1a32:6818ee51",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-nest_dark.png",
+        "bytes": 68929,
+        "pngHash": "fnv1a32:5a18e4e3",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-padAngle": {
+      "optionHash": "fnv1a32:861ab21b",
+      "light": {
+        "file": "EX-pie-padAngle.png",
+        "bytes": 21316,
+        "pngHash": "fnv1a32:659682ef",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-padAngle_dark.png",
+        "bytes": 22578,
+        "pngHash": "fnv1a32:24898db7",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-rich-text": {
+      "optionHash": "fnv1a32:b4cc7cea",
+      "light": {
+        "file": "EX-pie-rich-text.png",
+        "bytes": 29969,
+        "pngHash": "fnv1a32:2bbc4fc0",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-rich-text_dark.png",
+        "bytes": 31098,
+        "pngHash": "fnv1a32:4e1baef1",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-pie-roseType-simple": {
+      "optionHash": "fnv1a32:62cf316a",
+      "light": {
+        "file": "EX-pie-roseType-simple.png",
+        "bytes": 28590,
+        "pngHash": "fnv1a32:d66aec58",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-pie-roseType-simple_dark.png",
+        "bytes": 31848,
+        "pngHash": "fnv1a32:9aef75c6",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-radar-aqi": {
+      "optionHash": "fnv1a32:4ba5899a",
+      "light": {
+        "file": "EX-radar-aqi.png",
+        "bytes": 60819,
+        "pngHash": "fnv1a32:bb229ae9",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-radar-aqi_dark.png",
+        "bytes": 60819,
+        "pngHash": "fnv1a32:bb229ae9",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-radar-multiple": {
+      "optionHash": "fnv1a32:b5eb588b",
+      "light": {
+        "file": "EX-radar-multiple.png",
+        "bytes": 54742,
+        "pngHash": "fnv1a32:ccdcac68",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-radar-multiple_dark.png",
+        "bytes": 53576,
+        "pngHash": "fnv1a32:e1f3f92f",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-radar2": {
+      "optionHash": "fnv1a32:ff54a9b4",
+      "light": {
+        "file": "EX-radar2.png",
+        "bytes": 62423,
+        "pngHash": "fnv1a32:ba1b83cf",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-radar2_dark.png",
+        "bytes": 65675,
+        "pngHash": "fnv1a32:11808b74",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-scatter-aqi-color": {
+      "optionHash": "fnv1a32:b8ac90dc",
+      "light": {
+        "file": "EX-scatter-aqi-color.png",
+        "bytes": 98895,
+        "pngHash": "fnv1a32:37e12e29",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-scatter-aqi-color_dark.png",
+        "bytes": 84557,
+        "pngHash": "fnv1a32:8c55642e",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-scatter-jitter": {
+      "optionHash": "fnv1a32:c0669e78",
+      "light": {
+        "file": "EX-scatter-jitter.png",
+        "bytes": 212578,
+        "pngHash": "fnv1a32:0004ec75",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-scatter-jitter_dark.png",
+        "bytes": 225485,
+        "pngHash": "fnv1a32:a2aab9da",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "EX-scatter-weight": {
+      "optionHash": "fnv1a32:492c30f5",
+      "light": {
+        "file": "EX-scatter-weight.png",
+        "bytes": 99800,
+        "pngHash": "fnv1a32:e9f28013",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "EX-scatter-weight_dark.png",
+        "bytes": 103758,
+        "pngHash": "fnv1a32:3e949b76",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "FUNNEL-01": {
+      "optionHash": "fnv1a32:9eee202e",
+      "light": {
+        "file": "FUNNEL-01.png",
+        "bytes": 18988,
+        "pngHash": "fnv1a32:5e2c7c67",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "FUNNEL-01_dark.png",
+        "bytes": 21669,
+        "pngHash": "fnv1a32:7b87fd4f",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "FUNNEL-02": {
+      "optionHash": "fnv1a32:3e8251b4",
+      "light": {
+        "file": "FUNNEL-02.png",
+        "bytes": 15517,
+        "pngHash": "fnv1a32:7b5b7f4b",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "FUNNEL-02_dark.png",
+        "bytes": 16156,
+        "pngHash": "fnv1a32:99f00ca9",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "FUNNEL-03": {
+      "optionHash": "fnv1a32:8ed9fa38",
+      "light": {
+        "file": "FUNNEL-03.png",
+        "bytes": 8473,
+        "pngHash": "fnv1a32:d37e8d9a",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "FUNNEL-03_dark.png",
+        "bytes": 8586,
+        "pngHash": "fnv1a32:696c774c",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "GAUGE-01": {
+      "optionHash": "fnv1a32:f730165e",
+      "light": {
+        "file": "GAUGE-01.png",
+        "bytes": 24272,
+        "pngHash": "fnv1a32:8625202b",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "GAUGE-01_dark.png",
+        "bytes": 21776,
+        "pngHash": "fnv1a32:3ae6c512",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "GAUGE-02": {
+      "optionHash": "fnv1a32:6abfe602",
+      "light": {
+        "file": "GAUGE-02.png",
+        "bytes": 21471,
+        "pngHash": "fnv1a32:50eade11",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "GAUGE-02_dark.png",
+        "bytes": 16815,
+        "pngHash": "fnv1a32:8b357128",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "GAUGE-03": {
+      "optionHash": "fnv1a32:7008fa1b",
+      "light": {
+        "file": "GAUGE-03.png",
+        "bytes": 18230,
+        "pngHash": "fnv1a32:96ad9d46",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "GAUGE-03_dark.png",
+        "bytes": 19019,
+        "pngHash": "fnv1a32:61e21140",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "HEATMAP-01": {
+      "optionHash": "fnv1a32:ed461c4f",
+      "light": {
+        "file": "HEATMAP-01.png",
+        "bytes": 9951,
+        "pngHash": "fnv1a32:2210e324",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "HEATMAP-01_dark.png",
+        "bytes": 9817,
+        "pngHash": "fnv1a32:92c80639",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "HEATMAP-02": {
+      "optionHash": "fnv1a32:5b2ab8c9",
+      "light": {
+        "file": "HEATMAP-02.png",
+        "bytes": 7072,
+        "pngHash": "fnv1a32:62346d49",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "HEATMAP-02_dark.png",
+        "bytes": 7287,
+        "pngHash": "fnv1a32:05924261",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "HEATMAP-03": {
+      "optionHash": "fnv1a32:2176a2c9",
+      "light": {
+        "file": "HEATMAP-03.png",
+        "bytes": 7741,
+        "pngHash": "fnv1a32:9936d52e",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "HEATMAP-03_dark.png",
+        "bytes": 7814,
+        "pngHash": "fnv1a32:fbfdd59f",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-01": {
+      "optionHash": "fnv1a32:98b2c3eb",
+      "light": {
+        "file": "LINE-01.png",
+        "bytes": 15738,
+        "pngHash": "fnv1a32:8d4530a4",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-01_dark.png",
+        "bytes": 16024,
+        "pngHash": "fnv1a32:1bc96b8e",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-02": {
+      "optionHash": "fnv1a32:11aa8841",
+      "light": {
+        "file": "LINE-02.png",
+        "bytes": 32162,
+        "pngHash": "fnv1a32:9902a35a",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-02_dark.png",
+        "bytes": 30114,
+        "pngHash": "fnv1a32:b40fdb89",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-03": {
+      "optionHash": "fnv1a32:6995eb3f",
+      "light": {
+        "file": "LINE-03.png",
+        "bytes": 14211,
+        "pngHash": "fnv1a32:35923aae",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-03_dark.png",
+        "bytes": 13921,
+        "pngHash": "fnv1a32:debd3001",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-04": {
+      "optionHash": "fnv1a32:aee8756f",
+      "light": {
+        "file": "LINE-04.png",
+        "bytes": 20811,
+        "pngHash": "fnv1a32:185da6dd",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-04_dark.png",
+        "bytes": 17918,
+        "pngHash": "fnv1a32:ed8aa16d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-05": {
+      "optionHash": "fnv1a32:05b84cbc",
+      "light": {
+        "file": "LINE-05.png",
+        "bytes": 12993,
+        "pngHash": "fnv1a32:081b0f34",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-05_dark.png",
+        "bytes": 12720,
+        "pngHash": "fnv1a32:28cff7a3",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-06": {
+      "optionHash": "fnv1a32:5020cff2",
+      "light": {
+        "file": "LINE-06.png",
+        "bytes": 37651,
+        "pngHash": "fnv1a32:76fd313e",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-06_dark.png",
+        "bytes": 35469,
+        "pngHash": "fnv1a32:6e93e6e5",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-07": {
+      "optionHash": "fnv1a32:6f316f32",
+      "light": {
+        "file": "LINE-07.png",
+        "bytes": 46526,
+        "pngHash": "fnv1a32:9d5d214b",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-07_dark.png",
+        "bytes": 47830,
+        "pngHash": "fnv1a32:9c37e02d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-08": {
+      "optionHash": "fnv1a32:f1620238",
+      "light": {
+        "file": "LINE-08.png",
+        "bytes": 14824,
+        "pngHash": "fnv1a32:95331036",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-08_dark.png",
+        "bytes": 13910,
+        "pngHash": "fnv1a32:4df3d12f",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-09": {
+      "optionHash": "fnv1a32:67ea9675",
+      "light": {
+        "file": "LINE-09.png",
+        "bytes": 18645,
+        "pngHash": "fnv1a32:fc05a311",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-09_dark.png",
+        "bytes": 18488,
+        "pngHash": "fnv1a32:c03ad29d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-10": {
+      "optionHash": "fnv1a32:735d112c",
+      "light": {
+        "file": "LINE-10.png",
+        "bytes": 18240,
+        "pngHash": "fnv1a32:24987337",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-10_dark.png",
+        "bytes": 19177,
+        "pngHash": "fnv1a32:ba7e6429",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-11": {
+      "optionHash": "fnv1a32:e7d73522",
+      "light": {
+        "file": "LINE-11.png",
+        "bytes": 32720,
+        "pngHash": "fnv1a32:301cb58d",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-11_dark.png",
+        "bytes": 33034,
+        "pngHash": "fnv1a32:c4d3c97e",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-12": {
+      "optionHash": "fnv1a32:f25d077c",
+      "light": {
+        "file": "LINE-12.png",
+        "bytes": 20221,
+        "pngHash": "fnv1a32:9a8be2fe",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-12_dark.png",
+        "bytes": 21006,
+        "pngHash": "fnv1a32:d3fe1b43",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-13": {
+      "optionHash": "fnv1a32:2350f1d9",
+      "light": {
+        "file": "LINE-13.png",
+        "bytes": 72591,
+        "pngHash": "fnv1a32:fa79305d",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-13_dark.png",
+        "bytes": 75611,
+        "pngHash": "fnv1a32:9535d672",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-14": {
+      "optionHash": "fnv1a32:1ac5f536",
+      "light": {
+        "file": "LINE-14.png",
+        "bytes": 40973,
+        "pngHash": "fnv1a32:4bea8c49",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-14_dark.png",
+        "bytes": 39846,
+        "pngHash": "fnv1a32:8ee8615c",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-15": {
+      "optionHash": "fnv1a32:cf0a1564",
+      "light": {
+        "file": "LINE-15.png",
+        "bytes": 39495,
+        "pngHash": "fnv1a32:aaa2b105",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-15_dark.png",
+        "bytes": 35227,
+        "pngHash": "fnv1a32:cfb02fc4",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-16": {
+      "optionHash": "fnv1a32:67d84601",
+      "light": {
+        "file": "LINE-16.png",
+        "bytes": 50146,
+        "pngHash": "fnv1a32:e6aad971",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-16_dark.png",
+        "bytes": 53132,
+        "pngHash": "fnv1a32:754438f8",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-17": {
+      "optionHash": "fnv1a32:18715b11",
+      "light": {
+        "file": "LINE-17.png",
+        "bytes": 31610,
+        "pngHash": "fnv1a32:9581838f",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-17_dark.png",
+        "bytes": 28772,
+        "pngHash": "fnv1a32:98eb1664",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-18": {
+      "optionHash": "fnv1a32:93bb9ad5",
+      "light": {
+        "file": "LINE-18.png",
+        "bytes": 32701,
+        "pngHash": "fnv1a32:c1e80f3d",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-18_dark.png",
+        "bytes": 30940,
+        "pngHash": "fnv1a32:fb7532ee",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-19": {
+      "optionHash": "fnv1a32:d97c995f",
+      "light": {
+        "file": "LINE-19.png",
+        "bytes": 30332,
+        "pngHash": "fnv1a32:d6299eab",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-19_dark.png",
+        "bytes": 29265,
+        "pngHash": "fnv1a32:2afc8cb6",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-20": {
+      "optionHash": "fnv1a32:dcf91843",
+      "light": {
+        "file": "LINE-20.png",
+        "bytes": 43477,
+        "pngHash": "fnv1a32:0a458714",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-20_dark.png",
+        "bytes": 46540,
+        "pngHash": "fnv1a32:5ae90d49",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "LINE-21": {
+      "optionHash": "fnv1a32:64543f4e",
+      "light": {
+        "file": "LINE-21.png",
+        "bytes": 14860,
+        "pngHash": "fnv1a32:0badbad1",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "LINE-21_dark.png",
+        "bytes": 14811,
+        "pngHash": "fnv1a32:f7c2f5ce",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "MATRIX-01": {
+      "optionHash": "fnv1a32:570fad75",
+      "light": {
+        "file": "MATRIX-01.png",
+        "bytes": 10284,
+        "pngHash": "fnv1a32:1821cd52",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "MATRIX-01_dark.png",
+        "bytes": 10965,
+        "pngHash": "fnv1a32:774bc710",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "MATRIX-02": {
+      "optionHash": "fnv1a32:efefa19f",
+      "light": {
+        "file": "MATRIX-02.png",
+        "bytes": 68831,
+        "pngHash": "fnv1a32:dcea91c8",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "MATRIX-02_dark.png",
+        "bytes": 79707,
+        "pngHash": "fnv1a32:87a71a8a",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "MIX-01": {
+      "optionHash": "fnv1a32:e0f7f300",
+      "light": {
+        "file": "MIX-01.png",
+        "bytes": 28428,
+        "pngHash": "fnv1a32:f3957743",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "MIX-01_dark.png",
+        "bytes": 27557,
+        "pngHash": "fnv1a32:9d5a4ffb",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "MULTIAXIS-01": {
+      "optionHash": "fnv1a32:c4890418",
+      "light": {
+        "file": "MULTIAXIS-01.png",
+        "bytes": 32359,
+        "pngHash": "fnv1a32:6ff8cd63",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "MULTIAXIS-01_dark.png",
+        "bytes": 32226,
+        "pngHash": "fnv1a32:1686dc45",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "PARALLEL-01": {
+      "optionHash": "fnv1a32:0d2dec5b",
+      "light": {
+        "file": "PARALLEL-01.png",
+        "bytes": 30121,
+        "pngHash": "fnv1a32:cd28666b",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "PARALLEL-01_dark.png",
+        "bytes": 30560,
+        "pngHash": "fnv1a32:a4292e0b",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "PARALLEL-02": {
+      "optionHash": "fnv1a32:e15736f6",
+      "light": {
+        "file": "PARALLEL-02.png",
+        "bytes": 268069,
+        "pngHash": "fnv1a32:09ef7d07",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "PARALLEL-02_dark.png",
+        "bytes": 268069,
+        "pngHash": "fnv1a32:09ef7d07",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "PICTO-01": {
+      "optionHash": "fnv1a32:9a958b0f",
+      "light": {
+        "file": "PICTO-01.png",
+        "bytes": 65655,
+        "pngHash": "fnv1a32:745f225b",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "PICTO-01_dark.png",
+        "bytes": 67066,
+        "pngHash": "fnv1a32:6c1c185f",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "PICTO-02": {
+      "optionHash": "fnv1a32:c58e2b07",
+      "light": {
+        "file": "PICTO-02.png",
+        "bytes": 27871,
+        "pngHash": "fnv1a32:5e4c9ec2",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "PICTO-02_dark.png",
+        "bytes": 27814,
+        "pngHash": "fnv1a32:d24e6600",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "PIE-01": {
+      "optionHash": "fnv1a32:62113b69",
+      "light": {
+        "file": "PIE-01.png",
+        "bytes": 24706,
+        "pngHash": "fnv1a32:dbb86cdb",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "PIE-01_dark.png",
+        "bytes": 27120,
+        "pngHash": "fnv1a32:f74d366d",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "PIE-02": {
+      "optionHash": "fnv1a32:f5b3b853",
+      "light": {
+        "file": "PIE-02.png",
+        "bytes": 25922,
+        "pngHash": "fnv1a32:ee958980",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "PIE-02_dark.png",
+        "bytes": 29695,
+        "pngHash": "fnv1a32:a5b64e19",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "PIE-03": {
+      "optionHash": "fnv1a32:c8af0645",
+      "light": {
+        "file": "PIE-03.png",
+        "bytes": 16687,
+        "pngHash": "fnv1a32:8c813508",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "PIE-03_dark.png",
+        "bytes": 17888,
+        "pngHash": "fnv1a32:742d6a93",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "POLAR-01": {
+      "optionHash": "fnv1a32:0209e4cc",
+      "light": {
+        "file": "POLAR-01.png",
+        "bytes": 65362,
+        "pngHash": "fnv1a32:550a025a",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "POLAR-01_dark.png",
+        "bytes": 57891,
+        "pngHash": "fnv1a32:ca84b8bf",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "POLAR-02": {
+      "optionHash": "fnv1a32:7a053c34",
+      "light": {
+        "file": "POLAR-02.png",
+        "bytes": 83418,
+        "pngHash": "fnv1a32:731c1879",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "POLAR-02_dark.png",
+        "bytes": 82380,
+        "pngHash": "fnv1a32:19e92600",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "POLAR-03": {
+      "optionHash": "fnv1a32:f99a1ef0",
+      "light": {
+        "file": "POLAR-03.png",
+        "bytes": 50936,
+        "pngHash": "fnv1a32:8ed65698",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "POLAR-03_dark.png",
+        "bytes": 51469,
+        "pngHash": "fnv1a32:d9c9ac1e",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "POLAR-04": {
+      "optionHash": "fnv1a32:f31ae0c4",
+      "light": {
+        "file": "POLAR-04.png",
+        "bytes": 47714,
+        "pngHash": "fnv1a32:c03abc49",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "POLAR-04_dark.png",
+        "bytes": 46852,
+        "pngHash": "fnv1a32:7cf0c114",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "POLAR-05": {
+      "optionHash": "fnv1a32:63d772c6",
+      "light": {
+        "file": "POLAR-05.png",
+        "bytes": 76179,
+        "pngHash": "fnv1a32:0dd1e1bb",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "POLAR-05_dark.png",
+        "bytes": 75188,
+        "pngHash": "fnv1a32:d4964830",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "POLAR-06": {
+      "optionHash": "fnv1a32:119e09ac",
+      "light": {
+        "file": "POLAR-06.png",
+        "bytes": 41585,
+        "pngHash": "fnv1a32:7a9876ca",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "POLAR-06_dark.png",
+        "bytes": 40807,
+        "pngHash": "fnv1a32:dd31a5c9",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "POLAR-07": {
+      "optionHash": "fnv1a32:4a923fe9",
+      "light": {
+        "file": "POLAR-07.png",
+        "bytes": 62131,
+        "pngHash": "fnv1a32:93d1de96",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "POLAR-07_dark.png",
+        "bytes": 62494,
+        "pngHash": "fnv1a32:cf3f13ba",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "POLAR-08": {
+      "optionHash": "fnv1a32:3bd923e3",
+      "light": {
+        "file": "POLAR-08.png",
+        "bytes": 72112,
+        "pngHash": "fnv1a32:a522a90b",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "POLAR-08_dark.png",
+        "bytes": 72063,
+        "pngHash": "fnv1a32:dbbf5e7c",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "RADAR-01": {
+      "optionHash": "fnv1a32:84fc4686",
+      "light": {
+        "file": "RADAR-01.png",
+        "bytes": 44322,
+        "pngHash": "fnv1a32:0fdb9a0a",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "RADAR-01_dark.png",
+        "bytes": 44544,
+        "pngHash": "fnv1a32:f6aefa5e",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "RADAR-02": {
+      "optionHash": "fnv1a32:f8302a83",
+      "light": {
+        "file": "RADAR-02.png",
+        "bytes": 34215,
+        "pngHash": "fnv1a32:d243b205",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "RADAR-02_dark.png",
+        "bytes": 33358,
+        "pngHash": "fnv1a32:9a096fb4",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "RADAR-03": {
+      "optionHash": "fnv1a32:e46e54cf",
+      "light": {
+        "file": "RADAR-03.png",
+        "bytes": 35647,
+        "pngHash": "fnv1a32:9a6c2aed",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "RADAR-03_dark.png",
+        "bytes": 36141,
+        "pngHash": "fnv1a32:44a0db03",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "SCATTER-01": {
+      "optionHash": "fnv1a32:a9ab7a21",
+      "light": {
+        "file": "SCATTER-01.png",
+        "bytes": 14136,
+        "pngHash": "fnv1a32:bf93380f",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "SCATTER-01_dark.png",
+        "bytes": 14139,
+        "pngHash": "fnv1a32:f4f20be3",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "SCATTER-02": {
+      "optionHash": "fnv1a32:40e7cafb",
+      "light": {
+        "file": "SCATTER-02.png",
+        "bytes": 7746,
+        "pngHash": "fnv1a32:72f50750",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "SCATTER-02_dark.png",
+        "bytes": 7734,
+        "pngHash": "fnv1a32:8ea162c4",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "SCATTER-03": {
+      "optionHash": "fnv1a32:0b9aae6e",
+      "light": {
+        "file": "SCATTER-03.png",
+        "bytes": 8047,
+        "pngHash": "fnv1a32:785e105b",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "SCATTER-03_dark.png",
+        "bytes": 8208,
+        "pngHash": "fnv1a32:6f90fca7",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "THEMERIVER-01": {
+      "optionHash": "fnv1a32:0d837b09",
+      "light": {
+        "file": "THEMERIVER-01.png",
+        "bytes": 42046,
+        "pngHash": "fnv1a32:2cab1992",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "THEMERIVER-01_dark.png",
+        "bytes": 44132,
+        "pngHash": "fnv1a32:a7c4a923",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "THEMERIVER-02": {
+      "optionHash": "fnv1a32:5e156581",
+      "light": {
+        "file": "THEMERIVER-02.png",
+        "bytes": 90701,
+        "pngHash": "fnv1a32:3a763828",
+        "width": 800,
+        "height": 520
+      },
+      "dark": {
+        "file": "THEMERIVER-02_dark.png",
+        "bytes": 92544,
+        "pngHash": "fnv1a32:d22509cd",
+        "width": 800,
+        "height": 520
+      }
+    }
+  }
+}

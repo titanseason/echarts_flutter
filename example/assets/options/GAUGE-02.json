@@ -1,0 +1,52 @@
+{
+  "series": [
+    {
+      "name": "资源",
+      "type": "gauge",
+      "min": 0,
+      "max": 100,
+      "splitNumber": 5,
+      "detail": {
+        "formatter": "{value}%",
+        "fontSize": 18
+      },
+      "title": {
+        "fontSize": 12
+      },
+      "data": [
+        {
+          "value": 40,
+          "name": "CPU",
+          "title": {
+            "offsetCenter": [
+              -55,
+              "-15%"
+            ]
+          },
+          "detail": {
+            "offsetCenter": [
+              -55,
+              "-5%"
+            ]
+          }
+        },
+        {
+          "value": 70,
+          "name": "内存",
+          "title": {
+            "offsetCenter": [
+              55,
+              "15%"
+            ]
+          },
+          "detail": {
+            "offsetCenter": [
+              55,
+              "25%"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

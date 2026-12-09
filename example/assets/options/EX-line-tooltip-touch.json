@@ -1,0 +1,216 @@
+{
+  "title": {
+    "left": "center",
+    "text": "Tootip and dataZoom on Mobile Device"
+  },
+  "legend": {
+    "top": "bottom",
+    "data": [
+      "Intention"
+    ]
+  },
+  "tooltip": {
+    "triggerOn": "none"
+  },
+  "toolbox": {
+    "left": "center",
+    "itemSize": 25,
+    "top": 55,
+    "feature": {
+      "dataZoom": {
+        "yAxisIndex": "none"
+      },
+      "restore": {}
+    }
+  },
+  "xAxis": {
+    "type": "time",
+    "axisPointer": {
+      "value": "2016-10-7",
+      "snap": true,
+      "lineStyle": {
+        "color": "#7581BD",
+        "width": 2
+      },
+      "label": {
+        "show": true,
+        "backgroundColor": "#7581BD"
+      },
+      "handle": {
+        "show": true,
+        "color": "#7581BD"
+      }
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "axisTick": {
+      "inside": true
+    },
+    "splitLine": {
+      "show": false
+    },
+    "axisLabel": {
+      "inside": true,
+      "formatter": "{value}\n"
+    },
+    "z": 10
+  },
+  "grid": {
+    "top": 110,
+    "left": 15,
+    "right": 15,
+    "height": 160
+  },
+  "dataZoom": [
+    {
+      "type": "inside",
+      "throttle": 50
+    }
+  ],
+  "series": [
+    {
+      "name": "Fake Data",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 5,
+      "sampling": "average",
+      "itemStyle": {
+        "color": "#0770FF"
+      },
+      "stack": "a",
+      "areaStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "rgba(58,77,233,0.8)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(58,77,233,0.3)"
+            }
+          ],
+          "global": false
+        }
+      },
+      "data": [
+        [
+          "2016-10-4",
+          23
+        ],
+        [
+          "2016-10-5",
+          21
+        ],
+        [
+          "2016-10-6",
+          28
+        ],
+        [
+          "2016-10-7",
+          22
+        ],
+        [
+          "2016-10-8",
+          20
+        ],
+        [
+          "2016-10-9",
+          13
+        ],
+        [
+          "2016-10-10",
+          18
+        ],
+        [
+          "2016-10-11",
+          22
+        ],
+        [
+          "2016-10-12",
+          14
+        ]
+      ]
+    },
+    {
+      "name": "Fake Data",
+      "type": "line",
+      "smooth": true,
+      "stack": "a",
+      "symbol": "circle",
+      "symbolSize": 5,
+      "sampling": "average",
+      "itemStyle": {
+        "color": "#F2597F"
+      },
+      "areaStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "rgba(213,72,120,0.8)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(213,72,120,0.3)"
+            }
+          ],
+          "global": false
+        }
+      },
+      "data": [
+        [
+          "2016-10-4",
+          27
+        ],
+        [
+          "2016-10-5",
+          27
+        ],
+        [
+          "2016-10-6",
+          21
+        ],
+        [
+          "2016-10-7",
+          27
+        ],
+        [
+          "2016-10-8",
+          27
+        ],
+        [
+          "2016-10-9",
+          33
+        ],
+        [
+          "2016-10-10",
+          34
+        ],
+        [
+          "2016-10-11",
+          24
+        ],
+        [
+          "2016-10-12",
+          14
+        ]
+      ]
+    }
+  ]
+}

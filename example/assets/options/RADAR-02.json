@@ -1,0 +1,51 @@
+{
+  "radar": {
+    "radius": "65%",
+    "startAngle": 0,
+    "clockwise": true,
+    "indicator": [
+      {
+        "name": "销售额",
+        "max": 100
+      },
+      {
+        "name": "管理",
+        "max": 100
+      },
+      {
+        "name": "信息技术",
+        "max": 100
+      },
+      {
+        "name": "客服",
+        "max": 100
+      },
+      {
+        "name": "研发",
+        "max": 100
+      }
+    ]
+  },
+  "series": [
+    {
+      "name": "顺时针",
+      "type": "radar",
+      "areaStyle": {},
+      "lineStyle": {
+        "color": "#fac858"
+      },
+      "data": [
+        {
+          "name": "本期",
+          "value": [
+            80,
+            70,
+            90,
+            60,
+            85
+          ]
+        }
+      ]
+    }
+  ]
+}

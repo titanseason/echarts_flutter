@@ -1,0 +1,59 @@
+{
+  "grid": {
+    "left": 44,
+    "right": 16,
+    "top": 24,
+    "bottom": 30
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "周一",
+      "周二",
+      "周三",
+      "周四",
+      "周五"
+    ]
+  },
+  "yAxis": {
+    "type": "value"
+  },
+  "series": [
+    {
+      "name": "邮件",
+      "type": "bar",
+      "stack": "total",
+      "data": [
+        120,
+        132,
+        101,
+        134,
+        90
+      ]
+    },
+    {
+      "name": "联盟",
+      "type": "bar",
+      "stack": "total",
+      "data": [
+        220,
+        182,
+        191,
+        234,
+        290
+      ]
+    },
+    {
+      "name": "视频",
+      "type": "bar",
+      "stack": "total",
+      "data": [
+        150,
+        232,
+        201,
+        154,
+        190
+      ]
+    }
+  ]
+}

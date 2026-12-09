@@ -1,0 +1,56 @@
+{
+  "title": {
+    "text": "connectNulls"
+  },
+  "legend": {
+    "data": [
+      "broken",
+      "connected"
+    ]
+  },
+  "xAxis": {
+    "type": "category",
+    "boundaryGap": false,
+    "data": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ]
+  },
+  "yAxis": {
+    "type": "value"
+  },
+  "series": [
+    {
+      "name": "broken",
+      "type": "line",
+      "data": [
+        120,
+        "-",
+        101,
+        "-",
+        90,
+        230,
+        210
+      ]
+    },
+    {
+      "name": "connected",
+      "type": "line",
+      "connectNulls": true,
+      "data": [
+        120,
+        "-",
+        101,
+        "-",
+        90,
+        230,
+        210
+      ]
+    }
+  ]
+}

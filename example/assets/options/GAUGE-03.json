@@ -1,0 +1,39 @@
+{
+  "series": [
+    {
+      "name": "完成率",
+      "type": "gauge",
+      "min": 0,
+      "max": 100,
+      "splitNumber": 4,
+      "startAngle": 180,
+      "endAngle": 0,
+      "radius": "82%",
+      "axisLine": {
+        "lineStyle": {
+          "width": 14,
+          "color": [
+            [
+              0.5,
+              "#91cc75"
+            ],
+            [
+              1,
+              "#5470c6"
+            ]
+          ]
+        }
+      },
+      "detail": {
+        "formatter": "{value}%",
+        "fontSize": 22
+      },
+      "data": [
+        {
+          "value": 64,
+          "name": "进度"
+        }
+      ]
+    }
+  ]
+}

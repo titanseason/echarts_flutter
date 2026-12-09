@@ -1,0 +1,86 @@
+{
+  "source": "echarts@6.1.0",
+  "generatedBy": "tools/gen_interaction_fixtures.mjs",
+  "method": "SSR SVG renderer. Item x/y come from the SVG <text> transform; width/height come from the invisible legend hit rect in the zrender display list. textStyle.fontFamily=monospace makes zrender measure each glyph at 12px, the same advance the Flutter test font uses, so positions are comparable pixel for pixel. ECharts plain legend does not wrap in SSR (it overflows), so only the one-row case is exported; see SUPPORT.md §6. `echarts` contains only measured item boxes; `contract` contains option-derived layout locks, not ECharts measurements.",
+  "cases": [
+    {
+      "id": "legend-two-series",
+      "note": "Two line series, centered one-row legend. ECharts item boxes carry a 1px bleed on the left, so width and later-item x can differ from the Dart hit rect by up to 1px; the parity test allows that.",
+      "chart": {
+        "width": 400,
+        "height": 300
+      },
+      "option": {
+        "legend": {
+          "left": "center",
+          "top": 0,
+          "itemWidth": 25,
+          "itemHeight": 14,
+          "itemGap": 8,
+          "padding": 5,
+          "textStyle": {
+            "fontSize": 12,
+            "fontFamily": "monospace"
+          }
+        },
+        "xAxis": {
+          "type": "category",
+          "data": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "yAxis": {
+          "type": "value"
+        },
+        "series": [
+          {
+            "type": "line",
+            "name": "Series Alpha",
+            "data": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "line",
+            "name": "Series Beta",
+            "data": [
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      "echarts": {
+        "renderer": "svg",
+        "items": [
+          {
+            "label": "Series Alpha",
+            "x": 28,
+            "y": 4.6,
+            "width": 175,
+            "height": 13.200000000000003
+          },
+          {
+            "label": "Series Beta",
+            "x": 211,
+            "y": 4.6,
+            "width": 163,
+            "height": 13.200000000000003
+          }
+        ]
+      },
+      "contract": {
+        "note": "Option-derived layout contract, not an ECharts measurement. rowHeight / rowGap / padding are copied from the legend option; boxHeight = rowHeight + padding * 2 for one row.",
+        "rowHeight": 14,
+        "rowGap": 8,
+        "padding": 5,
+        "boxHeight": 24
+      }
+    }
+  ]
+}

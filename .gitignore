@@ -1,0 +1,74 @@
+# macOS
+.DS_Store
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+# The library itself does not lock dependencies, but the example app lockfile is committed so CI web builds are reproducible.
+!example/pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+*.app
+*.dSYM.zip
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Coverage scan outputs: manifest / report / README / screenshot manifest are committed;
+# Converted options are large and are regenerated on demand by tools/scan_official_coverage.mjs.
+tools/coverage/options/
+# Scan result cache (keyed by source + scanner fingerprint); restored by CI via actions/cache.
+tools/coverage/cache/
+/coverage/
+
+# Internal docs are kept locally and never published
+docs/
+
+# superpowers SDD scratch
+.superpowers/
+
+# ECharts reference source (dev only)
+.refs/
+
+# Local CodeGraph index
+.codegraph/
+
+# Local Serena workspace
+.serena/
+
+# Secrets and local signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+key.properties
+GoogleService-Info.plist
+google-services.json
+
+# tools/ is dev-only (fixture generators); its npm output never ships
+tools/node_modules/
+
+# Flutter golden failure artifacts (regenerated on mismatch)
+test/golden/failures/

@@ -1,0 +1,42 @@
+{
+  "series": [
+    {
+      "name": "面积模式",
+      "type": "pie",
+      "radius": [
+        "15%",
+        "70%"
+      ],
+      "roseType": "radius",
+      "label": {
+        "formatter": "{b}"
+      },
+      "data": [
+        {
+          "value": 40,
+          "name": "A"
+        },
+        {
+          "value": 32,
+          "name": "B"
+        },
+        {
+          "value": 28,
+          "name": "C"
+        },
+        {
+          "value": 24,
+          "name": "D"
+        },
+        {
+          "value": 18,
+          "name": "E"
+        },
+        {
+          "value": 12,
+          "name": "F"
+        }
+      ]
+    }
+  ]
+}

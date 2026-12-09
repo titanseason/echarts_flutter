@@ -1,0 +1,39 @@
+{
+  "grid": {
+    "left": 44,
+    "right": 16,
+    "top": 24,
+    "bottom": 30
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ]
+  },
+  "yAxis": {
+    "type": "value"
+  },
+  "series": [
+    {
+      "name": "类目散点",
+      "type": "scatter",
+      "symbolSize": 14,
+      "data": [
+        12,
+        35,
+        28,
+        44,
+        31,
+        26,
+        40
+      ]
+    }
+  ]
+}

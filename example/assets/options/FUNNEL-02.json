@@ -1,0 +1,41 @@
+{
+  "series": [
+    {
+      "name": "升序漏斗",
+      "type": "funnel",
+      "left": 70,
+      "right": 70,
+      "top": 24,
+      "bottom": 20,
+      "sort": "ascending",
+      "gap": 4,
+      "minSize": "20%",
+      "maxSize": "100%",
+      "label": {
+        "formatter": "{b} {c}"
+      },
+      "data": [
+        {
+          "value": 100,
+          "name": "曝光"
+        },
+        {
+          "value": 76,
+          "name": "点击"
+        },
+        {
+          "value": 48,
+          "name": "加购"
+        },
+        {
+          "value": 26,
+          "name": "下单"
+        },
+        {
+          "value": 12,
+          "name": "支付"
+        }
+      ]
+    }
+  ]
+}

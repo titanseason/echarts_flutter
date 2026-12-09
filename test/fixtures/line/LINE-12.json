@@ -1,0 +1,89 @@
+{
+  "animation": false,
+  "textStyle": {
+    "fontSize": 14
+  },
+  "xAxis": {
+    "data": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "boundaryGap": true,
+    "splitArea": {
+      "show": true
+    }
+  },
+  "yAxis": {
+    "max": 2
+  },
+  "grid": {
+    "top": 30,
+    "left": 60,
+    "right": 60,
+    "bottom": 40
+  },
+  "series": [
+    {
+      "name": "line",
+      "type": "line",
+      "symbolSize": 6,
+      "data": [
+        0.3,
+        1.4,
+        1.2,
+        1.0
+      ],
+      "markLine": {
+        "label": {
+          "distance": [
+            20,
+            8
+          ]
+        },
+        "data": [
+          {
+            "name": "start",
+            "yAxis": 1.5,
+            "label": {
+              "formatter": "{b}",
+              "position": "start"
+            }
+          },
+          {
+            "name": "middle",
+            "yAxis": 1.0,
+            "label": {
+              "formatter": "{b}",
+              "position": "middle"
+            }
+          },
+          {
+            "name": "end",
+            "yAxis": 0.5,
+            "label": {
+              "formatter": "{b}",
+              "position": "end"
+            }
+          },
+          [
+            {
+              "name": "diag",
+              "coord": [
+                0,
+                0.3
+              ]
+            },
+            {
+              "coord": [
+                3,
+                1
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}
