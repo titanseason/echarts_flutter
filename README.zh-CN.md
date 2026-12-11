@@ -1,5 +1,7 @@
 # echarts_flutter
 
+[![pub package](https://img.shields.io/pub/v/echarts_flutter.svg)](https://pub.dev/packages/echarts_flutter)
+
 > English: [README.md](README.md)
 
 用 Flutter 原生画 ECharts 的 option 子集，**不跑 JS，也不嵌 WebView**。

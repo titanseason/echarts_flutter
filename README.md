@@ -1,5 +1,7 @@
 # echarts_flutter
 
+[![pub package](https://img.shields.io/pub/v/echarts_flutter.svg)](https://pub.dev/packages/echarts_flutter)
+
 A Dart-native Flutter renderer for a practical subset of Apache ECharts options.
 No WebView. No JavaScript runtime. Charts are drawn directly on the Flutter
 canvas.
