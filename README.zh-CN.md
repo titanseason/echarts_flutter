@@ -10,6 +10,10 @@
 
 图表由 Flutter Canvas 直接绘制，option 的写法尽量保持 ECharts 原样。适合后台报表、监控看板和移动端数据页。
 
+<img src="assets/readme/teaser-zh.jpg" width="880" alt="echarts_flutter 渲染的精选图表">
+
+*17 种图表族中的六例，全部由 echarts_flutter 本身渲染。全部示例见[示例图](#示例图)。*
+
 ## 亮点
 
 - 不依赖浏览器渲染 ECharts 风格的 `option`。

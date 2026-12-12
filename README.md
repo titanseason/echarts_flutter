@@ -16,6 +16,11 @@ canvas.
 Live gallery: the [ECharts gallery](https://titanseason.github.io/echarts_flutter/)
 is hosted on GitHub Pages.
 
+<img src="assets/readme/teaser-en.jpg" width="880" alt="Selected charts rendered by echarts_flutter">
+
+*Six of the 17 chart families, rendered by echarts_flutter itself. See
+[Examples](#examples) for all of them.*
+
 ## Highlights
 
 - ECharts-style `option` maps, rendered without a browser.
