@@ -12,13 +12,6 @@ canvas.
 > (中文: [SUPPORT.zh-CN.md](SUPPORT.zh-CN.md)) and validate your real option
 > before shipping.
 
-| Light | Dark |
-|---|---|
-| ![Example gallery, light theme](assets/readme/gallery-en-light.png) | ![Example gallery, dark theme](assets/readme/gallery-en-dark.png) |
-
-*The same option rendered by Flutter (left) and Apache ECharts (right), in light
-and dark themes.*
-
 Live gallery: the [ECharts gallery](https://titanseason.github.io/echarts_flutter/)
 is hosted on GitHub Pages.
 
@@ -172,25 +165,25 @@ Property-level gaps do not throw; they are ignored or degraded. Use
 
 ## Supported charts
 
-| Family | Can render | Main known gaps |
-|---|---|---|
-| Line (`line`) | smooth, step, stack, area, time axis, dataZoom, marks, endLabel, rich text, LTTB / average sampling | gradient becomes solid on hover; `max`/`min`/`sum` sampling; `smoothMonotone`; some axis styles |
-| Bar (`bar`) | stack, horizontal, polar, rounded corners, linear gradients, marks | per-item `borderColor` / `borderWidth` / `borderType` / `opacity` / `shadow*` / `decal`; `barMinWidth`; some polar styles |
-| Pie (`pie`) | basic, doughnut, rose, label lines, rich text | `colorBy: 'series'`, emphasis shadow, `endAngle`, `padAngle`, sector radius, per-item label / rich |
-| Scatter (`scatter`) | value/category axes, symbols, visualMap | `symbolSize` callback, `colorBy: 'data'`, matrix per-item styles, polar continuous visualMap |
-| Candlestick | up/down colors, no border, dataset | large/dynamic updates, some mark endpoints and label styles |
-| Radar | multiple series, custom angles, polygon splitArea, visualMap | item legend toggling only greys out; explicit axisLabel/axisTick; axisName formatter |
-| Boxplot | five-number summary, horizontal, outliers, multiple series | `dataset.transform: boxplot`, animation, emphasis shadow / large, per-item emphasis styles |
-| Heatmap | cartesian, matrix, calendar | calendar data labels, matrix per-item labels, dense-axis tick spacing |
-| Calendar | single calendar heatmap/scatter, localized labels | multiple calendars, lunar/solar-term labels, continuous visualMap controller |
-| Parallel | axes, visualMap row coloring | `axisExpand`, brush, animation, piecewise visualMap, rotated labels |
-| Funnel | labels, label lines, layer widths, inside contrast colors | `label.position: 'left'`, horizontal orientation, some borders |
-| Gauge | progress, anchor, multiple pointers, splitNumber, roundCap, gradients, rich text | `axisLine` gradient objects, `title.formatter`, detail text box |
-| Pictorial bar | symbol repeat, `path://`, linear gradients, marks | `image://` symbols, negative-value symbol mirroring |
-| Chord | nodes, ribbons, minAngle | edge labels/tooltips, animation, `labelLayout` |
-| Theme river | horizontal single axis | vertical / multiple axes, axis tooltip, animation, dataZoom, per-item palette |
-| Matrix | hierarchical headers + heatmap/scatter | matrix levels/cell sizes, merged cells, clip, per-item labels, header rotation/shadow |
-| Dataset | 2D arrays, object arrays, encode, filter/sort | `dataset.link`, transform + row layout, series-level dimensions/sourceHeader, keyed columns, `{@dimension}` |
+| Family | Can render | Main known gaps | Examples |
+|---|---|---|---|
+| Line (`line`) | smooth, step, stack, area, time axis, dataZoom, marks, endLabel, rich text, LTTB / average sampling | gradient becomes solid on hover; `max`/`min`/`sum` sampling; `smoothMonotone`; some axis styles | <img src="assets/readme/examples/line-en.jpg" width="440" alt="line examples"> |
+| Bar (`bar`) | stack, horizontal, polar, rounded corners, linear gradients, marks | per-item `borderColor` / `borderWidth` / `borderType` / `opacity` / `shadow*` / `decal`; `barMinWidth`; some polar styles | <img src="assets/readme/examples/bar-en.jpg" width="440" alt="bar examples"> |
+| Pie (`pie`) | basic, doughnut, rose, label lines, rich text | `colorBy: 'series'`, emphasis shadow, `endAngle`, `padAngle`, sector radius, per-item label / rich | <img src="assets/readme/examples/pie-en.jpg" width="440" alt="pie examples"> |
+| Scatter (`scatter`) | value/category axes, symbols, visualMap | `symbolSize` callback, `colorBy: 'data'`, matrix per-item styles, polar continuous visualMap | <img src="assets/readme/examples/scatter-en.jpg" width="330" alt="scatter examples"> |
+| Candlestick | up/down colors, no border, dataset | large/dynamic updates, some mark endpoints and label styles | <img src="assets/readme/examples/candlestick-en.jpg" width="330" alt="candlestick examples"> |
+| Radar | multiple series, custom angles, polygon splitArea, visualMap | item legend toggling only greys out; explicit axisLabel/axisTick; axisName formatter | <img src="assets/readme/examples/radar-en.jpg" width="440" alt="radar examples"> |
+| Boxplot | five-number summary, horizontal, outliers, multiple series | `dataset.transform: boxplot`, animation, emphasis shadow / large, per-item emphasis styles | <img src="assets/readme/examples/boxplot-en.jpg" width="220" alt="boxplot examples"> |
+| Heatmap | cartesian, matrix, calendar | calendar data labels, matrix per-item labels, dense-axis tick spacing | <img src="assets/readme/examples/heatmap-en.jpg" width="330" alt="heatmap examples"> |
+| Calendar | single calendar heatmap/scatter, localized labels | multiple calendars, lunar/solar-term labels, continuous visualMap controller | <img src="assets/readme/examples/calendar-en.jpg" width="330" alt="calendar examples"> |
+| Parallel | axes, visualMap row coloring | `axisExpand`, brush, animation, piecewise visualMap, rotated labels | <img src="assets/readme/examples/parallel-en.jpg" width="220" alt="parallel examples"> |
+| Funnel | labels, label lines, layer widths, inside contrast colors | `label.position: 'left'`, horizontal orientation, some borders | <img src="assets/readme/examples/funnel-en.jpg" width="440" alt="funnel examples"> |
+| Gauge | progress, anchor, multiple pointers, splitNumber, roundCap, gradients, rich text | `axisLine` gradient objects, `title.formatter`, detail text box | <img src="assets/readme/examples/gauge-en.jpg" width="440" alt="gauge examples"> |
+| Pictorial bar | symbol repeat, `path://`, linear gradients, marks | `image://` symbols, negative-value symbol mirroring | <img src="assets/readme/examples/pictorial-bar-en.jpg" width="440" alt="pictorial-bar examples"> |
+| Chord | nodes, ribbons, minAngle | edge labels/tooltips, animation, `labelLayout` | <img src="assets/readme/examples/chord-en.jpg" width="330" alt="chord examples"> |
+| Theme river | horizontal single axis | vertical / multiple axes, axis tooltip, animation, dataZoom, per-item palette | <img src="assets/readme/examples/theme-river-en.jpg" width="220" alt="theme-river examples"> |
+| Matrix | hierarchical headers + heatmap/scatter | matrix levels/cell sizes, merged cells, clip, per-item labels, header rotation/shadow | <img src="assets/readme/examples/matrix-en.jpg" width="440" alt="matrix examples"> |
+| Dataset | 2D arrays, object arrays, encode, filter/sort | `dataset.link`, transform + row layout, series-level dimensions/sourceHeader, keyed columns, `{@dimension}` | <img src="assets/readme/examples/dataset-en.jpg" width="330" alt="dataset examples"> |
 
 Universal gaps include `toolbox`, `timeline`, `brush`, 3D/GL, `map`/`geo`,
 `graph`/`sankey`/`tree`/`treemap`/`sunburst`, `lines`/`effectScatter`/`custom`,
