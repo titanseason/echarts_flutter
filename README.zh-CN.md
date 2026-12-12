@@ -44,7 +44,7 @@
 
 - Flutter 3.22.x（CI 固定 3.22.3）
 - Dart `>=3.4.0 <4.0.0`
-- 包已发布到 [pub.dev](https://pub.dev/packages/echarts_flutter)，包名 `echarts_flutter`，当前版本 `0.1.1`
+- 包已发布到 [pub.dev](https://pub.dev/packages/echarts_flutter)，包名 `echarts_flutter`，当前版本 `1.0.0`
 
 ### 添加依赖
 
@@ -53,7 +53,7 @@
 dependencies:
   flutter:
     sdk: flutter
-  echarts_flutter: ^0.1.1
+  echarts_flutter: ^1.0.0
 ```
 
 也可以用 path 或 git 依赖。本仓库和你的 App 同级时：
