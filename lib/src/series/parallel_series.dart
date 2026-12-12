@@ -36,7 +36,7 @@ import '../util/debug_warn.dart';
 ///   thickens the stroke and brightens the color, blur lowers opacity.
 /// - With empty data / missing coordinates, return an empty group without throwing.
 ///
-/// **Known deviations** (see `SUPPORT.md`)
+/// **Known deviations** (see `README.md`)
 /// - Animation, `axisPointer`, brushing (`parallelAxis.activeIntervals` / brush),
 ///   `parallel.axisExpand*`, vertical layout (`layout: 'vertical'`) are unimplemented.
 /// - `lineStyle.type: 'dashed'` and `smooth` are unimplemented (drawn as solid / straight lines with a

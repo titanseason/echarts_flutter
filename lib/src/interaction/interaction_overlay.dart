@@ -188,7 +188,7 @@ class InteractionOverlay {
   ///   series' point by `dataIndex`;
   /// - When the angle axis is a value axis: invert the pointer angle to an axis value, taking each series' nearest point within 24px of angular arc length;
   /// - No axisPointer is drawn (polar axisPointer is outside this subset, see
-  ///   `SUPPORT.md`); only the tooltip content is shown.
+  ///   `README.md`); only the tooltip content is shown.
   void _populatePolarAxis(
     GroupElement overlay,
     ChartBuilder builder,

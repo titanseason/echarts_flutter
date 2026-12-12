@@ -14,7 +14,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// fixture, so golden and the example page do not silently drift after each writing their own data. Covers "category axis + line +
 /// two bars + repeated rect glyphs" end to end.
 ///
-/// **Known differences** (see `SUPPORT.md`): the line's
+/// **Known differences** (see `README.md`): the line's
 /// `symbol: 'emptyCircle'` falls back to the built-in `rect`; `bar`'s `itemStyle.color`
 /// linear gradient is generated per bar's own bounding box, matching ECharts.
 ///

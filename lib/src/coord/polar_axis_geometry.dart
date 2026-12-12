@@ -30,7 +30,7 @@ import 'polar_coord.dart';
 ///   (`count + 1` lines), and labels at band centers; same convention as `CartesainCoord`.
 /// - The angle-axis line is drawn on the outer circle; the radius-axis line runs from the inner to the outer circle along `coord.startAngle`.
 /// - Radius-axis labels are placed horizontally on one side of the axis line (not rotating with the axis); this is a known deviation of this subset,
-///   see `SUPPORT.md`.
+///   see `README.md`.
 /// - Only reads [PolarCoord] / [AxisModel] / [ThemeModel]; modifies no input.
 class PolarAxisGeometryBuilder {
   /// Creates the polar-axis geometry builder.

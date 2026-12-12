@@ -15,7 +15,7 @@ import 'rich_text_spec.dart';
 /// Supported rich fields: `color` / `fontSize` / `fontWeight` / `fontStyle` /
 /// `lineHeight` / `padding` / `backgroundColor` / `borderRadius` / `align`
 /// (`fontFamily` is also accepted.) `width` / `height` / `verticalAlign` /
-/// `rotate` / background images / borders are not parsed; see `SUPPORT.md`.
+/// `rotate` / background images / borders are not parsed; see `README.md`.
 class RichTextParser {
   const RichTextParser._();
 

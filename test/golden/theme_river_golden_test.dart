@@ -14,7 +14,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// the same fixture, so golden and the example page do not silently drift after each writing their own data. Covers "horizontal
 /// time single axis + six-category centered stacking + smooth edges + category legend" end to end.
 ///
-/// **Known differences** (see `SUPPORT.md`): `boundaryGap` is not implemented (the river
+/// **Known differences** (see `README.md`): `boundaryGap` is not implemented (the river
 /// sits slightly higher than the official one); time-axis label layout is approximate; emphasis shadows are not implemented; the default
 /// `itemStyle.opacity` is 0.4 (the official ECharts screenshot is an opaque fill, so this baseline is overall
 /// lighter).

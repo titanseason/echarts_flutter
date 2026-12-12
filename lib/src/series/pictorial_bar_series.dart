@@ -55,7 +55,7 @@ import 'symbol.dart';
 ///   stack keys are isolated by type (`SeriesModel.stackKey` prefixes pictorialBar), accumulating only with
 ///   other `pictorialBar`s, never summing across types with same-named `bar`s.
 /// - `path://` is aspect-preserving contain (ECharts stretches to fill); see
-///   `SUPPORT.md` for the detailed percentage semantics.
+///   `README.md` for the detailed percentage semantics.
 class PictorialBarSeriesRenderer extends SeriesRenderer {
   /// Creates the renderer; stateless, shareable across frames.
   const PictorialBarSeriesRenderer();

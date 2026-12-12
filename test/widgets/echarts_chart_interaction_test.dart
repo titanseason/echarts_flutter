@@ -1252,7 +1252,7 @@ void main() {
 
     // ECharts `asc(percentWindow)`: reversed x percentages are likewise sorted ascending when the option is seeded,
     // and must not fall back to 0..100 (the lower `zoomedChartModel` passing a reversed x directly
-    // is still assert / fall back to full range, see SUPPORT.md).
+    // is still assert / fall back to full range, see README.md).
     expect(
       xAxisLabels(sceneOf(tester)),
       containsAll(<String>['40', '50', '60']),

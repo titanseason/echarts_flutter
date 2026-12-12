@@ -6,7 +6,7 @@
 
 用 Flutter 原生画 ECharts 的 option 子集，**不跑 JS，也不嵌 WebView**。
 
-> **这是子集，不是 ECharts 的完整替代。** 它覆盖 option 语言的常用部分，但高级组件和部分视觉 / 交互细节尚未实现。接入前请先看 [SUPPORT.zh-CN.md](SUPPORT.zh-CN.md)，并用真实 option 做验收。
+> **这是子集，不是 ECharts 的完整替代。** 它覆盖 option 语言的常用部分，但高级组件和部分视觉 / 交互细节尚未实现。接入前请先看下面的[支持到什么程度](#支持到什么程度)，并用真实 option 做验收。
 
 图表由 Flutter Canvas 直接绘制，option 的写法尽量保持 ECharts 原样。适合后台报表、监控看板和移动端数据页。
 
@@ -32,7 +32,7 @@
 | 可对比官方条目 | 132 |
 | 可构建示例覆盖的 ECharts 字段名 | 198 / 488 |
 
-365 是目录入口数，不是去重示例数。支持级别定义、逐图表族缺口和字段级统计见 [SUPPORT.zh-CN.md](SUPPORT.zh-CN.md)。
+365 是目录入口数，不是去重示例数。支持级别定义、逐图表族缺口和字段级统计见[支持到什么程度](#支持到什么程度)。
 
 ## 5 分钟上手
 
@@ -442,7 +442,6 @@ try {
 | 矩阵 `matrix` | 层级表头 + heatmap / scatter | `matrix.levels` / 单元格 size、body 合并单元格、clip、数据项级 label、表头旋转 / 阴影未实现 | <img src="assets/readme/examples/matrix-zh.jpg" width="440" alt="matrix 示例"> |
 | 数据集 `dataset` | 二维数组、对象数组、encode、filter / sort | `dataset.link`、transform + row layout、series 级 `dimensions` / `sourceHeader`、keyed columns、`{@dimension}` 未实现 | <img src="assets/readme/examples/dataset-zh.jpg" width="330" alt="dataset 示例"> |
 
-更细的边界见 [`SUPPORT.zh-CN.md`](SUPPORT.zh-CN.md)。
 
 ## Web 实时对比（仅示例）
 
@@ -491,7 +490,6 @@ tools/check_coverage.sh
 
 同轮补充：line `build_into` 7.4 ms、`p90 raster` 18.6 ms；heatmap warm `build_into` 1.3 ms、`p90 raster` 8.2 ms。
 
-完整数据、轮间方差和复现命令见 [`SUPPORT.zh-CN.md#性能`](SUPPORT.zh-CN.md#性能)；测试方法见 [`SUPPORT.zh-CN.md#性能`](SUPPORT.zh-CN.md#性能)。
 
 ## 常见问题
 
@@ -509,3 +507,12 @@ tools/check_coverage.sh
 
 **改了 option 为什么不刷新？**
 内部按内容比较，且不支持原地修改同一个 Map。请构造一个新的 Map 传进去。
+
+## 报告问题
+
+如果图表渲染错误，或文档中的功能不工作，请提供：
+
+1. 最小可复现的 `option`。
+2. Flutter / 包版本和平台。
+3. Flutter 输出截图，最好同时提供 ECharts 输出截图。
+4. `ChartModel.parse(option)` 是否抛异常，或图表是否只是渲染为空。

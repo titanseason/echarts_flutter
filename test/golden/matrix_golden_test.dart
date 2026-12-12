@@ -15,7 +15,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// (A → A1/A2/A3 → A31/A32) + y two rows + continuous visualMap + header labels + cell
 /// value labels" end to end.
 ///
-/// **Known differences** (see `SUPPORT.md`): `matrix.levels` /
+/// **Known differences** (see `README.md`): `matrix.levels` /
 /// cell `size` / `body` merging and clip are not implemented (equal-split fallback); header styles only support
 /// color / font size / string formatters — rotation and rich text are not implemented; the visualMap controller draws per
 /// the generic layout (the official one is a horizontal top color band). Animation is not implemented.

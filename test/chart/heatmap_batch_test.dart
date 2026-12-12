@@ -487,7 +487,7 @@ void main() {
   test('batch and old PathElement paths match on cell interiors, labels on',
       () async {
     // I4: the batch path must be pixel-identical to the old PathElement path (cell interiors + labels).
-    // There are only two known differences, both intentional and recorded in SUPPORT.md:
+    // There are only two known differences, both intentional and recorded in README.md:
     // 1. Vertex batches lay cells at exact band widths (the old path added a +0.5px seam fix), differing at cell edges by
     //    at most 1.5px;
     // 2. Labels are drawn uniformly above the whole batch (the old path alternated per cell), so z-order differs

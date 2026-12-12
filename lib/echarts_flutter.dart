@@ -199,5 +199,5 @@ typedef ChartElement = Element;
 /// Generic alias for [Tween]; same conflict scenarios as [ChartElement].
 typedef ChartTween<T> = Tween<T>;
 
-/// Subset boundary version, corresponding to SUPPORT.md.
+/// Subset boundary version, corresponding to README.md.
 const String kEchartsSubsetVersion = '1.0';

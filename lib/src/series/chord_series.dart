@@ -40,7 +40,7 @@ import 'series_label.dart';
 /// - Angle conventions match pie: `startAngle` is the option angle (default 90° = 12 o'clock), negated internally; with `clockwise: true` (default), the screen runs clockwise.
 /// - Illegal center / radius, no valid link, or a ring thickness of 0 returns an empty layout and never produces NaN coordinates.
 ///
-/// **Known deviations** (see `SUPPORT.md`)
+/// **Known deviations** (see `README.md`)
 /// - Animation, the exact semantics of `emphasis.focus: 'adjacency'`, `labelLayout`, rich labels, edge labels / edge tooltips are unimplemented; `coordinateSystem` only allows `none`.
 /// - `borderRadius` approximates zrender's arc rounding with "corner cuts + quadratic Bézier": corner radius and corner order align with zrender (`[inner start, inner end, outer start, outer end]`), but the curve shape is an approximation. Full-circle nodes (360°) draw no rounded corners.
 /// - When `radius` parses to an inner radius of 0, ribbons degrade to zero area; this subset skips ribbons and logs a de-dupe debug line (the node ring still draws).

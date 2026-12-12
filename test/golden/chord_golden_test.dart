@@ -14,7 +14,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// fixture, so golden and the example page do not silently drift after each writing their own data. Covers "4 nodes /
 /// 3 links / clockwise: false / lineStyle.color: 'target' / default labels".
 ///
-/// **Known differences** (see `SUPPORT.md`): `itemStyle.borderRadius`
+/// **Known differences** (see `README.md`): `itemStyle.borderRadius`
 /// is an approximate rounded corner; animation, the exact emphasis adjacency range, edge labels / tooltips are not implemented.
 ///
 /// The baseline depends on `flutter_test`'s deterministic test font; after changing Flutter version / host, rerun

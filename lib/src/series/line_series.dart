@@ -55,7 +55,7 @@ import 'symbol.dart';
 /// - `areaStyle.origin` only supports the `'start'` / `'end'` / `'auto'` semantics; **numeric origin is unsupported** (a number is treated as the default, i.e. the value axis's 0 baseline).
 /// - Area / polyline / symbols go into a data subgroup clipped to `plotRect`; labels and marks are sibling unclipped nodes. This renderer does not clip labels additionally.
 /// - Symbols only draw circles / ellipses: non-`none` `symbol` values are not parsed into built-in shapes (SP3's built-in symbol geometry lives in `SymbolPath`, line is not wired yet); `symbolSize` supports numbers and `[w, h]`.
-/// - Labels support the main value / `label.formatter` single-line templates; with `label.rich` configured, the rich-text subset (`SUPPORT.md`) applies, still without rotation, `labelLine`, dodging, or overflow truncation (see `SUPPORT.md` §7.6).
+/// - Labels support the main value / `label.formatter` single-line templates; with `label.rich` configured, the rich-text subset (`README.md`) applies, still without rotation, `labelLine`, dodging, or overflow truncation (see `README.md`).
 /// - `sampling` only supports `lttb` / `average`; `max` / `min` / `sum` and unknown values degrade to full drawing with one debug log. Stacked / piecewise visualMap / `smooth` / `step` are not sampled, and the path matches the no-`sampling` case. Sampling only affects polyline / area path geometry; symbols / labels / tooltips still use the original data points.
 class LineSeriesRenderer extends SeriesRenderer {
   /// Creates the renderer; stateless, shareable across frames.

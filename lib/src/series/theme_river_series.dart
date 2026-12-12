@@ -37,7 +37,7 @@ import 'theme_river_data.dart';
 ///   `pixel` = that layer's center at that x), plus a transparent hit primitive; hovering any
 ///   sample hits the corresponding data item.
 ///
-/// **Known deviations** (see `SUPPORT.md`)
+/// **Known deviations** (see `README.md`)
 /// - `boundaryGap` (orthogonal top/bottom whitespace) is unimplemented; an explicit config logs a debug line.
 /// - `singleAxis.axisLabel` styles, animation / easing, axisPointer are unimplemented.
 /// - `tooltip.trigger: 'axis'` degrades to a data item tooltip (axis triggering is outside the subset).

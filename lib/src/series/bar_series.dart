@@ -43,8 +43,8 @@ import 'series_label.dart';
 /// - When taking `barGap` / `barCategoryGap`, the **last declared** bar series wins (same as ECharts), but `defaultBarGap` and `barMinWidth` are unsupported.
 /// - **Two numeric axes are unsupported**: when `x` / `y` are both `value` axes there is no category bandwidth; ECharts derives bandwidth from the minimum spacing of adjacent data (`calcBandWidth`), which this implementation does not support — it throws [UnsupportedError] directly (a release build will not silently draw an empty chart either).
 /// - The normal state does not support `itemStyle.borderColor` / `borderWidth`, `barMinWidth`, or `large` mode; bars are fill-only. The emphasis state can add borders via SP5.
-/// - Polar bars support `barMinHeight` (radial minimum thickness) and `barMinAngle` (circumferential minimum angle, degrees); cartesian bars' `barMinHeight` is still unimplemented (see `SUPPORT.md`).
-/// - Labels support the main value / `label.formatter` single-line templates; with `label.rich` configured, the rich-text subset applies (`SUPPORT.md`), still without rotation, avoidance, or overflow truncation (positions in `SUPPORT.md` §7.6).
+/// - Polar bars support `barMinHeight` (radial minimum thickness) and `barMinAngle` (circumferential minimum angle, degrees); cartesian bars' `barMinHeight` is still unimplemented (see `README.md`).
+/// - Labels support the main value / `label.formatter` single-line templates; with `label.rich` configured, the rich-text subset applies (`README.md`), still without rotation, avoidance, or overflow truncation (positions in `README.md`).
 /// - `borderRadius` supports numbers and number arrays (`[uniform]` / `[tl, tr]` / `[tl, tr, br]` / four corners in CSS order), with corner radii clamped to `min(width, height) / 2`.
 /// - `itemStyle.color` supports ECharts linear gradient objects (`type:'linear'`): `global:false` uses each bar's own bounding box (zrender `createLinearGradient` rule), `global:true` uses the whole canvas; radial / conic logs one line and falls back to the first color.
 class BarSeriesRenderer extends SeriesRenderer {

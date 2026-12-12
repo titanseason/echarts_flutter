@@ -15,7 +15,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// parallel axes (3 value + 1 category) + 3 line rows + axis names / ticks / category labels" across the whole
 /// pipeline.
 ///
-/// **Known differences** (see `SUPPORT.md`): axis ticks follow SP2
+/// **Known differences** (see `README.md`): axis ticks follow SP2
 /// `LinearScale`'s nice rules approximately (may differ from ECharts' tick rounding by 1 step);
 /// rotated / rich-text axis labels, animation, and brush are not implemented; `lineStyle` defaults to
 /// `width: 1 / opacity: 0.45`, matching the ECharts `ParallelSeries` defaults.

@@ -94,7 +94,7 @@ import 'chart_view.dart';
 class EChartsChart extends StatefulWidget {
   /// Creates a chart.
   ///
-  /// [option] is the ECharts option subset (see `SUPPORT.md`).
+  /// [option] is the ECharts option subset (see `README.md`).
   /// [theme] defaults to light; switching themes rebuilds the whole element tree (colors are baked into elements at build time).
   /// [locale] controls time-axis month / weekday names and tooltip time text; the default is English
   /// (matching ECharts `DEFAULT_LOCALE = EN`). This widget does not read
@@ -716,7 +716,7 @@ class _EChartsChartState extends State<EChartsChart> {
   ///
   /// No emphasis when `tooltip.trigger: 'axis'`: ECharts' axis trigger is a
   /// bulk highlight of several targets on one category; this implementation does single-target only, so turning it off is safer than drawing it wrong
-  /// (see the deviation table in `SUPPORT.md`).
+  /// (see the deviation table in `README.md`).
   EmphasisTarget? _emphasisTargetAt(
     ChartBuilder builder,
     ChartPointerEvent event,

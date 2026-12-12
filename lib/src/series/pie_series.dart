@@ -58,7 +58,7 @@ import 'series_label.dart';
 ///
 /// **Known deviations**
 /// - `itemStyle.borderRadius` / `itemStyle.innerCornerRadius` are **explicitly exempt**:
-///   sectors have only square edges, no rounded corners. Recorded in `SUPPORT.md`'s deviation list,
+///   sectors have only square edges, no rounded corners. Recorded in `README.md`'s deviation list,
 ///   a knowing scope trade-off (rounded sectors need custom arc stitching, beyond this task's cost);
 ///   do not mistake them as implemented. `selectedOffset` is likewise unsupported; emphasis is wired in by SP5
 ///   (sector radius + `scaleSize`, fill brightening, border overlay, blur).
@@ -71,7 +71,7 @@ import 'series_label.dart';
 ///   truncates token by token, keeping segment styles / line height). `label.rotate` and
 ///   `labelLine.maxSurfaceAngle` remain unimplemented (the latter is explicitly debugWarned and then ignored).
 ///   `inside` / `inner` land at the sector mid-radius, `center` at the pie center.
-///   With `label.rich` configured, the rich-text subset (`SUPPORT.md`) applies.
+///   With `label.rich` configured, the rich-text subset (`README.md`) applies.
 /// - Negative values are handled as 0 angle (ECharts would get negative angles); 0-value data items are skipped as a whole (taking no
 ///   angle, producing no sector / label); `endAngle` / `padAngle` are unsupported.
 /// pie label position categories.

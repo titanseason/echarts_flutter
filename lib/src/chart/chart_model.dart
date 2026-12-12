@@ -11,7 +11,7 @@ import 'dataset_resolver.dart';
 ///
 /// A new type must also register a renderer, or it is rejected at parse
 /// time — an unknown type silently degrading to an empty chart is one of the
-/// hardest problems to debug in production (see `SUPPORT.md`).
+/// hardest problems to debug in production (see `README.md`).
 const Set<String> kSupportedSeriesTypes = <String>{
   'line',
   'bar',
@@ -1795,7 +1795,7 @@ class ChartModel {
 
   /// Clamps an out-of-range axis index back into the valid range: when a
   /// series binds to a nonexistent axis, the last one is used — same intent
-  /// as the `SUPPORT.md` "fall back to axis 0" rule, avoiding silent data
+  /// as the `README.md` "fall back to axis 0" rule, avoiding silent data
   /// loss in range computation.
   static int _clampIndex(int index, int length) {
     if (length <= 1) return 0;

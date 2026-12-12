@@ -8,9 +8,10 @@ canvas.
 
 > **This is a subset, not a drop-in replacement for ECharts.** It renders a
 > useful part of the option language, but advanced components and some visual /
-> interaction details are not implemented. Check [SUPPORT.md](SUPPORT.md)
-> (中文: [SUPPORT.zh-CN.md](SUPPORT.zh-CN.md)) and validate your real option
-> before shipping.
+> interaction details are not implemented. Check [Coverage](#coverage) and
+> [Supported charts](#supported-charts) below (中文:
+> [README.zh-CN.md](README.zh-CN.md)) and validate your real option before
+> shipping.
 
 Live gallery: the [ECharts gallery](https://titanseason.github.io/echarts_flutter/)
 is hosted on GitHub Pages.
@@ -35,13 +36,61 @@ is hosted on GitHub Pages.
 | ECharts series types renderable | 14 / 23 |
 | Option first-level fields with some support | 20 / 29 |
 | Official example catalog entries | 365 |
+| Unique official examples | 329 |
+| Converted to JSON | 169 |
+| Buildable | 124 |
+| Comparable automatically | 118 |
 | Fully supported / degraded / unsupported entries | 66 / 66 / 233 |
-| Comparable official entries | 132 |
+| Comparable catalog entries (full + degraded) | 132 |
+| Local comparison cases | 136 |
+| Light/dark screenshots | 272 |
 | ECharts option field names covered by buildable examples | 198 / 488 |
 
-The 365 number counts catalog entries, not unique examples. See
-[SUPPORT.md](SUPPORT.md) for definitions, the full chart-family gap table and
-the field-level methodology.
+The catalog counts entries; the same example can appear in multiple categories.
+The 66 / 66 / 233 and 132 numbers are catalog entries, while 124 / 118 are
+unique examples.
+
+### Support levels
+
+| Level | Meaning |
+|---|---|
+| **Full** | The chart builds, and no concrete gap is known beyond the universal unsupported features listed under [Supported charts](#supported-charts). This does **not** mean pixel-identical to ECharts. |
+| **Degraded** | The chart builds, but a specific style, interaction or feature is missing or approximated. |
+| **Unsupported** | The current subset cannot build the chart, for example multiple grids, an unknown series type, or too many categories. |
+
+Automatic verification only proves that an official option can be converted and
+built. It is not a manual pixel-by-pixel review.
+
+### Field-level coverage
+
+ECharts' TypeScript definition is large. Expanding `EChartsOption` recursively
+over the ECharts 6 source (595 TypeScript files) gives:
+
+- **488 distinct option field names**
+- about **29,570 nested option paths**
+- 23 official series types
+- 29 first-level option fields
+
+| Metric | Coverage |
+|---|---:|
+| Field names read or handled in the source (rough) | 214 / 488 = 43.9% |
+| Field names covered by the 124 buildable examples | 198 / 488 = 40.6% |
+| Field names covered by the 169 convertible examples | 230 / 488 = 47.1% |
+| Fields used by convertible examples that also appear in buildable examples | 198 / 230 = 86.1% |
+| Series types | 14 / 23 = 60.9% |
+| First-level option fields with some support | 20 / 29 = 69.0% |
+
+"First-level option fields" means the first-level keys of `EChartsOption`, not
+UI or React components. Examples: `title`, `tooltip`, `legend`, `grid`,
+`xAxis`, `yAxis`, `dataset`, `series`.
+
+Supported (20): `dataset`, `title`, `grid`, `radar`, `polar`, `angleAxis`,
+`radiusAxis`, `xAxis`, `yAxis`, `singleAxis`, `parallel`, `parallelAxis`,
+`calendar`, `matrix`, `tooltip`, `axisPointer`, `legend`, `dataZoom`,
+`visualMap`, `series`.
+
+Not supported (9): `aria`, `geo`, `toolbox`, `brush`, `timeline`, `thumbnail`,
+`graphic`, `options`, `baseOption`.
 
 ## Quick start
 
@@ -167,28 +216,36 @@ Property-level gaps do not throw; they are ignored or degraded. Use
 
 | Family | Can render | Main known gaps | Examples |
 |---|---|---|---|
-| Line (`line`) | smooth, step, stack, area, time axis, dataZoom, marks, endLabel, rich text, LTTB / average sampling | gradient becomes solid on hover; `max`/`min`/`sum` sampling; `smoothMonotone`; some axis styles | <img src="assets/readme/examples/line-en.jpg" width="440" alt="line examples"> |
-| Bar (`bar`) | stack, horizontal, polar, rounded corners, linear gradients, marks | per-item `borderColor` / `borderWidth` / `borderType` / `opacity` / `shadow*` / `decal`; `barMinWidth`; some polar styles | <img src="assets/readme/examples/bar-en.jpg" width="440" alt="bar examples"> |
-| Pie (`pie`) | basic, doughnut, rose, label lines, rich text | `colorBy: 'series'`, emphasis shadow, `endAngle`, `padAngle`, sector radius, per-item label / rich | <img src="assets/readme/examples/pie-en.jpg" width="440" alt="pie examples"> |
-| Scatter (`scatter`) | value/category axes, symbols, visualMap | `symbolSize` callback, `colorBy: 'data'`, matrix per-item styles, polar continuous visualMap | <img src="assets/readme/examples/scatter-en.jpg" width="330" alt="scatter examples"> |
-| Candlestick | up/down colors, no border, dataset | large/dynamic updates, some mark endpoints and label styles | <img src="assets/readme/examples/candlestick-en.jpg" width="330" alt="candlestick examples"> |
-| Radar | multiple series, custom angles, polygon splitArea, visualMap | item legend toggling only greys out; explicit axisLabel/axisTick; axisName formatter | <img src="assets/readme/examples/radar-en.jpg" width="440" alt="radar examples"> |
-| Boxplot | five-number summary, horizontal, outliers, multiple series | `dataset.transform: boxplot`, animation, emphasis shadow / large, per-item emphasis styles | <img src="assets/readme/examples/boxplot-en.jpg" width="220" alt="boxplot examples"> |
-| Heatmap | cartesian, matrix, calendar | calendar data labels, matrix per-item labels, dense-axis tick spacing | <img src="assets/readme/examples/heatmap-en.jpg" width="330" alt="heatmap examples"> |
-| Calendar | single calendar heatmap/scatter, localized labels | multiple calendars, lunar/solar-term labels, continuous visualMap controller | <img src="assets/readme/examples/calendar-en.jpg" width="330" alt="calendar examples"> |
-| Parallel | axes, visualMap row coloring | `axisExpand`, brush, animation, piecewise visualMap, rotated labels | <img src="assets/readme/examples/parallel-en.jpg" width="220" alt="parallel examples"> |
-| Funnel | labels, label lines, layer widths, inside contrast colors | `label.position: 'left'`, horizontal orientation, some borders | <img src="assets/readme/examples/funnel-en.jpg" width="440" alt="funnel examples"> |
-| Gauge | progress, anchor, multiple pointers, splitNumber, roundCap, gradients, rich text | `axisLine` gradient objects, `title.formatter`, detail text box | <img src="assets/readme/examples/gauge-en.jpg" width="440" alt="gauge examples"> |
+| Line (`line`) | smooth, step, stack, area, time axis, dataZoom, marks, endLabel, rich text, LTTB / average sampling | hover turns a gradient into a solid color; `sampling` only supports `lttb` / `average` (`max` / `min` / `sum` fall back to full data); `smoothMonotone` is not implemented; some axis styles and label overflow rules differ | <img src="assets/readme/examples/line-en.jpg" width="440" alt="line examples"> |
+| Bar (`bar`) | stack, horizontal, polar, rounded corners, linear gradients, marks | per-item `borderColor` / `borderWidth` / `borderType` / `opacity` / `shadow*` / `decal` are ignored (only `color` and `borderRadius` work per item); `barMinWidth` is missing; some polar axis styles are not covered | <img src="assets/readme/examples/bar-en.jpg" width="440" alt="bar examples"> |
+| Pie (`pie`) | basic, doughnut, rose, label lines, rich text | `colorBy: 'series'`, emphasis shadow, `endAngle`, `padAngle`, sector corner radius, per-item labels/rich text, `labelLine.maxSurfaceAngle` | <img src="assets/readme/examples/pie-en.jpg" width="440" alt="pie examples"> |
+| Scatter (`scatter`) | value/category axes, symbols, visualMap | `symbolSize` callback, `colorBy: 'data'`, matrix per-item symbol/size/style, polar continuous visualMap | <img src="assets/readme/examples/scatter-en.jpg" width="330" alt="scatter examples"> |
+| Candlestick | up/down colors, no border, dataset | large/dynamic data, some markLine/markArea endpoints and label styles | <img src="assets/readme/examples/candlestick-en.jpg" width="330" alt="candlestick examples"> |
+| Radar | multiple series, custom angles, polygon splitArea, visualMap | item legend clicks only grey out the series; explicit `axisLabel` / `axisTick`; `axisName.formatter` | <img src="assets/readme/examples/radar-en.jpg" width="440" alt="radar examples"> |
+| Boxplot | five-number summary, horizontal, outliers, multiple series | `dataset.transform: boxplot`, animation, emphasis shadow / `large`, per-item emphasis styles | <img src="assets/readme/examples/boxplot-en.jpg" width="220" alt="boxplot examples"> |
+| Heatmap | cartesian, matrix, calendar | calendar data labels, matrix per-item labels, dense heatmap tick spacing differs from ECharts | <img src="assets/readme/examples/heatmap-en.jpg" width="330" alt="heatmap examples"> |
+| Calendar | single calendar heatmap/scatter, localized labels | multiple calendars, lunar / solar-term labels, continuous visualMap controller | <img src="assets/readme/examples/calendar-en.jpg" width="330" alt="calendar examples"> |
+| Parallel | axes, visualMap row coloring | `axisExpand`, brush, animation, piecewise visualMap, rotated axis labels | <img src="assets/readme/examples/parallel-en.jpg" width="220" alt="parallel examples"> |
+| Funnel | labels, label lines, layer widths, inside contrast colors | `label.position: 'left'`, `orient: 'horizontal'`, some border styles | <img src="assets/readme/examples/funnel-en.jpg" width="440" alt="funnel examples"> |
+| Gauge | progress, anchor, multiple pointers, splitNumber, roundCap, gradients, rich text | `axisLine` gradient objects, `title.formatter`, detail text box (width/height/background/border) | <img src="assets/readme/examples/gauge-en.jpg" width="440" alt="gauge examples"> |
 | Pictorial bar | symbol repeat, `path://`, linear gradients, marks | `image://` symbols, negative-value symbol mirroring | <img src="assets/readme/examples/pictorial-bar-en.jpg" width="440" alt="pictorial-bar examples"> |
 | Chord | nodes, ribbons, minAngle | edge labels/tooltips, animation, `labelLayout` | <img src="assets/readme/examples/chord-en.jpg" width="330" alt="chord examples"> |
-| Theme river | horizontal single axis | vertical / multiple axes, axis tooltip, animation, dataZoom, per-item palette | <img src="assets/readme/examples/theme-river-en.jpg" width="220" alt="theme-river examples"> |
-| Matrix | hierarchical headers + heatmap/scatter | matrix levels/cell sizes, merged cells, clip, per-item labels, header rotation/shadow | <img src="assets/readme/examples/matrix-en.jpg" width="440" alt="matrix examples"> |
-| Dataset | 2D arrays, object arrays, encode, filter/sort | `dataset.link`, transform + row layout, series-level dimensions/sourceHeader, keyed columns, `{@dimension}` | <img src="assets/readme/examples/dataset-en.jpg" width="330" alt="dataset examples"> |
+| Theme river | horizontal single axis | vertical / multiple single axes, axis tooltip, animation, dataZoom, per-item palette | <img src="assets/readme/examples/theme-river-en.jpg" width="220" alt="theme-river examples"> |
+| Matrix | hierarchical headers + heatmap/scatter | `matrix.levels` / cell sizes, merged body cells, clip, per-item labels, header rotation/shadow | <img src="assets/readme/examples/matrix-en.jpg" width="440" alt="matrix examples"> |
+| Dataset | 2D arrays, object arrays, encode, filter/sort | `dataset.link`, transform + row layout, series-level `dimensions` / `sourceHeader`, keyed columns, `{@dimension}` | <img src="assets/readme/examples/dataset-en.jpg" width="330" alt="dataset examples"> |
 
-Universal gaps include `toolbox`, `timeline`, `brush`, 3D/GL, `map`/`geo`,
-`graph`/`sankey`/`tree`/`treemap`/`sunburst`, `lines`/`effectScatter`/`custom`,
-function formatters, complex rich text, precise visualMap box layout, gauge
-image icons/animation and pictorialBar image gradients.
+Universal gaps, applying to every chart family:
+
+- `toolbox`, `timeline`, `brush`
+- 3D / GL, `map` / `geo`, `graph` / `sankey` / `tree` / `treemap` / `sunburst`,
+  `lines` / `effectScatter` / `custom`
+- Function formatters (string templates only)
+- Complex rich text: fixed width/height, rotation, background images, shadows,
+  text borders
+- Precise `visualMap` box layout and automatic avoidance; some series consume
+  only the first visualMap
+- Gauge image icons and animation; pictorialBar radial / image gradients;
+  markArea gradient fills
 
 ## Performance
 
@@ -202,7 +259,8 @@ is not a steady-state browsing benchmark.
 | heatmap 20k | 158–167 ms | 12.1–18.5 ms (median 15.2 ms) | ~10× |
 
 The 16 ms target is not stable for heatmap; the accepted ceiling is 32 ms.
-See [SUPPORT.md](SUPPORT.md#performance) for build_into / raster details.
+Same-run details: line `build_into` 7.4 ms and `p90 raster` 18.6 ms; heatmap
+warm `build_into` 1.3 ms and `p90 raster` 8.2 ms.
 
 ## Example app
 
@@ -235,6 +293,15 @@ tools/check_coverage.sh
 
 Official example coverage is generated by `tools/scan_official_coverage.mjs`;
 see `tools/coverage/README.md`.
+
+## Reporting a gap
+
+If a chart renders incorrectly or a documented feature does not work, include:
+
+1. The minimal `option` map.
+2. Flutter / package versions and platform.
+3. A screenshot of the Flutter output and, if possible, the ECharts output.
+4. Whether `ChartModel.parse(option)` throws or the chart renders empty.
 
 ## License
 

@@ -2724,7 +2724,7 @@ class ChartBuilder {
 
   /// Measures the extra space (px) axis labels need relative to the plot area's four sides.
   ///
-  /// Same rule as ECharts `containLabel`: the label bounding box + the `tickLength + axisLabel.margin` spacing actually used by this project (13px; ECharts' nominal margin is 8px, see the known deviation in `SUPPORT.md`). With multiple axes take the max per side; `offset` pushes the whole axis outward (negative pulls inward), counted into the corresponding side as a signed value and clamped to non-negative.
+  /// Same rule as ECharts `containLabel`: the label bounding box + the `tickLength + axisLabel.margin` spacing actually used by this project (13px; ECharts' nominal margin is 8px, see the known deviation in `README.md`). With multiple axes take the max per side; `offset` pushes the whole axis outward (negative pulls inward), counted into the corresponding side as a signed value and clamped to non-negative.
   ///
   /// When a category axis has many labels, only measure the labels that will be drawn (see [_containLabelFullMeasureLimit]), matching containLabel's single-probe rule: the shrunk plot area only gets shorter, the thinning step only grows, and labels only get fewer.
   ({double left, double right, double top, double bottom}) _labelExtents(
