@@ -1,7 +1,7 @@
 {
   "source": "echarts@6.1.0",
   "generatedBy": "tools/gen_interaction_fixtures.mjs",
-  "method": "SSR chart + echarts/lib/component/tooltip/seriesFormatTooltip.js defaultSeriesFormatTooltip; pie percent from getDataParams().percent. expected = Dart renderer projection (documented deviations in SUPPORT.md §6).",
+  "method": "SSR chart + echarts/lib/component/tooltip/seriesFormatTooltip.js defaultSeriesFormatTooltip; pie percent from getDataParams().percent. expected = Dart renderer projection.",
   "cases": [
     {
       "id": "tooltip-bar-item",

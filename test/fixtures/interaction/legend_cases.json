@@ -1,7 +1,7 @@
 {
   "source": "echarts@6.1.0",
   "generatedBy": "tools/gen_interaction_fixtures.mjs",
-  "method": "SSR SVG renderer. Item x/y come from the SVG <text> transform; width/height come from the invisible legend hit rect in the zrender display list. textStyle.fontFamily=monospace makes zrender measure each glyph at 12px, the same advance the Flutter test font uses, so positions are comparable pixel for pixel. ECharts plain legend does not wrap in SSR (it overflows), so only the one-row case is exported; see SUPPORT.md §6. `echarts` contains only measured item boxes; `contract` contains option-derived layout locks, not ECharts measurements.",
+  "method": "SSR SVG renderer. Item x/y come from the SVG <text> transform; width/height come from the invisible legend hit rect in the zrender display list. textStyle.fontFamily=monospace makes zrender measure each glyph at 12px, the same advance the Flutter test font uses, so positions are comparable pixel for pixel. ECharts plain legend does not wrap in SSR (it overflows), so only the one-row case is exported. `echarts` contains only measured item boxes; `contract` contains option-derived layout locks, not ECharts measurements.",
   "cases": [
     {
       "id": "legend-two-series",
