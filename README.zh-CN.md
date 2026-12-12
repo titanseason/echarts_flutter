@@ -422,26 +422,96 @@ try {
 
 ### 各图表族
 
-| 图表族 | 能画什么 | 还缺什么（不含上面的通用项） | 示例 |
-|---|---|---|---|
-| 折线 `line` | 平滑、阶梯、堆叠、面积、时间轴、dataZoom、markPoint / markLine / markArea、endLabel、rich、`sampling`（`lttb` / `average`） | hover 时渐变会变成纯色；`sampling` 仅支持 `lttb` / `average`，`max` / `min` / `sum` 未实现（降级为全量绘制）；`smoothMonotone` 未支持；部分轴样式和标签出界规则与官方不同 | <img src="assets/readme/examples/line-zh.jpg" width="460" alt="line 示例"> |
-| 柱状 `bar` | 堆叠、横向、极坐标、圆角、线性渐变、mark* | 数据项级 itemStyle 的 `borderColor` / `borderWidth` / `borderType` / `opacity` / `shadow*` / `decal` 不生效（只支持 `color` 和 `borderRadius`）；`barMinWidth` 未实现；极坐标部分轴样式未覆盖 | <img src="assets/readme/examples/bar-zh.jpg" width="460" alt="bar 示例"> |
-| 饼 `pie` | 基础饼、环形、玫瑰图、引导线、rich | `colorBy: 'series'`、emphasis 阴影、`endAngle`、`padAngle`、扇区圆角、数据项级 label / rich、`labelLine.maxSurfaceAngle` 未实现 | <img src="assets/readme/examples/pie-zh.jpg" width="460" alt="pie 示例"> |
-| 散点 `scatter` | 双数值轴、类目轴、symbol、visualMap | `symbolSize` 回调、`colorBy: 'data'`、matrix scatter 数据项级 `symbol` / `symbolSize` / `itemStyle`、polar scatter 连续 visualMap 未实现 | <img src="assets/readme/examples/scatter-zh.jpg" width="460" alt="scatter 示例"> |
-| K 线 `candlestick` | 涨跌配色、无边框、dataset | 大数据 / 动态更新、markLine / markArea 的部分端点与标签样式未实现 | <img src="assets/readme/examples/candlestick-zh.jpg" width="460" alt="candlestick 示例"> |
-| 雷达 `radar` | 多系列、自定义角度、splitArea 多边形、visualMap | 数据项图例点击只灰显、显式 `axisLabel` / `axisTick`、`axisName.formatter` 未实现 | <img src="assets/readme/examples/radar-zh.jpg" width="460" alt="radar 示例"> |
-| 盒须 `boxplot` | 五数概括、横向、异常点、多系列 | `dataset.transform: boxplot`、动画、`emphasis` 阴影 / `large`、数据项级 `emphasis.itemStyle` 未实现 | <img src="assets/readme/examples/boxplot-zh.jpg" width="460" alt="boxplot 示例"> |
-| 热力 `heatmap` | 直角、matrix、calendar | calendar 数据标签、matrix heatmap 数据项级 label、密集热力图刻度间隔与 ECharts 有差异 | <img src="assets/readme/examples/heatmap-zh.jpg" width="460" alt="heatmap 示例"> |
-| 日历 `calendar` | 单日历 heatmap / scatter，标签跟随 locale | 多日历、农历 / 节气标签、连续型 visualMap 控制器未实现 | <img src="assets/readme/examples/calendar-zh.jpg" width="460" alt="calendar 示例"> |
-| 平行 `parallel` | 轴、visualMap 逐行着色 | `axisExpand`、brush、动画、piecewise visualMap、轴标签旋转未实现 | <img src="assets/readme/examples/parallel-zh.jpg" width="460" alt="parallel 示例"> |
-| 漏斗 `funnel` | 标签、引导线、层宽、inside 对比色 | `label.position: 'left'`、`orient: 'horizontal'`、部分边框样式未实现 | <img src="assets/readme/examples/funnel-zh.jpg" width="460" alt="funnel 示例"> |
-| 仪表盘 `gauge` | progress、anchor、多指针、splitNumber、roundCap、线性渐变、rich | `axisLine` 渐变对象、`title.formatter`、detail 文本框（宽高 / 背景 / 边框）未实现 | <img src="assets/readme/examples/gauge-zh.jpg" width="460" alt="gauge 示例"> |
-| 象形柱 `pictorialBar` | symbol 重复、`path://`、线性渐变、mark* | `image://` symbol、负值方向的 symbol 镜像未实现 | <img src="assets/readme/examples/pictorial-bar-zh.jpg" width="460" alt="pictorial-bar 示例"> |
-| 和弦 `chord` | 节点、ribbon、minAngle | 边 label / tooltip、动画、`labelLayout` 未实现 | <img src="assets/readme/examples/chord-zh.jpg" width="460" alt="chord 示例"> |
-| 主题河流 `themeRiver` | 水平 singleAxis | vertical / 多 singleAxis、axis tooltip、动画、dataZoom、palette 逐项取色未实现 | <img src="assets/readme/examples/theme-river-zh.jpg" width="460" alt="theme-river 示例"> |
-| 矩阵 `matrix` | 层级表头 + heatmap / scatter | `matrix.levels` / 单元格 size、body 合并单元格、clip、数据项级 label、表头旋转 / 阴影未实现 | <img src="assets/readme/examples/matrix-zh.jpg" width="460" alt="matrix 示例"> |
-| 数据集 `dataset` | 二维数组、对象数组、encode、filter / sort | `dataset.link`、transform + row layout、series 级 `dimensions` / `sourceHeader`、keyed columns、`{@dimension}` 未实现 | <img src="assets/readme/examples/dataset-zh.jpg" width="460" alt="dataset 示例"> |
+| 图表族 | 能画什么 | 还缺什么（不含上面的通用项） |
+|---|---|---|
+| 折线 `line` | 平滑、阶梯、堆叠、面积、时间轴、dataZoom、markPoint / markLine / markArea、endLabel、rich、`sampling`（`lttb` / `average`） | hover 时渐变会变成纯色；`sampling` 仅支持 `lttb` / `average`，`max` / `min` / `sum` 未实现（降级为全量绘制）；`smoothMonotone` 未支持；部分轴样式和标签出界规则与官方不同 |
+| 柱状 `bar` | 堆叠、横向、极坐标、圆角、线性渐变、mark* | 数据项级 itemStyle 的 `borderColor` / `borderWidth` / `borderType` / `opacity` / `shadow*` / `decal` 不生效（只支持 `color` 和 `borderRadius`）；`barMinWidth` 未实现；极坐标部分轴样式未覆盖 |
+| 饼 `pie` | 基础饼、环形、玫瑰图、引导线、rich | `colorBy: 'series'`、emphasis 阴影、`endAngle`、`padAngle`、扇区圆角、数据项级 label / rich、`labelLine.maxSurfaceAngle` 未实现 |
+| 散点 `scatter` | 双数值轴、类目轴、symbol、visualMap | `symbolSize` 回调、`colorBy: 'data'`、matrix scatter 数据项级 `symbol` / `symbolSize` / `itemStyle`、polar scatter 连续 visualMap 未实现 |
+| K 线 `candlestick` | 涨跌配色、无边框、dataset | 大数据 / 动态更新、markLine / markArea 的部分端点与标签样式未实现 |
+| 雷达 `radar` | 多系列、自定义角度、splitArea 多边形、visualMap | 数据项图例点击只灰显、显式 `axisLabel` / `axisTick`、`axisName.formatter` 未实现 |
+| 盒须 `boxplot` | 五数概括、横向、异常点、多系列 | `dataset.transform: boxplot`、动画、`emphasis` 阴影 / `large`、数据项级 `emphasis.itemStyle` 未实现 |
+| 热力 `heatmap` | 直角、matrix、calendar | calendar 数据标签、matrix heatmap 数据项级 label、密集热力图刻度间隔与 ECharts 有差异 |
+| 日历 `calendar` | 单日历 heatmap / scatter，标签跟随 locale | 多日历、农历 / 节气标签、连续型 visualMap 控制器未实现 |
+| 平行 `parallel` | 轴、visualMap 逐行着色 | `axisExpand`、brush、动画、piecewise visualMap、轴标签旋转未实现 |
+| 漏斗 `funnel` | 标签、引导线、层宽、inside 对比色 | `label.position: 'left'`、`orient: 'horizontal'`、部分边框样式未实现 |
+| 仪表盘 `gauge` | progress、anchor、多指针、splitNumber、roundCap、线性渐变、rich | `axisLine` 渐变对象、`title.formatter`、detail 文本框（宽高 / 背景 / 边框）未实现 |
+| 象形柱 `pictorialBar` | symbol 重复、`path://`、线性渐变、mark* | `image://` symbol、负值方向的 symbol 镜像未实现 |
+| 和弦 `chord` | 节点、ribbon、minAngle | 边 label / tooltip、动画、`labelLayout` 未实现 |
+| 主题河流 `themeRiver` | 水平 singleAxis | vertical / 多 singleAxis、axis tooltip、动画、dataZoom、palette 逐项取色未实现 |
+| 矩阵 `matrix` | 层级表头 + heatmap / scatter | `matrix.levels` / 单元格 size、body 合并单元格、clip、数据项级 label、表头旋转 / 阴影未实现 |
+| 数据集 `dataset` | 二维数组、对象数组、encode、filter / sort | `dataset.link`、transform + row layout、series 级 `dimensions` / `sourceHeader`、keyed columns、`{@dimension}` 未实现 |
 
+
+### 示例图
+
+#### 折线 `line`
+
+<img src="assets/readme/examples/line-zh.jpg" width="720" alt="line 示例">
+
+#### 柱状 `bar`
+
+<img src="assets/readme/examples/bar-zh.jpg" width="720" alt="bar 示例">
+
+#### 饼 `pie`
+
+<img src="assets/readme/examples/pie-zh.jpg" width="720" alt="pie 示例">
+
+#### 散点 `scatter`
+
+<img src="assets/readme/examples/scatter-zh.jpg" width="720" alt="scatter 示例">
+
+#### K 线 `candlestick`
+
+<img src="assets/readme/examples/candlestick-zh.jpg" width="720" alt="candlestick 示例">
+
+#### 雷达 `radar`
+
+<img src="assets/readme/examples/radar-zh.jpg" width="720" alt="radar 示例">
+
+#### 盒须 `boxplot`
+
+<img src="assets/readme/examples/boxplot-zh.jpg" width="720" alt="boxplot 示例">
+
+#### 热力 `heatmap`
+
+<img src="assets/readme/examples/heatmap-zh.jpg" width="720" alt="heatmap 示例">
+
+#### 日历 `calendar`
+
+<img src="assets/readme/examples/calendar-zh.jpg" width="720" alt="calendar 示例">
+
+#### 平行 `parallel`
+
+<img src="assets/readme/examples/parallel-zh.jpg" width="720" alt="parallel 示例">
+
+#### 漏斗 `funnel`
+
+<img src="assets/readme/examples/funnel-zh.jpg" width="720" alt="funnel 示例">
+
+#### 仪表盘 `gauge`
+
+<img src="assets/readme/examples/gauge-zh.jpg" width="720" alt="gauge 示例">
+
+#### 象形柱 `pictorialBar`
+
+<img src="assets/readme/examples/pictorial-bar-zh.jpg" width="720" alt="pictorial-bar 示例">
+
+#### 和弦 `chord`
+
+<img src="assets/readme/examples/chord-zh.jpg" width="720" alt="chord 示例">
+
+#### 主题河流 `themeRiver`
+
+<img src="assets/readme/examples/theme-river-zh.jpg" width="720" alt="theme-river 示例">
+
+#### 矩阵 `matrix`
+
+<img src="assets/readme/examples/matrix-zh.jpg" width="720" alt="matrix 示例">
+
+#### 数据集 `dataset`
+
+<img src="assets/readme/examples/dataset-zh.jpg" width="720" alt="dataset 示例">
 
 ## Web 实时对比（仅示例）
 
