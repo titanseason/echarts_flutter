@@ -10,7 +10,7 @@
 
 图表由 Flutter Canvas 直接绘制，option 的写法尽量保持 ECharts 原样。适合后台报表、监控看板和移动端数据页。
 
-<img src="assets/readme/teaser-zh.jpg" width="880" alt="echarts_flutter 渲染的精选图表">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/teaser-zh.jpg" width="880" alt="echarts_flutter 渲染的精选图表">
 
 *17 种图表族中的六例，全部由 echarts_flutter 本身渲染。全部示例见[示例图](#示例图)。*
 
@@ -44,7 +44,7 @@
 
 - Flutter 3.22.x（CI 固定 3.22.3）
 - Dart `>=3.4.0 <4.0.0`
-- 包已发布到 [pub.dev](https://pub.dev/packages/echarts_flutter)，包名 `echarts_flutter`，当前版本 `1.0.0`
+- 包已发布到 [pub.dev](https://pub.dev/packages/echarts_flutter)，包名 `echarts_flutter`，当前版本 `1.0.1`
 
 ### 添加依赖
 
@@ -451,71 +451,71 @@ try {
 
 #### 折线 `line`
 
-<img src="assets/readme/examples/line-zh.jpg" width="720" alt="line 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/line-zh.jpg" width="720" alt="line 示例">
 
 #### 柱状 `bar`
 
-<img src="assets/readme/examples/bar-zh.jpg" width="720" alt="bar 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/bar-zh.jpg" width="720" alt="bar 示例">
 
 #### 饼 `pie`
 
-<img src="assets/readme/examples/pie-zh.jpg" width="720" alt="pie 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/pie-zh.jpg" width="720" alt="pie 示例">
 
 #### 散点 `scatter`
 
-<img src="assets/readme/examples/scatter-zh.jpg" width="720" alt="scatter 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/scatter-zh.jpg" width="720" alt="scatter 示例">
 
 #### K 线 `candlestick`
 
-<img src="assets/readme/examples/candlestick-zh.jpg" width="720" alt="candlestick 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/candlestick-zh.jpg" width="720" alt="candlestick 示例">
 
 #### 雷达 `radar`
 
-<img src="assets/readme/examples/radar-zh.jpg" width="720" alt="radar 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/radar-zh.jpg" width="720" alt="radar 示例">
 
 #### 盒须 `boxplot`
 
-<img src="assets/readme/examples/boxplot-zh.jpg" width="720" alt="boxplot 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/boxplot-zh.jpg" width="720" alt="boxplot 示例">
 
 #### 热力 `heatmap`
 
-<img src="assets/readme/examples/heatmap-zh.jpg" width="720" alt="heatmap 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/heatmap-zh.jpg" width="720" alt="heatmap 示例">
 
 #### 日历 `calendar`
 
-<img src="assets/readme/examples/calendar-zh.jpg" width="720" alt="calendar 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/calendar-zh.jpg" width="720" alt="calendar 示例">
 
 #### 平行 `parallel`
 
-<img src="assets/readme/examples/parallel-zh.jpg" width="720" alt="parallel 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/parallel-zh.jpg" width="720" alt="parallel 示例">
 
 #### 漏斗 `funnel`
 
-<img src="assets/readme/examples/funnel-zh.jpg" width="720" alt="funnel 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/funnel-zh.jpg" width="720" alt="funnel 示例">
 
 #### 仪表盘 `gauge`
 
-<img src="assets/readme/examples/gauge-zh.jpg" width="720" alt="gauge 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/gauge-zh.jpg" width="720" alt="gauge 示例">
 
 #### 象形柱 `pictorialBar`
 
-<img src="assets/readme/examples/pictorial-bar-zh.jpg" width="720" alt="pictorial-bar 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/pictorial-bar-zh.jpg" width="720" alt="pictorial-bar 示例">
 
 #### 和弦 `chord`
 
-<img src="assets/readme/examples/chord-zh.jpg" width="720" alt="chord 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/chord-zh.jpg" width="720" alt="chord 示例">
 
 #### 主题河流 `themeRiver`
 
-<img src="assets/readme/examples/theme-river-zh.jpg" width="720" alt="theme-river 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/theme-river-zh.jpg" width="720" alt="theme-river 示例">
 
 #### 矩阵 `matrix`
 
-<img src="assets/readme/examples/matrix-zh.jpg" width="720" alt="matrix 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/matrix-zh.jpg" width="720" alt="matrix 示例">
 
 #### 数据集 `dataset`
 
-<img src="assets/readme/examples/dataset-zh.jpg" width="720" alt="dataset 示例">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/dataset-zh.jpg" width="720" alt="dataset 示例">
 
 ## Web 实时对比（仅示例）
 

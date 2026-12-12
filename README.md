@@ -16,7 +16,7 @@ canvas.
 Live gallery: the [ECharts gallery](https://titanseason.github.io/echarts_flutter/)
 is hosted on GitHub Pages.
 
-<img src="assets/readme/teaser-en.jpg" width="880" alt="Selected charts rendered by echarts_flutter">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/teaser-en.jpg" width="880" alt="Selected charts rendered by echarts_flutter">
 
 *Six of the 17 chart families, rendered by echarts_flutter itself. See
 [Examples](#examples) for all of them.*
@@ -105,7 +105,7 @@ Requirements:
 - Dart `>=3.4.0 <4.0.0`
 
 The package is published on [pub.dev](https://pub.dev/packages/echarts_flutter)
-as `echarts_flutter` (current version 1.0.0).
+as `echarts_flutter` (current version 1.0.1).
 
 ```yaml
 dependencies:
@@ -256,71 +256,71 @@ Universal gaps, applying to every chart family:
 
 #### Line
 
-<img src="assets/readme/examples/line-en.jpg" width="720" alt="Line examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/line-en.jpg" width="720" alt="Line examples">
 
 #### Bar
 
-<img src="assets/readme/examples/bar-en.jpg" width="720" alt="Bar examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/bar-en.jpg" width="720" alt="Bar examples">
 
 #### Pie
 
-<img src="assets/readme/examples/pie-en.jpg" width="720" alt="Pie examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/pie-en.jpg" width="720" alt="Pie examples">
 
 #### Scatter
 
-<img src="assets/readme/examples/scatter-en.jpg" width="720" alt="Scatter examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/scatter-en.jpg" width="720" alt="Scatter examples">
 
 #### Candlestick
 
-<img src="assets/readme/examples/candlestick-en.jpg" width="720" alt="Candlestick examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/candlestick-en.jpg" width="720" alt="Candlestick examples">
 
 #### Radar
 
-<img src="assets/readme/examples/radar-en.jpg" width="720" alt="Radar examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/radar-en.jpg" width="720" alt="Radar examples">
 
 #### Boxplot
 
-<img src="assets/readme/examples/boxplot-en.jpg" width="720" alt="Boxplot examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/boxplot-en.jpg" width="720" alt="Boxplot examples">
 
 #### Heatmap
 
-<img src="assets/readme/examples/heatmap-en.jpg" width="720" alt="Heatmap examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/heatmap-en.jpg" width="720" alt="Heatmap examples">
 
 #### Calendar
 
-<img src="assets/readme/examples/calendar-en.jpg" width="720" alt="Calendar examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/calendar-en.jpg" width="720" alt="Calendar examples">
 
 #### Parallel
 
-<img src="assets/readme/examples/parallel-en.jpg" width="720" alt="Parallel examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/parallel-en.jpg" width="720" alt="Parallel examples">
 
 #### Funnel
 
-<img src="assets/readme/examples/funnel-en.jpg" width="720" alt="Funnel examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/funnel-en.jpg" width="720" alt="Funnel examples">
 
 #### Gauge
 
-<img src="assets/readme/examples/gauge-en.jpg" width="720" alt="Gauge examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/gauge-en.jpg" width="720" alt="Gauge examples">
 
 #### Pictorial bar
 
-<img src="assets/readme/examples/pictorial-bar-en.jpg" width="720" alt="Pictorial bar examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/pictorial-bar-en.jpg" width="720" alt="Pictorial bar examples">
 
 #### Chord
 
-<img src="assets/readme/examples/chord-en.jpg" width="720" alt="Chord examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/chord-en.jpg" width="720" alt="Chord examples">
 
 #### Theme river
 
-<img src="assets/readme/examples/theme-river-en.jpg" width="720" alt="Theme river examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/theme-river-en.jpg" width="720" alt="Theme river examples">
 
 #### Matrix
 
-<img src="assets/readme/examples/matrix-en.jpg" width="720" alt="Matrix examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/matrix-en.jpg" width="720" alt="Matrix examples">
 
 #### Dataset
 
-<img src="assets/readme/examples/dataset-en.jpg" width="720" alt="Dataset examples">
+<img src="https://raw.githubusercontent.com/titanseason/echarts_flutter/main/assets/readme/examples/dataset-en.jpg" width="720" alt="Dataset examples">
 
 ## Performance
 

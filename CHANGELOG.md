@@ -1,3 +1,10 @@
+## 1.0.1
+
+- README images now use absolute `raw.githubusercontent.com` URLs.
+  pub.dev resolves relative README image paths against the published
+  archive, and `.pubignore` keeps `assets/readme/` out of the archive,
+  so the 1.0.0 page dropped every image. No code changes.
+
 ## 1.0.0
 
 First stable release. No API changes since 0.1.1; this release collects

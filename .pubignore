@@ -1,5 +1,6 @@
-# README images are served from GitHub (pub.dev rewrites relative README
-# image paths to the repository), so they do not need to ship in the package.
+# README images are referenced by absolute raw.githubusercontent.com URLs
+# (pub.dev resolves relative README paths against the published archive and
+# drops images that are not in it), so they do not need to ship in the package.
 # The gallery-*.png files are kept only so the published 0.1.1 README on
-# pub.dev does not show broken images; delete them after the next release.
+# pub.dev does not show broken images.
 assets/readme/
