@@ -75,7 +75,9 @@ void main() {
     fail('CasePage did not become ready: ${item.id}');
   }
 
-  testWidgets('List page can open “Series demos”; all fifteen demos render charts', (WidgetTester tester) async {
+  testWidgets(
+      'List page can open “Series demos”; all fifteen demos render charts',
+      (WidgetTester tester) async {
     await tester.pumpWidget(const ExampleApp());
 
     await tester.tap(find.byTooltip('系列示例'));
@@ -98,7 +100,8 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('All six newly added series demo capabilities render charts', (WidgetTester tester) async {
+  testWidgets('All six newly added series demo capabilities render charts',
+      (WidgetTester tester) async {
     await tester.pumpWidget(const ExampleApp());
 
     await tester.tap(find.byTooltip('系列示例'));
@@ -154,7 +157,9 @@ void main() {
     }
   });
 
-  testWidgets('List page can open “Interaction demos”; all six demos render charts', (WidgetTester tester) async {
+  testWidgets(
+      'List page can open “Interaction demos”; all six demos render charts',
+      (WidgetTester tester) async {
     await tester.pumpWidget(const ExampleApp());
 
     await tester.tap(find.byTooltip('交互示例'));
@@ -185,7 +190,8 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('Detail page renders a real line chart plus option text', (WidgetTester tester) async {
+  testWidgets('Detail page renders a real line chart plus option text',
+      (WidgetTester tester) async {
     final ChartCase item =
         kLineCases.firstWhere((ChartCase c) => c.id == 'LINE-01');
     await pumpCase(tester, item, find.byType(EChartsChart));
@@ -215,7 +221,9 @@ void main() {
     );
   });
 
-  testWidgets('Degraded case detail pages show the degradation reason; full cases do not', (
+  testWidgets(
+      'Degraded case detail pages show the degradation reason; full cases do not',
+      (
     WidgetTester tester,
   ) async {
     final ChartCase degraded =
@@ -235,7 +243,9 @@ void main() {
     expect(find.textContaining('验证方式：人工验证'), findsOneWidget);
   });
 
-  testWidgets('Local variants with real gaps: detail stays degraded and shows the reason', (
+  testWidgets(
+      'Local variants with real gaps: detail stays degraded and shows the reason',
+      (
     WidgetTester tester,
   ) async {
     final ChartCase degraded =
@@ -247,7 +257,8 @@ void main() {
     expect(find.textContaining('alignTicks'), findsOneWidget);
   });
 
-  testWidgets('Non-line cases also render the Flutter + ECharts comparison', (WidgetTester tester) async {
+  testWidgets('Non-line cases also render the Flutter + ECharts comparison',
+      (WidgetTester tester) async {
     final ChartCase item =
         kSeriesCases.firstWhere((ChartCase c) => c.id == 'BAR-01');
     await pumpCase(tester, item, find.byType(EChartsChart));
@@ -266,7 +277,8 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('Variant cases are marked custom and have no official link', (WidgetTester tester) async {
+  testWidgets('Variant cases are marked custom and have no official link',
+      (WidgetTester tester) async {
     final ChartCase item =
         kLineCases.firstWhere((ChartCase c) => c.id == 'LINE-02');
     expect(item.isVariant, isTrue);
@@ -282,7 +294,9 @@ void main() {
     expect(find.textContaining('自定义变体'), findsWidgets);
   });
 
-  testWidgets('Comparison layout: stacked on narrow screens, side by side on wide screens', (WidgetTester tester) async {
+  testWidgets(
+      'Comparison layout: stacked on narrow screens, side by side on wide screens',
+      (WidgetTester tester) async {
     Future<void> pumpAt(Size size) async {
       await tester.binding.setSurfaceSize(size);
       await tester.pumpWidget(MaterialApp(
@@ -330,7 +344,8 @@ void main() {
     expect(wideEcharts.dx, greaterThan(wideFlutter.dx));
   });
 
-  testWidgets('Cases out of the SP6-A1 scope fall back to a placeholder card', (WidgetTester tester) async {
+  testWidgets('Cases out of the SP6-A1 scope fall back to a placeholder card',
+      (WidgetTester tester) async {
     // LINE-20 has two grids; SP6-A1 only supports a single grid with multiple axes.
     final ChartCase item =
         kLineCases.firstWhere((ChartCase c) => c.id == 'LINE-20');
@@ -345,7 +360,9 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  test('Comparison page and ECharts screenshots share the same 800x520 logical size', () {
+  test(
+      'Comparison page and ECharts screenshots share the same 800x520 logical size',
+      () {
     expect(kComparisonChartWidth, 800);
     expect(kComparisonChartHeight, 520);
   });
@@ -353,7 +370,8 @@ void main() {
   test('Every case has a fixture and screenshots, and its JSON parses', () {
     for (final ChartCase chartCase in kAllCases) {
       final File file = File('assets/options/${chartCase.id}.json');
-      expect(file.existsSync(), isTrue, reason: 'Missing fixture: ${chartCase.id}');
+      expect(file.existsSync(), isTrue,
+          reason: 'Missing fixture: ${chartCase.id}');
       final Object? decoded = jsonDecode(file.readAsStringSync());
       expect(decoded, isA<Map<String, Object?>>(), reason: chartCase.id);
       for (final String suffix in <String>['', '_dark']) {
@@ -392,7 +410,8 @@ void main() {
     }
   });
 
-  test('Only the two fixtures genuinely out of scope are judged unsupported', () {
+  test('Only the two fixtures genuinely out of scope are judged unsupported',
+      () {
     final Directory dir = Directory('assets/options');
     final List<String> unsupported = <String>[];
     for (final FileSystemEntity entity in dir.listSync()) {
@@ -406,7 +425,9 @@ void main() {
     // LINE-13 exceeds the category limit, LINE-20 has two grids; LINE-14's dual Y axes are supported.
     expect(unsupported, <String>['LINE-13', 'LINE-20']);
   });
-  test('Cases silently ignoring official fields are explicitly degraded, no longer marked fully supported', () {
+  test(
+      'Cases silently ignoring official fields are explicitly degraded, no longer marked fully supported',
+      () {
     const ids = <String>[
       'LINE-11', // markPoint default pin geometry approximated
       'LINE-15', // lineStyle shadow / axisLine.onZero not implemented
@@ -421,12 +442,14 @@ void main() {
       expect(
         item.catalogSupport,
         CatalogSupport.degraded,
-        reason: '$id has key official option fields ignored and must be marked degraded',
+        reason:
+            '$id has key official option fields ignored and must be marked degraded',
       );
     }
   });
 
-  test('LINE-19 fully supported; LINE-11 stays degraded due to default styles', () {
+  test('LINE-19 fully supported; LINE-11 stays degraded due to default styles',
+      () {
     final line19 = kAllCases.firstWhere((ChartCase c) => c.id == 'LINE-19');
     expect(line19.supported, isTrue);
     expect(line19.catalogSupport, CatalogSupport.full);
@@ -435,7 +458,8 @@ void main() {
     expect(
       line11.catalogSupport,
       CatalogSupport.degraded,
-      reason: 'markPoint default pin/50/inside and markLine default dashed + endpoints are not implemented',
+      reason:
+          'markPoint default pin/50/inside and markLine default dashed + endpoints are not implemented',
     );
   });
 
@@ -470,13 +494,15 @@ void main() {
     }
   });
 
-  testWidgets('Local case page keeps LINE-02, which has no official link', (WidgetTester tester) async {
+  testWidgets('Local case page keeps LINE-02, which has no official link',
+      (WidgetTester tester) async {
     await tester.pumpWidget(const MaterialApp(home: LocalCasesPage()));
     expect(find.text('LINE-02 · 多系列折线'), findsOneWidget);
     expect(find.text('自定义变体'), findsWidgets);
   });
 
-  testWidgets('Home page shows all examples in official catalog order', (WidgetTester tester) async {
+  testWidgets('Home page shows all examples in official catalog order',
+      (WidgetTester tester) async {
     await pumpCatalog(tester);
 
     expect(find.text('ECharts 示例'), findsOneWidget);
@@ -491,7 +517,9 @@ void main() {
     expect(find.textContaining('官方 40 个'), findsOneWidget);
   });
 
-  testWidgets('Overview shows the global unsupported-capability notes without duplicating the category list', (WidgetTester tester) async {
+  testWidgets(
+      'Overview shows the global unsupported-capability notes without duplicating the category list',
+      (WidgetTester tester) async {
     await pumpCatalog(tester);
 
     // Only shown below the overview stats; the second column's category list doesn't repeat it.
@@ -499,7 +527,9 @@ void main() {
     expect(kGlobalSupportNote, contains('通用未支持：toolbox'));
   });
 
-  testWidgets('Wide three-column layout: tapping the list opens details inline in the third column', (WidgetTester tester) async {
+  testWidgets(
+      'Wide three-column layout: tapping the list opens details inline in the third column',
+      (WidgetTester tester) async {
     await pumpCatalog(tester, size: const Size(800, 900));
     final Finder detail = find.byKey(const ValueKey<String>('catalog-detail'));
     expect(detail, findsOneWidget);
@@ -538,7 +568,8 @@ void main() {
     );
   });
 
-  testWidgets('Three-column boundary: two columns at 799 / three at 800', (WidgetTester tester) async {
+  testWidgets('Three-column boundary: two columns at 799 / three at 800',
+      (WidgetTester tester) async {
     await pumpCatalog(tester, size: const Size(799, 900));
     expect(find.byKey(const ValueKey<String>('catalog-list')), findsNothing);
     expect(find.byKey(const ValueKey<String>('catalog-detail')), findsNothing);
@@ -647,7 +678,8 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('Shrinking to a narrow screen drops the three-column selection', (WidgetTester tester) async {
+  testWidgets('Shrinking to a narrow screen drops the three-column selection',
+      (WidgetTester tester) async {
     await pumpCatalog(tester, size: const Size(1000, 900));
     await tester.tap(find.text('基础折线图').first);
     await tester.pump();
@@ -693,7 +725,9 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('New dataset case appears in the bar chart catalog marked fully supported', (
+  testWidgets(
+      'New dataset case appears in the bar chart catalog marked fully supported',
+      (
     WidgetTester tester,
   ) async {
     await pumpCatalog(tester);
@@ -718,7 +752,9 @@ void main() {
     );
   });
 
-  testWidgets('Auto-onboarded cases with specific gaps are marked degraded · auto-verified', (
+  testWidgets(
+      'Auto-onboarded cases with specific gaps are marked degraded · auto-verified',
+      (
     WidgetTester tester,
   ) async {
     await pumpCatalog(tester);
@@ -747,7 +783,9 @@ void main() {
     );
   });
 
-  testWidgets('Auto-onboarded cases with no known gaps: fully supported in catalog and detail, with support notes kept in detail', (
+  testWidgets(
+      'Auto-onboarded cases with no known gaps: fully supported in catalog and detail, with support notes kept in detail',
+      (
     WidgetTester tester,
   ) async {
     await pumpCatalog(tester);
@@ -778,7 +816,9 @@ void main() {
     expect(find.textContaining('验证方式：自动验证'), findsOneWidget);
   });
 
-  testWidgets('gauge valueAnimation is a global capability: fully supported in catalog/detail with notes kept', (
+  testWidgets(
+      'gauge valueAnimation is a global capability: fully supported in catalog/detail with notes kept',
+      (
     WidgetTester tester,
   ) async {
     final ChartCase item =
@@ -792,7 +832,9 @@ void main() {
     expect(find.text('降级说明'), findsNothing);
   });
 
-  testWidgets('Tapping a fully supported example opens the Flutter comparison page', (WidgetTester tester) async {
+  testWidgets(
+      'Tapping a fully supported example opens the Flutter comparison page',
+      (WidgetTester tester) async {
     // Narrow screens (<800px) keep the "tap to open the standalone detail page" navigation; wide screens embed the three columns.
     await pumpCatalog(tester);
 
@@ -803,7 +845,8 @@ void main() {
     expect(
       find.descendant(of: fullTile, matching: find.text('完整支持')),
       findsOneWidget,
-      reason: 'Auto-scanned cases must not downgrade manually marked full cases',
+      reason:
+          'Auto-scanned cases must not downgrade manually marked full cases',
     );
     await tester.tap(find.text('基础折线图').first);
     await tester.pump();
@@ -815,9 +858,12 @@ void main() {
       await tester.pump(const Duration(milliseconds: 20));
       if (appBarTitle.evaluate().isNotEmpty) break;
     }
-    // Wait for the route transition to finish (300ms) before the old list page's AppBar leaves.
-    await tester.pump(const Duration(milliseconds: 350));
-    await tester.pump();
+    // Wait for the route transition to finish and the old list page's AppBar to leave.
+    // Poll instead of a fixed delay: transition duration varies across Flutter versions.
+    for (var i = 0; i < 100; i++) {
+      if (find.byType(AppBar).evaluate().length == 1) break;
+      await tester.pump(const Duration(milliseconds: 20));
+    }
     expect(appBarTitle, findsOneWidget);
     // The standalone detail page has exactly one AppBar; the three-column-embedded CasePage must not bring its own AppBar.
     expect(find.byType(CasePage), findsOneWidget);
@@ -903,7 +949,9 @@ void main() {
     expect(find.textContaining('只展示官方样例'), findsOneWidget);
   });
 
-  testWidgets('Car gauge is marked unsupported and shows only the official sample', (WidgetTester tester) async {
+  testWidgets(
+      'Car gauge is marked unsupported and shows only the official sample',
+      (WidgetTester tester) async {
     await pumpCatalog(tester);
 
     final Finder rail = find.byKey(const ValueKey<String>('category-rail'));
@@ -946,7 +994,8 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('Unsupported examples show only the official sample', (WidgetTester tester) async {
+  testWidgets('Unsupported examples show only the official sample',
+      (WidgetTester tester) async {
     // Since SP6-B4, calendar-simple can render; verify with a still-unsupported graph example
     // the "unsupported examples only show the official sample" fallback path.
     const example = OfficialExample(
@@ -989,7 +1038,8 @@ void main() {
     );
   });
 
-  testWidgets('Language button switches between Chinese and English', (WidgetTester tester) async {
+  testWidgets('Language button switches between Chinese and English',
+      (WidgetTester tester) async {
     await pumpCatalog(tester);
 
     // Chinese by default: the button shows 「中文」 and titles are Chinese.
@@ -1011,7 +1061,9 @@ void main() {
     expect(find.text('中文'), findsOneWidget);
   });
 
-  testWidgets('English UI: gallery / category / detail titles all switch to English', (WidgetTester tester) async {
+  testWidgets(
+      'English UI: gallery / category / detail titles all switch to English',
+      (WidgetTester tester) async {
     appLocale.value = const Locale('en');
     await pumpCatalog(tester, size: const Size(800, 900));
 
@@ -1056,7 +1108,8 @@ void main() {
     expect(find.textContaining('ECharts implementation'), findsOneWidget);
   });
 
-  testWidgets('Theme button switches between light and dark', (WidgetTester tester) async {
+  testWidgets('Theme button switches between light and dark',
+      (WidgetTester tester) async {
     await pumpCatalog(tester);
     expect(find.byTooltip('主题：日间（点击切换）'), findsOneWidget);
 

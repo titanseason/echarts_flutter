@@ -2,6 +2,7 @@ import 'package:echarts_flutter/echarts_flutter.dart';
 import 'package:flutter/material.dart' hide Element;
 
 import 'app_theme.dart';
+import 'example_l10n.dart';
 
 /// Series examples page: one minimal runnable option for each of the 14 series plus the matrix coordinate system.
 ///
@@ -19,8 +20,10 @@ class SeriesDemoPage extends StatelessWidget {
   static const List<SeriesDemo> demos = <SeriesDemo>[
     SeriesDemo(
       title: '折线图 · 双系列 + 堆叠',
+      titleEn: 'Line · two series, stacked',
       summary: '两条 line 共享 stack="total"，第二条从第一条的顶部起画；'
           '面积填充到堆叠基线。',
+      summaryEn: 'Two line series share stack="total"; the second starts on top of the first, and the area fills down to the stacked baseline.',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 44,
@@ -55,7 +58,9 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '柱状图 · 双系列',
+      titleEn: 'Bar · two series',
       summary: '同一类目下的两根柱子并排，类目带宽按系列数均分。',
+      summaryEn: 'Two bars side by side per category; the category band is split evenly across series.',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 44,
@@ -84,7 +89,9 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '饼图',
+      titleEn: 'Pie',
       summary: '以整块画布为基准的圆形布局，标签沿引导线放到扇区外侧。',
+      summaryEn: 'Circular layout based on the whole canvas; labels sit outside the sectors along leader lines.',
       option: <String, dynamic>{
         'series': <Map<String, dynamic>>[
           <String, dynamic>{
@@ -104,7 +111,9 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '散点图 · 双数值轴',
+      titleEn: 'Scatter · two value axes',
       summary: 'x / y 都是 value 轴，数据为 [x, y] 对，按数值坐标定位。',
+      summaryEn: 'Both x and y are value axes; data are [x, y] pairs placed by numeric coordinates.',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 48,
@@ -138,8 +147,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '热力图 · 连续 visualMap',
+      titleEn: 'Heatmap · continuous visualMap',
       summary: '双类目轴 + [x, y, value] 三元组，颜色由顶层 visualMap '
           '在两端色之间线性插值。',
+      summaryEn: 'Two category axes plus [x, y, value] triples; color is linearly interpolated between the visualMap end colors.',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 52,
@@ -181,8 +192,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: 'K 线 · 涨跌配色',
+      titleEn: 'Candlestick · up/down colors',
       summary: '数据项为 [open, close, low, high]，影线从 low 画到 high，'
           '实体按涨跌取色。',
+      summaryEn: 'Items are [open, close, low, high]; the wick runs from low to high and the body is colored by direction.',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 48,
@@ -223,8 +236,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '雷达图 · 多指标对比',
+      titleEn: 'Radar · multi-indicator comparison',
       summary: '顶层 radar.indicator 定义维度与上限，每个数据项一个闭合多边形，'
           'areaStyle 填充。',
+      summaryEn: 'Top-level radar.indicator defines dimensions and maxima; each item is a closed polygon filled by areaStyle.',
       option: <String, dynamic>{
         'radar': <String, dynamic>{
           'radius': '62%',
@@ -260,7 +275,9 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '仪表盘 · 单指针',
+      titleEn: 'Gauge · single pointer',
       summary: '缺省 225° → -45° 的弧带，指针角度按 value 在 [min, max] 上映射。',
+      summaryEn: 'Default 225° to -45° arc; the pointer angle maps value onto [min, max].',
       option: <String, dynamic>{
         'series': <Map<String, dynamic>>[
           <String, dynamic>{
@@ -283,7 +300,9 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '漏斗图 · 转化',
+      titleEn: 'Funnel · conversion',
       summary: '按值降序排列，层宽线性映射到 [minSize, maxSize]，标签画在层中心。',
+      summaryEn: 'Sorted descending by value; layer width maps linearly to [minSize, maxSize], with labels centered in each layer.',
       option: <String, dynamic>{
         'series': <Map<String, dynamic>>[
           <String, dynamic>{
@@ -310,8 +329,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '箱线图 · 五数概括 + 异常点',
+      titleEn: 'Boxplot · five-number summary + outliers',
       summary: '箱体跨 Q1..Q3，中位线横跨箱宽，须从 low 连到 high；'
           '异常点由一条 scatter 叠加在类目轴上。',
+      summaryEn: 'The box spans Q1..Q3 with a median line across it and whiskers from low to high; outliers are overlaid by a scatter series on the category axis.',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 44,
@@ -353,8 +374,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '象形柱 · 重复图形',
+      titleEn: 'Pictorial bar · repeated symbols',
       summary: '按类目带宽排布三根柱，symbolRepeat 用 12×4 的矩形沿柱长'
           '铺满整段数值。',
+      summaryEn: 'Three bars laid out by category band; symbolRepeat tiles 12x4 rectangles along each bar to fill its value.',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 44,
@@ -382,8 +405,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '主题河流 · 时间单轴',
+      titleEn: 'Theme river · time single axis',
       summary: '单条 themeRiver 按 [日期, 数值, 类目] 三元组分组，'
           '层内沿时间轴堆叠并围绕中线对称展开。',
+      summaryEn: 'One themeRiver series grouped by [date, value, category] triples; layers stack along the time axis and spread symmetrically around the center line.',
       option: <String, dynamic>{
         'singleAxis': <String, dynamic>{
           'type': 'time',
@@ -421,8 +446,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '平行坐标 · 三轴两行',
+      titleEn: 'Parallel · three axes, two rows',
       summary: 'parallelAxis 按 dim 绑定数据分量，两条数据行各自穿过'
           '价格 / 重量 / 评分三根平行轴。',
+      summaryEn: 'parallelAxis binds data components by dim; two data rows cross the Price / Weight / Rating axes.',
       option: <String, dynamic>{
         'parallel': <String, dynamic>{
           'left': 56,
@@ -450,8 +477,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '和弦图 · 三节点',
+      titleEn: 'Chord · three nodes',
       summary: '三个环形节点按 link 值分配角度，两条弦带连接节点，'
           '标签沿环外侧排布。',
+      summaryEn: 'Three ring nodes sized by link values, two chord ribbons connecting them, labels arranged outside the ring.',
       option: <String, dynamic>{
         'series': <Map<String, dynamic>>[
           <String, dynamic>{
@@ -470,8 +499,10 @@ class SeriesDemoPage extends StatelessWidget {
     ),
     SeriesDemo(
       title: '矩阵坐标系 · 2×2 热力图',
+      titleEn: 'Matrix coordinate · 2x2 heatmap',
       summary: 'matrix.x / y 各两个表头格子，heatmap 用 '
           'coordinateSystem="matrix" 按标签三元组落到对应单元格。',
+      summaryEn: 'matrix.x / y define two header cells each; the heatmap uses coordinateSystem="matrix" and places label triples into the matching cells.',
       option: <String, dynamic>{
         'matrix': <String, dynamic>{
           'x': <String, dynamic>{
@@ -511,9 +542,10 @@ class SeriesDemoPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ThemeData theme = Theme.of(context);
+    final ExampleL10n l10n = context.l10n;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('系列示例'),
+        title: Text(l10n.t('系列示例', 'Series demos')),
         actions: const <Widget>[ThemeModeButton()],
       ),
       body: ListView(
@@ -522,7 +554,10 @@ class SeriesDemoPage extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
             child: Text(
-              'EChartsChart 支持的 14 种 series + matrix 坐标，option 均写在代码里',
+              l10n.t(
+                'EChartsChart 支持的 14 种 series + matrix 坐标，option 均写在代码里',
+                'The 14 series supported by EChartsChart plus the matrix coordinate system; every option is written in code',
+              ),
               style: theme.textTheme.bodySmall,
             ),
           ),
@@ -537,12 +572,16 @@ class SeriesDemoPage extends StatelessWidget {
 class SeriesDemo {
   const SeriesDemo({
     required this.title,
+    required this.titleEn,
     required this.summary,
+    required this.summaryEn,
     required this.option,
   });
 
   final String title;
+  final String titleEn;
   final String summary;
+  final String summaryEn;
   final Map<String, dynamic> option;
 }
 
@@ -554,6 +593,7 @@ class _DemoCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ThemeData theme = Theme.of(context);
+    final ExampleL10n l10n = context.l10n;
     return Card(
       margin: const EdgeInsets.fromLTRB(16, 16, 16, 0),
       clipBehavior: Clip.antiAlias,
@@ -565,16 +605,22 @@ class _DemoCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
-                Text(demo.title, style: theme.textTheme.titleMedium),
+                Text(
+                  l10n.t(demo.title, demo.titleEn),
+                  style: theme.textTheme.titleMedium,
+                ),
                 const SizedBox(height: 4),
-                Text(demo.summary, style: theme.textTheme.bodySmall),
+                Text(
+                  l10n.t(demo.summary, demo.summaryEn),
+                  style: theme.textTheme.bodySmall,
+                ),
               ],
             ),
           ),
           SizedBox(
             height: 240,
             child: EChartsChart(
-              option: demo.option,
+              option: localizeDemoOption(demo.option, l10n, _dataTextEn),
               theme: chartThemeOf(context),
               locale:
                   Localizations.maybeLocaleOf(context) ?? const Locale('en'),
@@ -603,4 +649,102 @@ class _DemoCard extends StatelessWidget {
         if (item is Map && item['type'] is String) '${item['type']}',
     ].join(', ');
   }
+}
+
+/// English labels for the demo data written in the options above (series
+/// names, categories, indicator names). Keys ending with a space are
+/// prefixes for generated names such as '系列 3'.
+const Map<String, String> _dataTextEn = <String, String>{
+  '周一': 'Mon',
+  '周二': 'Tue',
+  '周三': 'Wed',
+  '周四': 'Thu',
+  '周五': 'Fri',
+  '周六': 'Sat',
+  '周日': 'Sun',
+  '邮件': 'Email',
+  '联盟广告': 'Affiliate Ads',
+  '一季度': 'Q1',
+  '二季度': 'Q2',
+  '三季度': 'Q3',
+  '四季度': 'Q4',
+  '访问来源': 'Traffic Source',
+  '搜索引擎': 'Search Engine',
+  '直接访问': 'Direct',
+  '邮件营销': 'Email Marketing',
+  '视频广告': 'Video Ads',
+  '样本': 'Samples',
+  '0 点': '00:00',
+  '6 点': '06:00',
+  '12 点': '12:00',
+  '18 点': '18:00',
+  '访问量': 'Visits',
+  '股价': 'Share Price',
+  '销售额': 'Sales',
+  '管理': 'Management',
+  '信息技术': 'IT',
+  '客服': 'Support',
+  '研发': 'R&D',
+  '市场': 'Marketing',
+  '预算 vs 实际': 'Budget vs Actual',
+  '预算': 'Budget',
+  '实际': 'Actual',
+  '完成率': 'Completion',
+  '转化漏斗': 'Conversion Funnel',
+  '曝光': 'Impressions',
+  '点击': 'Clicks',
+  '加购': 'Add to Cart',
+  '下单': 'Orders',
+  '支付': 'Payments',
+  '耗时分布': 'Duration',
+  '异常点': 'Outliers',
+  '一月': 'Jan',
+  '二月': 'Feb',
+  '三月': 'Mar',
+  '订单': 'Orders',
+  '线上': 'Online',
+  '线下': 'Offline',
+  '合作伙伴': 'Partners',
+  '流量来源': 'Traffic Source',
+  '价格': 'Price',
+  '重量': 'Weight',
+  '评分': 'Rating',
+  '机型': 'Models',
+  '流向': 'Flow',
+  '相关度': 'Correlation',
+};
+
+/// Demo option for the current UI language: Chinese mode returns [option]
+/// unchanged; English mode returns a deep copy with data labels translated
+/// via [table], so the const options stay the single source of truth.
+Map<String, dynamic> localizeDemoOption(
+  Map<String, dynamic> option,
+  ExampleL10n l10n,
+  Map<String, String> table,
+) {
+  if (l10n.isZh) return option;
+  Object? walk(Object? value) {
+    if (value is String) {
+      final String? exact = table[value];
+      if (exact != null) return exact;
+      for (final MapEntry<String, String> entry in table.entries) {
+        if (entry.key.endsWith(' ') && value.startsWith(entry.key)) {
+          return '${entry.value}${value.substring(entry.key.length)}';
+        }
+      }
+      return value;
+    }
+    if (value is Map) {
+      return <String, dynamic>{
+        for (final MapEntry<dynamic, dynamic> entry in value.entries)
+          '${entry.key}': walk(entry.value),
+      };
+    }
+    if (value is List) {
+      return <Object?>[for (final Object? item in value) walk(item)];
+    }
+    return value;
+  }
+
+  return walk(option)! as Map<String, dynamic>;
 }

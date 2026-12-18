@@ -12,7 +12,8 @@ import 'package:echarts_flutter/echarts_flutter.dart';
 /// (multi-axis / multi-grid); a static check would inevitably miss some (LINE-13 fails in the axis model, not in parsing).
 /// The trial run uses a throwaway scene at a fixed 360×240 size and takes milliseconds; callers should compute it once when the page loads
 /// and cache it, never inside `build`.
-String? chartUnsupportedReason(Map<String, dynamic> option) {
+String? chartUnsupportedReason(Map<String, dynamic> option,
+    {bool english = false}) {
   final ChartScene scene = ChartScene();
   try {
     final ChartModel model = ChartModel.parse(option);
@@ -24,7 +25,9 @@ String? chartUnsupportedReason(Map<String, dynamic> option) {
     ).buildInto(scene, const Size(360, 240));
     return null;
   } on UnsupportedSeriesException catch (error) {
-    return '不支持的 series 类型：${error.type}';
+    return english
+        ? 'Unsupported series type: ${error.type}'
+        : '不支持的 series 类型：${error.type}';
   } on UnsupportedError catch (error) {
     return _firstLine('${error.message}');
   } on ArgumentError catch (error) {

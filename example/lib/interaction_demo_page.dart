@@ -2,6 +2,8 @@ import 'package:echarts_flutter/echarts_flutter.dart';
 import 'package:flutter/material.dart' hide Element;
 
 import 'app_theme.dart';
+import 'example_l10n.dart';
+import 'series_demo_page.dart' show localizeDemoOption;
 
 /// Interaction examples page: one minimal runnable option for each of the four SP4 components plus SP5 emphasis / scroll legend.
 ///
@@ -14,9 +16,12 @@ class InteractionDemoPage extends StatelessWidget {
   static final List<InteractionDemo> demos = <InteractionDemo>[
     const InteractionDemo(
       title: 'tooltip · 柱状图悬停',
+      titleEn: 'tooltip · bar hover',
       summary: '两根柱子共享类目轴；悬停任一柱子显示系列名、类目与数值。'
           '触屏设备点击柱子同样弹出提示。',
       hint: '鼠标悬停 / 点击柱子',
+      summaryEn: 'Two bars share a category axis; hovering either bar shows series name, category and value. Tapping a bar on touch devices shows the tooltip too.',
+      hintEn: 'Hover / tap a bar',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 44,
@@ -46,9 +51,12 @@ class InteractionDemoPage extends StatelessWidget {
     ),
     const InteractionDemo(
       title: 'legend · 点击切换系列',
+      titleEn: 'legend · click to toggle series',
       summary: '三条折线顶部居中排列；点击图例项隐藏 / 恢复对应系列，'
           '隐藏后 y 轴范围会按可见系列重新计算。',
       hint: '点击图例切换',
+      summaryEn: 'Three lines centered at the top; clicking a legend item hides / restores that series, and the y-axis range is recomputed from the visible series.',
+      hintEn: 'Click legend items to toggle',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 40,
@@ -86,9 +94,12 @@ class InteractionDemoPage extends StatelessWidget {
     ),
     const InteractionDemo(
       title: 'emphasis · 悬停高亮与聚焦',
+      titleEn: 'emphasis · hover highlight and focus',
       summary: '悬停任一柱子：当前项提亮，focus:series 只保留同一坐标系内的'
           '该系列，其余系列淡出；移出后恢复。',
       hint: '鼠标悬停柱子 / 触屏点按',
+      summaryEn: 'Hover a bar: the item brightens, focus:series keeps only that series in the coordinate system and fades the rest; moving away restores everything.',
+      hintEn: 'Hover a bar / tap on touch',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 44,
@@ -131,9 +142,12 @@ class InteractionDemoPage extends StatelessWidget {
     ),
     InteractionDemo(
       title: 'legend scroll · 分页图例',
+      titleEn: 'legend scroll · paged legend',
       summary: '10 条系列在窄画布上放不下时，图例切换为 scroll：'
           '页码 + 左右箭头翻页，点击当前页图例项仍可切换显隐。',
       hint: '点击图例箭头翻页 / 点击图例项切换',
+      summaryEn: 'When 10 series do not fit a narrow canvas, the legend switches to scroll: page number plus left/right arrows, and items on the current page still toggle visibility.',
+      hintEn: 'Click legend arrows to page / click items to toggle',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 44,
@@ -162,9 +176,12 @@ class InteractionDemoPage extends StatelessWidget {
     ),
     InteractionDemo(
       title: 'dataZoom · 30 点折线缩放',
+      titleEn: 'dataZoom · zoom a 30-point line',
       summary: 'inside 负责滚轮缩放与拖拽平移，slider 提供可拖窗口；'
           '两者共享同一区间，只作用于 x 轴。',
       hint: '滚轮缩放 / 拖滑块',
+      summaryEn: 'inside handles wheel zoom and drag panning, slider provides a draggable window; both share one range and act on the x axis only.',
+      hintEn: 'Scroll to zoom / drag the slider',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 44,
@@ -199,9 +216,12 @@ class InteractionDemoPage extends StatelessWidget {
     ),
     InteractionDemo(
       title: 'visualMap · 热力图值域',
+      titleEn: 'visualMap · heatmap value range',
       summary: '5×5 热力图按 0–100 映射到两端色；拖色带上的两个手柄收窄值域，'
           '范围外的格子夹到端点色。',
       hint: '拖色带手柄调值域',
+      summaryEn: 'A 5x5 heatmap maps 0-100 onto the end colors; drag the two handles on the color bar to narrow the range, and out-of-range cells clamp to the end colors.',
+      hintEn: 'Drag the color-bar handles',
       option: <String, dynamic>{
         'grid': <String, dynamic>{
           'left': 64,
@@ -245,9 +265,10 @@ class InteractionDemoPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ThemeData theme = Theme.of(context);
+    final ExampleL10n l10n = context.l10n;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('交互示例'),
+        title: Text(l10n.t('交互示例', 'Interaction demos')),
         actions: const <Widget>[ThemeModeButton()],
       ),
       body: ListView(
@@ -256,7 +277,10 @@ class InteractionDemoPage extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
             child: Text(
-              'SP4 的 tooltip / legend / dataZoom / visualMap + SP5 的 emphasis / scroll legend，option 均写在代码里',
+              l10n.t(
+                'SP4 的 tooltip / legend / dataZoom / visualMap + SP5 的 emphasis / scroll legend，option 均写在代码里',
+                'SP4 tooltip / legend / dataZoom / visualMap plus SP5 emphasis / scroll legend; every option is written in code',
+              ),
               style: theme.textTheme.bodySmall,
             ),
           ),
@@ -271,14 +295,20 @@ class InteractionDemoPage extends StatelessWidget {
 class InteractionDemo {
   const InteractionDemo({
     required this.title,
+    required this.titleEn,
     required this.summary,
+    required this.summaryEn,
     required this.hint,
+    required this.hintEn,
     required this.option,
   });
 
   final String title;
+  final String titleEn;
   final String summary;
+  final String summaryEn;
   final String hint;
+  final String hintEn;
   final Map<String, dynamic> option;
 }
 
@@ -290,6 +320,7 @@ class _DemoCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ThemeData theme = Theme.of(context);
+    final ExampleL10n l10n = context.l10n;
     return Card(
       margin: const EdgeInsets.fromLTRB(16, 16, 16, 0),
       clipBehavior: Clip.antiAlias,
@@ -301,16 +332,22 @@ class _DemoCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
-                Text(demo.title, style: theme.textTheme.titleMedium),
+                Text(
+                  l10n.t(demo.title, demo.titleEn),
+                  style: theme.textTheme.titleMedium,
+                ),
                 const SizedBox(height: 4),
-                Text(demo.summary, style: theme.textTheme.bodySmall),
+                Text(
+                  l10n.t(demo.summary, demo.summaryEn),
+                  style: theme.textTheme.bodySmall,
+                ),
               ],
             ),
           ),
           SizedBox(
             height: 240,
             child: EChartsChart(
-              option: demo.option,
+              option: localizeDemoOption(demo.option, l10n, _dataTextEn),
               theme: chartThemeOf(context),
               locale:
                   Localizations.maybeLocaleOf(context) ?? const Locale('en'),
@@ -328,7 +365,7 @@ class _DemoCard extends StatelessWidget {
                 const SizedBox(width: 6),
                 Expanded(
                   child: Text(
-                    demo.hint,
+                    l10n.t(demo.hint, demo.hintEn),
                     style: theme.textTheme.bodySmall?.copyWith(
                       color: theme.colorScheme.outline,
                     ),
@@ -342,3 +379,25 @@ class _DemoCard extends StatelessWidget {
     );
   }
 }
+
+/// English labels for the demo data written in the options above (series
+/// names, categories). Keys ending with a space are prefixes for generated
+/// names such as '系列 3'.
+const Map<String, String> _dataTextEn = <String, String>{
+  '一季度': 'Q1',
+  '二季度': 'Q2',
+  '三季度': 'Q3',
+  '四季度': 'Q4',
+  '线上': 'Online',
+  '线下': 'Offline',
+  '合作': 'Partners',
+  '1 月': 'Jan',
+  '2 月': 'Feb',
+  '3 月': 'Mar',
+  '4 月': 'Apr',
+  '5 月': 'May',
+  '6 月': 'Jun',
+  '系列 ': 'Series ',
+  '访问量': 'Visits',
+  '热度': 'Heat',
+};

@@ -17,6 +17,7 @@ class ChartCase {
     this.degradationNote,
     this.titleEn,
     this.summaryEn,
+    this.degradationNoteEn,
   });
 
   /// Case ID, e.g. `LINE-01`.
@@ -58,6 +59,9 @@ class ChartCase {
 
   /// Degradation reason: the detail page shows directly "what is not covered".
   final String? degradationNote;
+
+  /// English degradation reason; `null` when untranslated, and the UI falls back to [degradationNote].
+  final String? degradationNoteEn;
 
   /// One sentence saying what this case verifies.
   final String summary;

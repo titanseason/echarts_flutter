@@ -61,7 +61,8 @@ class _CasePageState extends State<CasePage> {
         decoded is Map<String, dynamic> ? decoded : <String, dynamic>{};
     final List<String> keys = option.keys.toList();
     final int seriesCount = _seriesCount(option);
-    final String? buildError = chartUnsupportedReason(option);
+    final String? buildError = chartUnsupportedReason(option,
+        english: appLocale.value.languageCode == 'en');
     if (raw.length > _reformatSizeLimit) {
       return _OptionDocument(
         text: raw,
@@ -397,7 +398,7 @@ class _MetaCard extends StatelessWidget {
     final CatalogSupport support = forceUnsupported
         ? CatalogSupport.unsupported
         : displaySupportOf(chartCase);
-    final String? note = chartCase.degradationNote;
+    final String? note = l10n.degradationNote(chartCase);
     final bool showNotice = support != CatalogSupport.unsupported &&
         (support == CatalogSupport.degraded || note != null);
     final (String statusLabel, Color statusColor) = switch (support) {
@@ -568,7 +569,7 @@ class _MetaCard extends StatelessWidget {
 class _DegradationNotice extends StatelessWidget {
   const _DegradationNotice({
     required this.note,
-    this.title = '降级说明',
+    required this.title,
   });
 
   final String note;

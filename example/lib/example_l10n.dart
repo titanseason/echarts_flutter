@@ -62,20 +62,141 @@ class ExampleL10n {
     return en == null || en.isEmpty ? fallbackZh : en;
   }
 
-  /// Local case titles: only cases that explicitly provide `titleEn` switch to English; the rest stay in Chinese.
+  /// Local case titles: `titleEn` wins; auto cases (`EX-` ids, generated without
+  /// English fields) look up [kOfficialTitlesEn] by the id without the prefix;
+  /// anything else falls back to the Chinese title.
   String caseTitle(ChartCase item) {
     if (isZh) return item.title;
     final String? en = item.titleEn;
-    return en == null || en.isEmpty ? item.title : en;
+    if (en != null && en.isNotEmpty) return en;
+    if (item.id.startsWith('EX-')) {
+      final String? official = kOfficialTitlesEn[item.id.substring(3)];
+      if (official != null && official.isNotEmpty) return official;
+    }
+    return item.title;
   }
 
-  /// Local case summaries: translated incrementally per case, same as titles.
+  /// Local case summaries: `summaryEn` wins; the single auto-case template
+  /// summary is translated as a whole; anything else falls back to Chinese.
   String caseSummary(ChartCase item) {
     if (isZh) return item.summary;
     final String? en = item.summaryEn;
-    return en == null || en.isEmpty ? item.summary : en;
+    if (en != null && en.isNotEmpty) return en;
+    return item.summary == _kAutoSummaryZh ? _kAutoSummaryEn : item.summary;
+  }
+
+  /// Local case degradation notes: `degradationNoteEn` wins; auto-case notes
+  /// (generated Chinese templates) translate via [_kAutoDegradationNoteEn];
+  /// anything else falls back to the original note.
+  String? degradationNote(ChartCase item) {
+    if (isZh) return item.degradationNote;
+    final String? en = item.degradationNoteEn;
+    if (en != null && en.isNotEmpty) return en;
+    final String? note = item.degradationNote;
+    if (note == null) return null;
+    return _kAutoDegradationNoteEn[note] ?? note;
   }
 }
+
+/// The one summary template `tools/gen_auto_cases.mjs` writes for every auto case.
+const String _kAutoSummaryZh = '官方 option 自动接入，按当前渲染子集对比。';
+const String _kAutoSummaryEn =
+    'Official option, auto-onboarded; compared against the current rendering subset.';
+
+/// Exact-match translations of the 44 degradation-note templates the generator
+/// currently writes into `official_auto_cases.dart` (generated file, so the
+/// English text lives here instead of in `degradationNoteEn` fields).
+/// Notes not in this table fall back to the original Chinese.
+const Map<String, String> _kAutoDegradationNoteEn = <String, String>{
+  '自动接入：数据与坐标可构型；markPoint/markLine/markArea 按子集渲染。':
+      'Auto-onboarded: data and coordinates build; markPoint/markLine/markArea rendered per the subset.',
+  '自动接入：数据与坐标可构型；toolbox 未实现；axisPointer.cross 未实现；markPoint/markLine/markArea 按子集渲染。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; axisPointer.cross not implemented; markPoint/markLine/markArea rendered per the subset.',
+  '自动接入：数据与坐标可构型；toolbox 未实现；已剥离仅展示回调：tooltip.position。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; display-only callbacks stripped: tooltip.position.',
+  '自动接入：数据与坐标可构型；toolbox 未实现；axisPointer.cross 未实现。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; axisPointer.cross not implemented.',
+  '自动接入：数据与坐标可构型；toolbox 未实现；已剥离仅展示回调：series[0].animationDelay、series[1].animationDelay、animationDelayUpdate。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; display-only callbacks stripped: series[0].animationDelay, series[1].animationDelay, animationDelayUpdate.',
+  '自动接入：数据与坐标可构型；未检测到已知未支持项（样式/交互未逐项人工核对）。':
+      'Auto-onboarded: data and coordinates build; no known unsupported items detected (styles/interactions not manually reviewed item by item).',
+  '自动接入：数据与坐标可构型；toolbox 未实现；brush 交互未实现；emphasis.itemStyle.shadow* 未实现；点击/框选交互未复现，仅静态首帧。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; brush interaction not implemented; emphasis.itemStyle.shadow* not implemented; click/box-select interactions not reproduced; static first frame only.',
+  '自动接入：数据与坐标可构型；点击/框选交互未复现，仅静态首帧。':
+      'Auto-onboarded: data and coordinates build; click/box-select interactions not reproduced; static first frame only.',
+  '自动接入：数据与坐标可构型；toolbox 未实现。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented.',
+  '自动接入：数据与坐标可构型；graphic 覆盖层未实现；点击/框选交互未复现，仅静态首帧；已剥离仅展示回调：graphic[0].onclick。':
+      'Auto-onboarded: data and coordinates build; graphic overlay not implemented; click/box-select interactions not reproduced; static first frame only; display-only callbacks stripped: graphic[0].onclick.',
+  '自动接入：数据与坐标可构型；虚线 splitLine 未实现（按实线）。':
+      'Auto-onboarded: data and coordinates build; dashed splitLine not implemented (drawn solid).',
+  '自动接入：数据与坐标可构型；已剥离仅展示回调：tooltip.formatter。':
+      'Auto-onboarded: data and coordinates build; display-only callbacks stripped: tooltip.formatter.',
+  '自动接入：数据与坐标可构型；toolbox 未实现；markPoint/markLine/markArea 按子集渲染；axisLabel.rich 未实现（富文本/图标按纯文本）；rich width/height 固定段盒未实现；rich 背景图片/对象未实现；已剥离仅展示回调：yAxis.axisLabel.formatter。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; markPoint/markLine/markArea rendered per the subset; axisLabel.rich not implemented (rich text/icons shown as plain text); rich width/height fixed segment boxes not implemented; rich background images/objects not implemented; display-only callbacks stripped: yAxis.axisLabel.formatter.',
+  '自动接入：数据与坐标可构型；已剥离仅展示回调：series[0].label.formatter、series[1].label.formatter、series[2].label.formatter 等。':
+      'Auto-onboarded: data and coordinates build; display-only callbacks stripped: series[0].label.formatter, series[1].label.formatter, series[2].label.formatter, etc.',
+  '自动接入：数据与坐标可构型；graphic 覆盖层未实现；已剥离仅展示回调：series[0].label.formatter、series[1].label.formatter、series[2].label.formatter 等。':
+      'Auto-onboarded: data and coordinates build; graphic overlay not implemented; display-only callbacks stripped: series[0].label.formatter, series[1].label.formatter, series[2].label.formatter, etc.',
+  '自动接入：数据与坐标可构型；axisTick.alignWithLabel 未实现（刻度在边界）。':
+      'Auto-onboarded: data and coordinates build; axisTick.alignWithLabel not implemented (ticks on boundaries).',
+  '自动接入：数据与坐标可构型；toolbox 未实现；markPoint/markLine/markArea 按子集渲染。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; markPoint/markLine/markArea rendered per the subset.',
+  '自动接入：数据与坐标可构型；分段 visualMap 点击筛选未实现（图例仅展示，点击不改变图表）。':
+      'Auto-onboarded: data and coordinates build; piecewise visualMap click filtering not implemented (legend is display-only; clicking does not change the chart).',
+  '自动接入：数据与坐标可构型；axisPointer.cross 未实现；markPoint/markLine/markArea 按子集渲染；已剥离仅展示回调：series[0].markPoint.label.formatter、series[0].markPoint.tooltip.formatter。':
+      'Auto-onboarded: data and coordinates build; axisPointer.cross not implemented; markPoint/markLine/markArea rendered per the subset; display-only callbacks stripped: series[0].markPoint.label.formatter, series[0].markPoint.tooltip.formatter.',
+  '自动接入：数据与坐标可构型；axisPointer.cross 未实现。':
+      'Auto-onboarded: data and coordinates build; axisPointer.cross not implemented.',
+  '自动接入：数据与坐标可构型；toolbox 未实现；funnel label.position:left 未实现（按右侧）。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; funnel label.position:left not implemented (placed on the right).',
+  '自动接入：数据与坐标可构型；toolbox 未实现；已剥离仅展示回调：series[5].axisLabel.formatter、series[6].axisLabel.formatter。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; display-only callbacks stripped: series[5].axisLabel.formatter, series[6].axisLabel.formatter.',
+  '自动接入：数据与坐标可构型；gauge detail.valueAnimation 未实现（数值直出）；已剥离仅展示回调：series[0].axisLabel.formatter、series[0].detail.formatter。':
+      'Auto-onboarded: data and coordinates build; gauge detail.valueAnimation not implemented (value shown directly); display-only callbacks stripped: series[0].axisLabel.formatter, series[0].detail.formatter.',
+  '自动接入：数据与坐标可构型；gauge detail.valueAnimation 未实现（数值直出）。':
+      'Auto-onboarded: data and coordinates build; gauge detail.valueAnimation not implemented (value shown directly).',
+  '自动接入：数据与坐标可构型；axis.breaks / breakArea 未实现（轴连续）；已剥离仅展示回调：xAxis[0].axisLabel.formatter。':
+      'Auto-onboarded: data and coordinates build; axis.breaks / breakArea not implemented (axis stays continuous); display-only callbacks stripped: xAxis[0].axisLabel.formatter.',
+  '自动接入：数据与坐标可构型；axis.minorTick 未实现；axis.minorSplitLine 未实现。':
+      'Auto-onboarded: data and coordinates build; axis.minorTick not implemented; axis.minorSplitLine not implemented.',
+  '自动接入：数据与坐标可构型；点击/框选交互未复现，仅静态首帧；已剥离仅展示回调：tooltip.formatter。':
+      'Auto-onboarded: data and coordinates build; click/box-select interactions not reproduced; static first frame only; display-only callbacks stripped: tooltip.formatter.',
+  '自动接入：数据与坐标可构型；toolbox 未实现；已剥离仅展示回调：tooltip.position、xAxis.axisPointer.label.formatter。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; display-only callbacks stripped: tooltip.position, xAxis.axisPointer.label.formatter.',
+  '自动接入：数据与坐标可构型；已剥离仅展示回调：series.label.formatter。':
+      'Auto-onboarded: data and coordinates build; display-only callbacks stripped: series.label.formatter.',
+  '自动接入：数据与坐标可构型；已剥离仅展示回调：tooltip.valueFormatter。':
+      'Auto-onboarded: data and coordinates build; display-only callbacks stripped: tooltip.valueFormatter.',
+  '自动接入：数据与坐标可构型；点击/框选交互未复现，仅静态首帧；已剥离仅展示回调：tooltip.formatter、series[1].label.formatter。':
+      'Auto-onboarded: data and coordinates build; click/box-select interactions not reproduced; static first frame only; display-only callbacks stripped: tooltip.formatter, series[1].label.formatter.',
+  '自动接入：数据与坐标可构型；markPoint/markLine/markArea 按子集渲染；已剥离仅展示回调：series[0].label.formatter、series[1].label.formatter。':
+      'Auto-onboarded: data and coordinates build; markPoint/markLine/markArea rendered per the subset; display-only callbacks stripped: series[0].label.formatter, series[1].label.formatter.',
+  '自动接入：数据与坐标可构型；pie 扇区圆角未实现。':
+      'Auto-onboarded: data and coordinates build; pie sector corner radius not implemented.',
+  '自动接入：数据与坐标可构型；visualMap.inRange.colorLightness 未实现；series 连续 visualMap 颜色映射未实现（按调色板着色）；已剥离仅展示回调：series[0].animationDelay。':
+      'Auto-onboarded: data and coordinates build; visualMap.inRange.colorLightness not implemented; series continuous visualMap color mapping not implemented (palette colors used); display-only callbacks stripped: series[0].animationDelay.',
+  '自动接入：数据与坐标可构型；pie endAngle 未实现（startAngle 生效，半圆按整圆绘制）。':
+      'Auto-onboarded: data and coordinates build; pie endAngle not implemented (startAngle applies; semicircle drawn as a full circle).',
+  '自动接入：数据与坐标可构型；pie labelLine.maxSurfaceAngle 未实现（显式忽略，引导线保持直线两段）；已剥离仅展示回调：series[0].labelLayout、series[1].labelLayout、series[2].labelLayout。':
+      'Auto-onboarded: data and coordinates build; pie labelLine.maxSurfaceAngle not implemented (explicitly ignored; label lines stay two straight segments); display-only callbacks stripped: series[0].labelLayout, series[1].labelLayout, series[2].labelLayout.',
+  '自动接入：数据与坐标可构型；emphasis.itemStyle.shadow* 未实现。':
+      'Auto-onboarded: data and coordinates build; emphasis.itemStyle.shadow* not implemented.',
+  '自动接入：数据与坐标可构型；label.borderColor 未实现；label.borderWidth 未实现；rich width/height 固定段盒未实现；rich 段边框未实现。':
+      'Auto-onboarded: data and coordinates build; label.borderColor not implemented; label.borderWidth not implemented; rich width/height fixed segment boxes not implemented; rich segment borders not implemented.',
+  '自动接入：数据与坐标可构型；pie padAngle 未实现（扇区无间隙）；pie 扇区圆角未实现。':
+      'Auto-onboarded: data and coordinates build; pie padAngle not implemented (no gaps between sectors); pie sector corner radius not implemented.',
+  '自动接入：数据与坐标可构型；emphasis.itemStyle.shadow* 未实现；pie 数据项级 label/rich 未实现。':
+      'Auto-onboarded: data and coordinates build; emphasis.itemStyle.shadow* not implemented; pie per-data-item label/rich not implemented.',
+  '自动接入：数据与坐标可构型；toolbox 未实现；pie 扇区圆角未实现。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; pie sector corner radius not implemented.',
+  '自动接入：数据与坐标可构型；radar 数据项图例点击隐藏未实现（点击只改灰显）。':
+      'Auto-onboarded: data and coordinates build; radar data-item legend click-to-hide not implemented (clicking only grays it out).',
+  '自动接入：数据与坐标可构型；scatter colorBy:data 未实现（按系列色）。':
+      'Auto-onboarded: data and coordinates build; scatter colorBy:data not implemented (series color used).',
+  '自动接入：数据与坐标可构型；toolbox 未实现；brush 交互未实现；axisPointer.cross 未实现；markPoint/markLine/markArea 按子集渲染；已剥离仅展示回调：tooltip.formatter。':
+      'Auto-onboarded: data and coordinates build; toolbox not implemented; brush interaction not implemented; axisPointer.cross not implemented; markPoint/markLine/markArea rendered per the subset; display-only callbacks stripped: tooltip.formatter.',
+};
 
 /// Registered in `MaterialApp.localizationsDelegates`.
 class ExampleL10nDelegate extends LocalizationsDelegate<ExampleL10n> {
