@@ -1004,7 +1004,7 @@ void main() {
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
     // Mirror ExampleApp's gallery-wide SelectionArea.
-    await tester.pumpWidget(MaterialApp(
+    await tester.pumpWidget(const MaterialApp(
       home: SelectionArea(child: OfficialExamplePage(example: example)),
     ));
     await tester.pump();
