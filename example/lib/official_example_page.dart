@@ -86,17 +86,13 @@ class OfficialExamplePage extends StatelessWidget {
         ),
       ],
     );
-    // All detail-page text supports text selection / copy.
-    final Widget selectable = SelectionArea(child: content);
-    if (embedded) return selectable;
+    if (embedded) return content;
     return Scaffold(
       appBar: AppBar(
-        title: SelectionArea(
-          child: Text(l10n.officialTitle(example.id, example.title)),
-        ),
+        title: Text(l10n.officialTitle(example.id, example.title)),
         actions: const <Widget>[LanguageButton(), ThemeModeButton()],
       ),
-      body: selectable,
+      body: content,
     );
   }
 
@@ -155,7 +151,7 @@ class _OfficialOption extends StatelessWidget {
             color: theme.colorScheme.surfaceContainerHighest,
             borderRadius: BorderRadius.circular(8),
           ),
-          // The page-level SelectionArea already covers selection; no SelectableText is needed here.
+          // The gallery-wide SelectionArea already covers selection; no SelectableText is needed here.
           child: Text(
             snap.data!,
             style: const TextStyle(

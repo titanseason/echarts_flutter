@@ -63,7 +63,9 @@ void main() {
     ChartCase item,
     Finder ready,
   ) async {
-    await tester.pumpWidget(MaterialApp(home: CasePage(chartCase: item)));
+    // Mirror ExampleApp's gallery-wide SelectionArea.
+    await tester.pumpWidget(
+        MaterialApp(home: SelectionArea(child: CasePage(chartCase: item))));
     for (var i = 0; i < 100; i++) {
       // Give rootBundle's real async I/O a chance to finish, then pump one frame.
       await tester.runAsync(
@@ -210,7 +212,7 @@ void main() {
     );
     await tester.pump();
     expect(find.textContaining('"type": "line"'), findsOneWidget);
-    // Option text is covered by the page-level SelectionArea; no nested SelectableText.
+    // Option text is covered by the gallery-wide SelectionArea; no nested SelectableText.
     expect(find.byType(SelectableText), findsNothing);
     expect(
       find.ancestor(
@@ -546,11 +548,8 @@ void main() {
     expect(find.byType(CasePage), findsOneWidget);
     expect(find.text('从中间列选择一个图表'), findsNothing);
     expect(find.text('基础折线图 · line-simple'), findsOneWidget);
-    // Detail-page text supports selection / copy: one SelectionArea for the third column's title and one for the embedded CasePage body.
-    expect(
-      find.descendant(of: detail, matching: find.byType(SelectionArea)),
-      findsNWidgets(2),
-    );
+    // Text selection is gallery-wide: exactly one SelectionArea (MaterialApp builder) covers the whole tree.
+    expect(find.byType(SelectionArea), findsOneWidget);
     expect(
       find.ancestor(
         of: find.text('基础折线图 · line-simple'),
@@ -875,14 +874,8 @@ void main() {
       ),
       findsOneWidget,
     );
-    // The AppBar title has exactly one SelectionArea, with the title text inside it.
-    expect(
-      find.descendant(
-        of: find.byType(AppBar),
-        matching: find.byType(SelectionArea),
-      ),
-      findsOneWidget,
-    );
+    // Text selection is gallery-wide (MaterialApp builder); the title sits inside that one SelectionArea.
+    expect(find.byType(SelectionArea), findsOneWidget);
     expect(
       find.ancestor(
         of: find.text('LINE-01 · 基础折线图'),
@@ -1010,8 +1003,9 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
-    await tester.pumpWidget(const MaterialApp(
-      home: OfficialExamplePage(example: example),
+    // Mirror ExampleApp's gallery-wide SelectionArea.
+    await tester.pumpWidget(MaterialApp(
+      home: SelectionArea(child: OfficialExamplePage(example: example)),
     ));
     await tester.pump();
     for (var i = 0; i < 100; i++) {
@@ -1026,9 +1020,9 @@ void main() {
     expect(find.textContaining('只展示官方样例'), findsOneWidget);
     expect(find.text('option（官方源码）'), findsOneWidget);
     expect(find.textContaining('graphData'), findsOneWidget);
-    // One page-level SelectionArea plus one for the AppBar title; the source no longer uses SelectableText.
+    // One gallery-wide SelectionArea covers everything; the source no longer uses SelectableText.
     expect(find.byType(SelectableText), findsNothing);
-    expect(find.byType(SelectionArea), findsNWidgets(2));
+    expect(find.byType(SelectionArea), findsOneWidget);
     expect(
       find.ancestor(
         of: find.text('日历关系图'),

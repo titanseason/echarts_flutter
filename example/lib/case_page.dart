@@ -147,17 +147,13 @@ class _CasePageState extends State<CasePage> {
         );
       },
     );
-    // All detail-page text (descriptions, metrics, option) supports text selection / copy.
-    final Widget selectable = SelectionArea(child: content);
-    if (widget.embedded) return selectable;
+    if (widget.embedded) return content;
     return Scaffold(
       appBar: AppBar(
-        title: SelectionArea(
-          child: Text('${item.id} · ${l10n.caseTitle(item)}'),
-        ),
+        title: Text('${item.id} · ${l10n.caseTitle(item)}'),
         actions: const <Widget>[LanguageButton(), ThemeModeButton()],
       ),
-      body: selectable,
+      body: content,
     );
   }
 }

@@ -1012,6 +1012,17 @@ class ExampleApp extends StatelessWidget {
                 GlobalCupertinoLocalizations.delegate,
               ],
               supportedLocales: ExampleL10n.supportedLocales,
+              // Gallery-wide text selection: every page's text can be drag-selected and copied.
+              // SelectionArea needs an Overlay ancestor, and MaterialApp.builder sits above the
+              // Navigator's Overlay, so provide one here.
+              builder: (BuildContext context, Widget? child) => Overlay(
+                initialEntries: <OverlayEntry>[
+                  OverlayEntry(
+                    builder: (BuildContext context) =>
+                        SelectionArea(child: child ?? const SizedBox.shrink()),
+                  ),
+                ],
+              ),
               home: kSp1Probe ? const Sp1PerfProbePage() : const CaseListPage(),
             );
           },
@@ -1723,16 +1734,14 @@ class _CatalogDetailPane extends StatelessWidget {
               child: Row(
                 children: <Widget>[
                   Expanded(
-                    child: SelectionArea(
-                      child: Text(
-                        selected == null
-                            ? l10n.t('图表详情', 'Chart details')
-                            : '${l10n.officialTitle(selected.example.id, selected.example.title)}'
-                                ' · ${selected.example.id}',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: theme.textTheme.titleSmall,
-                      ),
+                    child: Text(
+                      selected == null
+                          ? l10n.t('图表详情', 'Chart details')
+                          : '${l10n.officialTitle(selected.example.id, selected.example.title)}'
+                              ' · ${selected.example.id}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: theme.textTheme.titleSmall,
                     ),
                   ),
                   if (selected != null)
